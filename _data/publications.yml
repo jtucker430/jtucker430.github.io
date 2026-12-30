@@ -720,7 +720,7 @@
 - id: tokita-etal-2024-receptivity-misinfo
   title: Measuring receptivity to misinformation at scale on a social media platform
   authors: Tokita, Chris, Kevin Aslett, William Godel, Zeve Sanderson, Joshua A. Tucker,
-    Nathaniel Persily, Jonathan Nagler, and Richard Bonneau
+    Jonathan Nagler, Nathaniel Persily, and Richard Bonneau
   year: 2024
   venue: PNAS Nexus
   volume_issue_pages: 3(10)
