@@ -248,6 +248,44 @@
     preprint: ''
     appendix: https://static-content.springer.com/esm/art%3A10.1038%2Fs41562-026-02435-2/MediaObjects/41562_2026_2435_MOESM1_ESM.pdf
     replication: https://static-content.springer.com/esm/art%3A10.1038%2Fs41562-026-02435-2/MediaObjects/41562_2026_2435_MOESM1_ESM.pdf
+- id: bergeron-boutin-etal-2026-untrustworthy-sources
+  title: 'Untrustworthy Sources on Facebook and Instagram in 2020: Concentrated Exposure
+    but No Attitudinal Effects'
+  authors: Bergeron-Boutin, Olivier, Brendan Nyhan, Jaime Settle, Emily Thorson, Magdalena
+    Wojcieszak, et al., Natalie Jomini Stroud, and Joshua A. Tucker
+  year: 2026
+  date: '2026-07-31'
+  venue: Science Advances
+  volume_issue_pages: '12(31): eadz6502'
+  doi: 10.1126/sciadv.adz6502
+  type: journal_article
+  abstract: Despite concern about exposure to content from untrustworthy sources on
+    social media, little is known about the frequency or effects of exposure to their
+    content. We examine 2020 data from all active US adults on Facebook and Instagram
+    to measure exposure to content from Pages, groups, and web domains on Facebook
+    and public accounts on Instagram that repeatedly publish misinformation. We find
+    that average users saw relatively little content in their feeds from these untrustworthy
+    sources; exposure was highly concentrated. A multimonth field experiment during
+    the 2020 election among consenting users reduced feed-based exposure to content
+    from untrustworthy sources by approximately 70% on both platforms but had no measurable
+    effects on numerous preregistered outcomes, even among participants with high
+    pretreatment exposure. Our results demonstrate that a feasible platform intervention
+    can successfully reduce exposure to content from untrustworthy sources but suggest
+    that these changes are unlikely to have immediate effects on attitudes and beliefs.
+  area: news-veracity
+  also: []
+  region:
+  - united-states
+  tags:
+  - Media Consumption
+  - Online Information Environment
+  - Elections & Voting
+  awards: []
+  links:
+    published: https://www.science.org/doi/10.1126/sciadv.adz6502
+    preprint: ''
+    appendix: ''
+    replication: ''
 - id: tucker-2025-it-works-when-it-works-measuring-the-direct-andind
   title: 'It Works When It Works: Measuring the Direct and Indirect Effects of AI
     Labels on Political Images'
@@ -1034,6 +1072,41 @@
   awards: []
   links:
     published: https://doi.org/10.1038/s41586-023-06840-9
+    preprint: ''
+    appendix: ''
+    replication: ''
+- id: deverna-etal-2024-rumors-in-retweet
+  title: 'Rumors in Retweet: Ideological Asymmetry in the Failure to Correct Misinformation'
+  authors: DeVerna, Matthew R., Andrew M. Guess, Adam J. Berinsky, Joshua A. Tucker,
+    and John T. Jost
+  year: 2024
+  venue: Personality and Social Psychology Bulletin
+  volume_issue_pages: '50(1): 3-17'
+  doi: 10.1177/01461672221114222
+  type: journal_article
+  abstract: We used supervised machine-learning techniques to examine ideological
+    asymmetries in online rumor transmission. Although liberals were more likely than
+    conservatives to communicate in general about the 2013 Boston Marathon bombings
+    (Study 1, N = 26,422) and 2020 death of the sex trafficker Jeffrey Epstein (Study
+    2, N = 141,670), conservatives were more likely to share rumors. Rumor-spreading
+    decreased among liberals following official correction, but it increased among
+    conservatives. Marathon rumors were spread twice as often by conservatives pre-correction,
+    and nearly 10 times more often post-correction. Epstein rumors were spread twice
+    as often by conservatives pre-correction, and nearly eight times more often post-correction.
+    With respect to ideologically congenial rumors, conservatives circulated the rumor
+    that the Clinton family was involved in Epstein’s death 18.6 times more often
+    than liberals circulated the rumor that the Trump family was involved. More than
+    96% of all fake news domains were shared by conservative Twitter users.
+  area: news-veracity
+  also: []
+  region:
+  - united-states
+  tags:
+  - Online Information Environment
+  - Partisanship
+  awards: []
+  links:
+    published: https://doi.org/10.1177/01461672221114222
     preprint: ''
     appendix: ''
     replication: ''
@@ -2606,6 +2679,42 @@
     preprint: ''
     appendix: ''
     replication: ''
+- id: buckley-tucker-2019-kremlin-tinted-glasses
+  title: 'Staring at the West through Kremlin-Tinted Glasses: Russian Mass and Elite
+    Divergence in Attitudes toward the United States, European Union, and Ukraine
+    before and after Crimea'
+  authors: Buckley, Noah and Joshua A. Tucker
+  year: 2019
+  venue: Post-Soviet Affairs
+  volume_issue_pages: '35(5-6): 365-375'
+  doi: 10.1080/1060586X.2019.1660491
+  type: journal_article
+  abstract: 'In this paper, we investigate the divergence in Russian public opinion
+    between the masses and elites in terms of attitudes toward foreign countries in
+    the post-Crimea era. To do so, we combine elite surveys conducted in Russia from
+    2000 to 2016 with an extensive database of Levada Center mass public opinion polling
+    to test two competing models for explaining the observed divergence in mass and
+    elite opinion: a demographic-driven Common Determinants model and a novel Kremlin
+    Cueing model. More specifically, we assess the extent to which a set of demographic
+    variables trained on a model of mass attitudes is able to predict elite attitudes.
+    Our empirical evidence is more consistent with the predictions of the Kremlin
+    Cueing model, indicating that, in some cases, elite opinion reacts very differently
+    to shocks such as the Crimea crisis due to “where they sit” rather than who they
+    are as individuals.'
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
+  tags:
+  - Public Opinion
+  - Post-Communist Politics
+  - Elite & Mass Political Behavior
+  awards: []
+  links:
+    published: https://doi.org/10.1080/1060586X.2019.1660491
+    preprint: ''
+    appendix: ''
+    replication: ''
 - id: brader-tucker-2018-unreflective-partisans
   title: Unreflective Partisans? Policy Information and Evaluation in the Development
     of Partisanship
@@ -2995,6 +3104,57 @@
   awards: []
   links:
     published: https://doi.org/10.1017/slr.2017.16
+    preprint: ''
+    appendix: ''
+    replication: ''
+- id: tucker-markowski-2017-subjective-objective-proximity
+  title: 'Subjective vs. Objective Proximity in Poland: New Directions for the Empirical
+    Study of Political Representation'
+  authors: Tucker, Joshua A. and Radosław Markowski
+  year: 2017
+  venue: Studia Polityczne
+  volume_issue_pages: '45(3): 9-44'
+  doi: ''
+  type: journal_article
+  abstract: 'While theoretical questions concerning the nature of political representation
+    have long fascinated political scientists of all stripes, the empirical study
+    of political representation has almost exclusively featured studies of stable,
+    established democracies. Moreover, left largely unexplored – despite its role
+    as an underlying motivating feature of the whole enterprise – has been the manner
+    in which representation affects the political attitudes and behavior of members
+    of the electorate. We take up precisely this question as we concurrently shift
+    the focus of our study to one of Europe’s most important new democracies: Poland,
+    the largest of the so called new “EU 12.” We introduce a new dataset, the 2005
+    Polish National Election Study (Polish NES), which was specifically designed to
+    study the topic of political representation. We use the Polish NES to test a wide
+    range of important but relatively unexplored questions concerning the effects
+    of sharing policy positions with political parties. More specifically, we examine
+    whether being closer on issues to a given party increases the likelihood of voting
+    for (or expressing a preference for in the case of non-voters) that party, and
+    whether that effect is stronger for subjective or objective proximity. We also
+    test whether being closer to one’s preferred party is related to feelings of partisanship,
+    consistency in voting patterns, participation in elections, feeling efficacious
+    in regard to the government, and satisfaction with democracy, and we can examine
+    whether this relationship is more important for different versions of objective
+    proximity. We present a variety of findings in the text, but two of the most important
+    are that: (1) smaller perceived distance from a given party (“subjective proximity”)
+    is always correlated with a preference/vote for that party, even when this is
+    not the case using objective measures of the party’s position; and (2) closer
+    proximity to one’s party in both subjective and objective terms is related to
+    more overall satisfaction with the political system, but not necessarily stronger
+    feelings of partisanship or a greater likelihood of participating in the political
+    system through voting.'
+  area: elections
+  also: []
+  region:
+  - post-communist
+  tags:
+  - Post-Communist Politics
+  - Elections & Voting
+  - Partisanship
+  awards: []
+  links:
+    published: https://www.ceeol.com/search/article-detail?id=603013
     preprint: ''
     appendix: ''
     replication: ''
@@ -3703,6 +3863,44 @@
   awards: []
   links:
     published: ''
+    preprint: ''
+    appendix: ''
+    replication: ''
+- id: tucker-markowski-2011-odmiany-populizmu-eurosceptycyzmu
+  title: 'Odmiany zinstytucjonalizowanego populizmu i eurosceptycyzmu w Polsce: o
+    sukcesie Samoobrony i Ligi Polskich Rodzin w pierwszej dekadzie XXI wieku'
+  authors: Tucker, Joshua A. and Radosław Markowski
+  year: 2011
+  venue: Studia Polityczne
+  volume_issue_pages: '28: 29-59'
+  doi: ''
+  type: journal_article
+  abstract: One of the more interesting phenomena of the period of the referendum
+    on Poland’s accession to the European Union, in 2003, was the strong correlation
+    between voting ‘for’ or ‘against’ membership of the EU and voting in the previous
+    Parliamentary election, in 2001. The article, which refers to this observed phenomenon,
+    verifies two competing hypotheses regarding the formation of new political parties
+    on the precise occasion of Poland’s accession to the EU and, to a degree, because
+    of it. The first assumes that the voters’ attitudes toward the European Union
+    were shaped by the parties they identified with. The second suggests that, at
+    the dawn of the new Millennium, a Eurosceptic electorate existed in Poland which
+    was not represented by the mainstream parties of the Polish party system. This
+    is why, with the referendum pending, the new parties made use of the fact to acquire
+    new, hitherto unrepresented voters and it is to this strategy that they owe their
+    then success.
+  area: elections
+  also:
+  - partisanship
+  region:
+  - post-communist
+  tags:
+  - Public Opinion
+  - Post-Communist Politics
+  - Elections & Voting
+  - Partisanship
+  awards: []
+  links:
+    published: https://www.ceeol.com/search/article-detail?id=45252
     preprint: ''
     appendix: ''
     replication: ''
