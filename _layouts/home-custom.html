@@ -51,7 +51,15 @@ layout: single
       {% if count < 5 and pub.type != "book" %}
         {% assign count = count | plus: 1 %}
         <div class="pub-item-home">
-          <div class="pub-title-home"><a href="/research/">{{ pub.title }}</a></div>
+          <div class="pub-title-home">
+            {% if pub.links.published and pub.links.published != "" %}
+              <a href="{{ pub.links.published }}" target="_blank">{{ pub.title }}</a>
+            {% elsif pub.links.preprint and pub.links.preprint != "" %}
+              <a href="{{ pub.links.preprint }}" target="_blank">{{ pub.title }}</a>
+            {% else %}
+              <a href="/research/">{{ pub.title }}</a>
+            {% endif %}
+          </div>
           <div class="pub-meta-home">{{ pub.authors }} <em>{{ pub.venue }}</em>{% if pub.year_display %}, {{ pub.year_display }}{% elsif pub.year < 9999 %}, {{ pub.year }}{% endif %}</div>
         </div>
       {% endif %}

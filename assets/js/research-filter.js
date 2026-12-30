@@ -17,7 +17,9 @@
     var visible = 0;
     allPubs.forEach(function (pub) {
       var pubType = pub.getAttribute("data-type");
-      var pubTags = pub.getAttribute("data-tags") || "";
+      // Whole-tag match. A substring test here once made "ai" match
+      // "foreign-influence-campaigns".
+      var pubTags = (pub.getAttribute("data-tags") || "").split(/\s+/);
 
       var typeMatch = activeType === "all" || pubType === activeType;
       var tagMatch = activeTag === "all" || pubTags.indexOf(activeTag) !== -1;

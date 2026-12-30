@@ -1,11 +1,12 @@
 - id: tucker-2026-political-unfriending-on-facebook-evidence-from-ov
   title: 'Political Unfriending on Facebook: Evidence from over 180 Million Users'
-  authors: Malhotra, Neil and Wojcieszak, Magdalena and Bergeron-Boutin, Olivier and
-    Guo, Fang and others and Stroud, Natalie J and Tucker, Joshua A.
+  authors: Malhotra, Neil, Jaime Settle, Magdalena Wojcieszak, Olivier Bergeron-Boutin,
+    Fang Guo, et al., Natalie J. Stroud, and Joshua A. Tucker
   year: 2026
+  date: '2026-11-13'
   venue: The Journal of Politics
   volume_issue_pages: Firstview
-  doi: 10.1086/735873
+  doi: 10.1086/744929
   type: journal_article
   abstract: 'Both the public and researchers worry that Americans minimize exposure
     to dissimilar viewpoints by severing ties with those who do not share their political
@@ -26,9 +27,9 @@
   - Political Polarization
   awards: []
   links:
-    published: https://www.journals.uchicago.edu/doi/10.1086/735873
+    published: https://www.journals.uchicago.edu/doi/10.1086/744929
     preprint: ''
-    appendix: https://www.journals.uchicago.edu/doi/10.1086/735873#supplementary-materials
+    appendix: https://www.journals.uchicago.edu/doi/10.1086/744929#supplementary-materials
     replication: ''
 - id: tucker-2026-predictors-and-prevalence-of-support-for-white-nat
   title: Predictors and prevalence of support for white nationalism in the United
@@ -40,28 +41,28 @@
   volume_issue_pages: Vol. 657, pp.964-972
   doi: 10.1038/s41586-026-11018-0
   type: journal_article
-  abstract: White nationalism has become increasingly visible in American public life1–10.
+  abstract: White nationalism has become increasingly visible in American public life.
     Yet we lack knowledge of the predictors and prevalence of explicit support for
     this ideology, as survey research has treated it as a latent construct captured
-    through indirect indicators11–15. We introduce and validate a measure that informs
+    through indirect indicators. We introduce and validate a measure that informs
     respondents of the core tenets of the white nationalist movement and then asks
     whether they support the movement. Expressed support is distinct from organizational
     affiliation with the movement, which we do not measure. Here we show with three
     national surveys of non-Hispanic white adults (conducted from 2021 to 2025) that
     support for white nationalism is (1) higher among white people encountering personal
-    hardship and local social distress, consistent with strain theories3,16; (2) unrelated
-    to local racial composition or recent&nbsp;demographic change, complicating status
-    threat accounts4,17,18; and (3) elevated among white people with close friendships
-    primarily online, consistent with theories of extremism driven by online mobilization7,10,19.
-    Support for white nationalism is more common among white people with lower incomes
-    and education, Republicans and conservatives, and those who are politically disaffected.
-    In our national probability sample, prevalence of support&nbsp;was estimated at
-    4.9% of white adults, including 13.5% of white men aged 18–29. Support for white
-    nationalism seems to constitute a discrete dimension of white racial attitudes,
-    and many white people who endorse its core ideas are unaware of the label. Explicit
-    support for white nationalism is uncommon overall, but higher among young white
-    men, disadvantaged and politically disaffected white people, conservatives, Republicans,
-    and those with primarily online friendships.
+    hardship and local social distress, consistent with strain theories; (2) unrelated
+    to local racial composition or recent demographic change, complicating status
+    threat accounts; and (3) elevated among white people with close friendships primarily
+    online, consistent with theories of extremism driven by online mobilization. Support
+    for white nationalism is more common among white people with lower incomes and
+    education, Republicans and conservatives, and those who are politically disaffected.
+    In our national probability sample, prevalence of support was estimated at 4.9%
+    of white adults, including 13.5% of white men aged 18–29. Support for white nationalism
+    seems to constitute a discrete dimension of white racial attitudes, and many white
+    people who endorse its core ideas are unaware of the label. Explicit support for
+    white nationalism is uncommon overall, but higher among young white men, disadvantaged
+    and politically disaffected white people, conservatives, Republicans, and those
+    with primarily online friendships.
   tags:
   - Online Information Environment
   awards: []
@@ -112,13 +113,13 @@
   type: journal_article
   abstract: Millions of people around the world query large language models (LLMs)
     for information. Although several studies have compellingly documented the persuasive
-    potential of these models1–10, there is limited evidence of who or what influences
+    potential of these models, there is limited evidence of who or what influences
     the models themselves, leading to a flurry of concerns about which companies and
     governments build and regulate the models. Here we show through six studies that
     government control of the media across the world already influences the output
     of LLMs via their training data. We use a cross-national audit to show that LLMs
     exhibit a stronger pro-government valence in the languages of countries with lower
-    media freedom than in&nbsp;those with higher media freedom. This result is correlational,
+    media freedom than in those with higher media freedom. This result is correlational,
     so to triangulate the specific mechanism of how state media control can influence
     LLMs, we develop a multi-part case study on China’s media. We demonstrate that
     media scripted and curated by the Chinese state appears in LLM training datasets.
@@ -132,8 +133,8 @@
     conclusion that states and powerful institutions have increased strategic incentives
     to leverage media control in the hopes of shaping LLM output. Government-controlled
     media influences the output of large language models via their training data,
-    and models queried&nbsp;in&nbsp;the languages of countries with lower media freedom
-    show a stronger pro-regime valence than models queried in the languages of countries
+    and models queried in the languages of countries with lower media freedom show
+    a stronger pro-regime valence than models queried in the languages of countries
     with higher media freedom.
   tags:
   - AI
@@ -149,9 +150,10 @@
   authors: Tiago Ventura, Christopher Barrie, Margaret E. Roberts, Christopher Schwarz,
     Joshua A. Tucker
   year: 2026
+  date: '2026-03-21'
   venue: SocArXiv
   volume_issue_pages: ''
-  doi: ''
+  doi: 10.31235/osf.io/4stfw_v1
   type: working_paper
   abstract: 'What happens to information environments when democracies ban social
     media platforms? While a large literature examines information control under authoritarianism,
@@ -348,25 +350,36 @@
     preprint: ''
     appendix: ''
     replication: ''
-- id: casas-etal-nd-state-politics-twitter
-  title: Who Influences The Public Agenda in State Politics? Evidence From 45 Million
-    Twitter Messages
-  authors: Casas, Andreu, Oscar Stuhler, Julia Payson, Joshua A. Tucker, Richard Bonneau,
-    and Jonathan Nagler
-  year: 9998
-  year_display: Forthcoming
+- id: tucker-2026-bottom-up-top-down-determinants-of-issue-attention
+  title: Bottom-Up? Top-Down? Determinants of Issue Attention in State Politics
+  authors: Casas, Andreu, Stuhler, Oscar, Payson, Julia, Tucker, Joshua A., Bonneau,
+    Richard, Nagler, Jonathan
+  year: 2026
+  date: '2026-07-01'
   venue: The Journal of Politics
-  volume_issue_pages: ''
-  doi: ''
+  volume_issue_pages: '88(3): 967-982'
+  doi: 10.1086/735873
   type: journal_article
-  abstract: ''
+  abstract: Who shapes the issue-attention cycle of state legislators? Although state
+    governments make critical policy decisions, data and methodological constraints
+    have limited researchers’ ability to study state-level agenda setting. For this
+    article, we collect more than 122 million Twitter messages sent by state and national
+    actors in 2018 and 2021. We then employ supervised machine learning and time series
+    techniques to study how the issue attention of state lawmakers evolves vis-à-vis
+    various local- and national-level actors. Our findings suggest that state legislators
+    operate at the confluence of national and local influences. In line with arguments
+    highlighting the nationalization of state politics, we find that state legislators
+    are consistently responsive to policy debates among members of Congress. However,
+    despite growing nationalization concerns, we also find strong evidence of issue
+    responsiveness by legislators to members of the public in their states and moderate
+    responsiveness to regional media sources.
   tags:
   - Elite & Mass Political Behavior
   - Data Science Methodology
   awards: []
   links:
-    published: ''
-    preprint: https://www.journals.uchicago.edu/doi/10.1086/735873
+    published: https://www.journals.uchicago.edu/doi/10.1086/735873
+    preprint: ''
     appendix: ''
     replication: ''
 - id: chen-etal-nd-labeling-social-media
@@ -564,7 +577,7 @@
   volume_issue_pages: 1-28
   doi: 10.1017/S1743923X25100111
   type: journal_article
-  abstract: Abstract Past research alerts to the increasingly unpleasant climate surrounding
+  abstract: Past research alerts to the increasingly unpleasant climate surrounding
     public debate on social media. Female politicians, in particular, are reporting
     serious attacks targeted at them. Yet, research offers inconclusive insights regarding
     the gender gap in online incivility. This paper aims to address this gap by comparing
@@ -712,27 +725,27 @@
   volume_issue_pages: 3(10)
   doi: 10.1093/pnasnexus/pgae396
   type: journal_article
-  abstract: Abstract Measuring the impact of online misinformation is challenging.
-    Traditional measures, such as user views or shares on social media, are incomplete
-    because not everyone who is exposed to misinformation is equally likely to believe
-    it. To address this issue, we developed a method that combines survey data with
-    observational Twitter data to probabilistically estimate the number of users both
-    exposed to and likely to believe a specific news story. As a proof of concept,
-    we applied this method to 139 viral news articles and find that although false
-    news reaches an audience with diverse political views, users who are both exposed
-    and receptive to believing false news tend to have more extreme ideologies. These
-    receptive users are also more likely to encounter misinformation earlier than
-    those who are unlikely to believe it. This mismatch between overall user exposure
-    and receptive user exposure underscores the limitation of relying solely on exposure
-    or interaction data to measure the impact of misinformation, as well as the challenge
-    of implementing effective interventions. To demonstrate how our approach can address
-    this challenge, we then conducted data-driven simulations of common interventions
-    used by social media platforms. We find that these interventions are only modestly
-    effective at reducing exposure among users likely to believe misinformation, and
-    their effectiveness quickly diminishes unless implemented soon after misinformation’s
-    initial spread. Our paper provides a more precise estimate of misinformation’s
-    impact by focusing on the exposure of users likely to believe it, offering insights
-    for effective mitigation strategies on social media.
+  abstract: Measuring the impact of online misinformation is challenging. Traditional
+    measures, such as user views or shares on social media, are incomplete because
+    not everyone who is exposed to misinformation is equally likely to believe it.
+    To address this issue, we developed a method that combines survey data with observational
+    Twitter data to probabilistically estimate the number of users both exposed to
+    and likely to believe a specific news story. As a proof of concept, we applied
+    this method to 139 viral news articles and find that although false news reaches
+    an audience with diverse political views, users who are both exposed and receptive
+    to believing false news tend to have more extreme ideologies. These receptive
+    users are also more likely to encounter misinformation earlier than those who
+    are unlikely to believe it. This mismatch between overall user exposure and receptive
+    user exposure underscores the limitation of relying solely on exposure or interaction
+    data to measure the impact of misinformation, as well as the challenge of implementing
+    effective interventions. To demonstrate how our approach can address this challenge,
+    we then conducted data-driven simulations of common interventions used by social
+    media platforms. We find that these interventions are only modestly effective
+    at reducing exposure among users likely to believe misinformation, and their effectiveness
+    quickly diminishes unless implemented soon after misinformation’s initial spread.
+    Our paper provides a more precise estimate of misinformation’s impact by focusing
+    on the exposure of users likely to believe it, offering insights for effective
+    mitigation strategies on social media.
   tags:
   - Online Information Environment
   - Public Opinion
@@ -751,23 +764,23 @@
   volume_issue_pages: '625: 548-556'
   doi: 10.1038/s41586-023-06883-y
   type: journal_article
-  abstract: AbstractConsiderable scholarly attention has been paid to understanding
-    belief in online misinformation1,2, with a particular focus on social networks.
-    However, the dominant role of search engines in the information environment remains
-    underexplored, even though the use of online search to evaluate the veracity of
-    information is a central component of media literacy interventions3–5. Although
-    conventional wisdom suggests that searching online when evaluating misinformation
-    would reduce belief in it, there is little empirical evidence to evaluate this
-    claim. Here, across five experiments, we present consistent evidence that online
-    search to evaluate the truthfulness of false news articles actually increases
-    the probability of believing them. To shed light on this relationship, we combine
-    survey data with digital trace data collected using a custom browser extension.
-    We find that the search effect is concentrated among individuals for whom search
-    engines return lower-quality information. Our results indicate that those who
-    search online to evaluate misinformation risk falling into data voids, or informational
-    spaces in which there is corroborating evidence from low-quality sources. We also
-    find consistent evidence that searching online to evaluate news increases belief
-    in true news from low-quality sources, but inconsistent evidence that it increases
+  abstract: Considerable scholarly attention has been paid to understanding belief
+    in online misinformation, with a particular focus on social networks. However,
+    the dominant role of search engines in the information environment remains underexplored,
+    even though the use of online search to evaluate the veracity of information is
+    a central component of media literacy interventions. Although conventional wisdom
+    suggests that searching online when evaluating misinformation would reduce belief
+    in it, there is little empirical evidence to evaluate this claim. Here, across
+    five experiments, we present consistent evidence that online search to evaluate
+    the truthfulness of false news articles actually increases the probability of
+    believing them. To shed light on this relationship, we combine survey data with
+    digital trace data collected using a custom browser extension. We find that the
+    search effect is concentrated among individuals for whom search engines return
+    lower-quality information. Our results indicate that those who search online to
+    evaluate misinformation risk falling into data voids, or informational spaces
+    in which there is corroborating evidence from low-quality sources. We also find
+    consistent evidence that searching online to evaluate news increases belief in
+    true news from low-quality sources, but inconsistent evidence that it increases
     belief in true news from mainstream sources. Our findings highlight the need for
     media literacy programmes to ground their recommendations in empirically tested
     strategies and for search engines to invest in solutions to the challenges identified
@@ -829,9 +842,9 @@
   volume_issue_pages: '32(3): 345-60'
   doi: 10.1017/pan.2023.42
   type: journal_article
-  abstract: AbstractWe present a method for estimating the ideology of political YouTube
-    videos. The subfield of estimating ideology as a latent variable has often focused
-    on traditional actors such as legislators, while more recent work has used social
+  abstract: We present a method for estimating the ideology of political YouTube videos.
+    The subfield of estimating ideology as a latent variable has often focused on
+    traditional actors such as legislators, while more recent work has used social
     media data to estimate the ideology of ordinary users, political elites, and media
     sources. We build on this work to estimate the ideology of a political YouTube
     video. First, we start with a matrix of political Reddit posts linking to YouTube
@@ -865,8 +878,8 @@
   volume_issue_pages: '625(7993): 134-147'
   doi: 10.1038/s41586-023-06840-9
   type: journal_article
-  abstract: AbstractScientific evidence regularly guides policy decisions1, with behavioural
-    science increasingly part of this process2. In April 2020, an influential paper3
+  abstract: Scientific evidence regularly guides policy decisions, with behavioural
+    science increasingly part of this process. In April 2020, an influential paper
     proposed 19 policy recommendations (‘claims’) detailing how evidence from behavioural
     science could contribute to efforts to reduce impacts and end the COVID-19 pandemic.
     Here we assess 747 pandemic-related research articles that empirically investigated
@@ -991,25 +1004,24 @@
   volume_issue_pages: '620(7972): 137-144'
   doi: 10.1038/s41586-023-06297-w
   type: journal_article
-  abstract: AbstractMany critics raise concerns about the prevalence of ‘echo chambers’
-    on social media and their potential role in increasing political polarization.
-    However, the lack of available data and the challenges of conducting large-scale
-    field experiments have made it difficult to assess the scope of the problem1,2.
-    Here we present data from 2020 for the entire population of active adult Facebook
-    users in the USA showing that content from ‘like-minded’ sources constitutes the
-    majority of what people see on the platform, although political information and
-    news represent only a small fraction of these exposures. To evaluate a potential
-    response to concerns about the effects of echo chambers, we conducted a multi-wave
-    field experiment on Facebook among 23,377 users for whom we reduced exposure to
-    content from like-minded sources during the 2020 US presidential election by about
-    one-third. We found that the intervention increased their exposure to content
-    from cross-cutting sources and decreased exposure to uncivil language, but had
-    no measurable effects on eight preregistered attitudinal measures such as affective
-    polarization, ideological extremity, candidate evaluations and belief in false
-    claims. These precisely estimated results suggest that although exposure to content
-    from like-minded sources on social media is common, reducing its prevalence during
-    the 2020 US presidential election did not correspondingly reduce polarization
-    in beliefs or attitudes.
+  abstract: Many critics raise concerns about the prevalence of ‘echo chambers’ on
+    social media and their potential role in increasing political polarization. However,
+    the lack of available data and the challenges of conducting large-scale field
+    experiments have made it difficult to assess the scope of the problem. Here we
+    present data from 2020 for the entire population of active adult Facebook users
+    in the USA showing that content from ‘like-minded’ sources constitutes the majority
+    of what people see on the platform, although political information and news represent
+    only a small fraction of these exposures. To evaluate a potential response to
+    concerns about the effects of echo chambers, we conducted a multi-wave field experiment
+    on Facebook among 23,377 users for whom we reduced exposure to content from like-minded
+    sources during the 2020 US presidential election by about one-third. We found
+    that the intervention increased their exposure to content from cross-cutting sources
+    and decreased exposure to uncivil language, but had no measurable effects on eight
+    preregistered attitudinal measures such as affective polarization, ideological
+    extremity, candidate evaluations and belief in false claims. These precisely estimated
+    results suggest that although exposure to content from like-minded sources on
+    social media is common, reducing its prevalence during the 2020 US presidential
+    election did not correspondingly reduce polarization in beliefs or attitudes.
   tags:
   - Online Information Environment
   - Political Polarization
@@ -1069,8 +1081,8 @@
   volume_issue_pages: 14(62)
   doi: 10.1038/s41467-022-35576-9
   type: journal_article
-  abstract: 'AbstractThere is widespread concern that foreign actors are using social
-    media to interfere in elections worldwide. Yet data have been unavailable to investigate
+  abstract: 'There is widespread concern that foreign actors are using social media
+    to interfere in elections worldwide. Yet data have been unavailable to investigate
     links between exposure to foreign influence campaigns and political behavior.
     Using longitudinal survey data from US respondents linked to their Twitter feeds,
     we quantify the relationship between exposure to the Russian foreign influence
@@ -1105,15 +1117,15 @@
   volume_issue_pages: '31(4): 642-50'
   doi: 10.1017/pan.2022.27
   type: journal_article
-  abstract: AbstractMany large survey courses rely on multiple professors or teaching
-    assistants to judge student responses to open-ended questions. Even following
-    best practices, students with similar levels of conceptual understanding can receive
-    widely varying assessments from different graders. We detail how this can occur
-    and argue that it is an example of differential item functioning (or interpersonal
-    incomparability), where graders interpret the same possible grading range differently.
-    Using both actual assessment data from a large survey course in Comparative Politics
-    and simulation methods, we show that the bias can be corrected by a small number
-    of “bridging” observations across graders. We conclude by offering best practices
+  abstract: Many large survey courses rely on multiple professors or teaching assistants
+    to judge student responses to open-ended questions. Even following best practices,
+    students with similar levels of conceptual understanding can receive widely varying
+    assessments from different graders. We detail how this can occur and argue that
+    it is an example of differential item functioning (or interpersonal incomparability),
+    where graders interpret the same possible grading range differently. Using both
+    actual assessment data from a large survey course in Comparative Politics and
+    simulation methods, we show that the bias can be corrected by a small number of
+    “bridging” observations across graders. We conclude by offering best practices
     for fair assessment in large survey courses.
   tags:
   - Elections & Voting
@@ -1133,8 +1145,8 @@
   volume_issue_pages: '22(4): 371-395'
   doi: 10.1017/spq.2022.1
   type: journal_article
-  abstract: AbstractState governments are tasked with making important policy decisions
-    in the United States. How do state legislators use their public communications—particularly
+  abstract: State governments are tasked with making important policy decisions in
+    the United States. How do state legislators use their public communications—particularly
     social media—to engage with policy debates? Due to previous data limitations,
     we lack systematic information about whether and how state legislators publicly
     discuss policy and how this behavior varies across contexts. Using Twitter data
@@ -1335,7 +1347,7 @@
   venue: Workshop Proceedings of the 16th International AAAI Conference on Web and
     Social Media
   volume_issue_pages: ''
-  doi: '10.36190'
+  doi: 10.36190/2022.68
   type: journal_article
   abstract: Examined traffic patterns to The Gateway Pundit, a far-right news site,
     using 68 million visits collected over one month. Search engines and social media
@@ -1346,7 +1358,7 @@
   - Media Consumption
   awards: []
   links:
-    published: https://doi.org/10.36190
+    published: https://doi.org/10.36190/2022.68
     preprint: ''
     appendix: ''
     replication: ''
@@ -1385,8 +1397,8 @@
   volume_issue_pages: 118(25)
   doi: 10.1073/pnas.2022819118
   type: journal_article
-  abstract: 'SignificanceAmid growing belief that social media exacerbates polarization,
-    little is known about the causal effects of social media on ethnic outgroup attitudes.
+  abstract: 'Amid growing belief that social media exacerbates polarization, little
+    is known about the causal effects of social media on ethnic outgroup attitudes.
     Through an experiment in Bosnia and Herzegovina where users refrained from Facebook
     usage during 1 wk of heightened identity salience, we find that—counter expectations—people
     who deactivated their accounts reported lower outgroup regard than the group that
@@ -1467,19 +1479,19 @@
   volume_issue_pages: '8(2): 161-71'
   doi: 10.1017/XPS.2020.13
   type: journal_article
-  abstract: 'AbstractA growing body of research explores the factors that affect when
-    corrupt politicians are held accountable by voters. Most studies, however, focus
-    on one or few factors in isolation, leaving incomplete our understanding of whether
-    they condition each other. To address this, we embedded rich conjoint candidate
-    choice experiments into surveys in Argentina, Chile, and Uruguay. We test the
-    importance of two contextual factors thought to mitigate voters’ punishment of
-    corrupt politicians: how widespread corruption is and whether it brings side benefits.
-    Like other scholars, we find that corruption decreases candidate support substantially.
-    But, we also find that information that corruption is widespread does not lessen
-    the sanction applied against corruption, whereas information about the side benefits
-    from corruption does, and does so to a similar degree as the mitigating role of
-    permissible attitudes toward bribery. Moreover, those who stand to gain from these
-    side benefits are less likely to sanction corruption.'
+  abstract: 'A growing body of research explores the factors that affect when corrupt
+    politicians are held accountable by voters. Most studies, however, focus on one
+    or few factors in isolation, leaving incomplete our understanding of whether they
+    condition each other. To address this, we embedded rich conjoint candidate choice
+    experiments into surveys in Argentina, Chile, and Uruguay. We test the importance
+    of two contextual factors thought to mitigate voters’ punishment of corrupt politicians:
+    how widespread corruption is and whether it brings side benefits. Like other scholars,
+    we find that corruption decreases candidate support substantially. But, we also
+    find that information that corruption is widespread does not lessen the sanction
+    applied against corruption, whereas information about the side benefits from corruption
+    does, and does so to a similar degree as the mitigating role of permissible attitudes
+    toward bribery. Moreover, those who stand to gain from these side benefits are
+    less likely to sanction corruption.'
   tags:
   - Online Information Environment
   - Public Opinion
@@ -1576,7 +1588,7 @@
     Age or Digital Literacy?'
   authors: Munger, Kevin, Ishita Gopal, Jonathan Nagler, and Joshua A. Tucker
   year: 2021
-  venue: Research and Politics
+  venue: Research & Politics
   volume_issue_pages: 8(2)
   doi: 10.1177/20531680211016968
   type: journal_article
@@ -1966,7 +1978,7 @@
     Joshua A. Tucker, Sander van der Linden, Paul van Lange, Kim A. Weeden, Michael
     J. A. Wohl, Jamil Zaki, Sean R. Zion, and Robb Willer
   year: 2020
-  venue: Nature Human Behavior
+  venue: Nature Human Behaviour
   volume_issue_pages: '2020(4): 460-71'
   doi: 10.1038/s41562-020-0884-z
   type: journal_article
@@ -2176,22 +2188,22 @@
   volume_issue_pages: '100(2): 494-523'
   doi: 10.1111/ssqu.12597
   type: journal_article
-  abstract: ObjectiveMacro‐level studies have consistently found a connection between
+  abstract: 'Objective: Macro‐level studies have consistently found a connection between
     economic crises and support for far‐right parties. However, research on the micro
     foundations for this electoral support has generally found little or no correlation
-    between an individual's economic environment and far‐right voting. We test one
+    between an individual''s economic environment and far‐right voting. We test one
     possible explanation for this seeming paradox, namely, that determinants of far‐right
-    identification differ across time and particularly in times of crisis.MethodsUtilizing
-    traditional representative data from Eurobarometer surveys in a manner that strips
-    away confounding issues generally found in the extant literature, we directly
-    test whether individuals concerned about their personal economic situation, or
-    that of their country, are more likely to identify with far‐right ideological
-    beliefs during economic crises.ResultsUltimately, we find little evidence to support
-    the claim that the Great Recession of 2007–2009 and its aftermath shifted the
-    determinants of support for far‐right ideology, though prospective pocketbook
-    concerns do increase the likelihood of identifying with the far right.ConclusionsWe
-    discuss the implications of these findings and offer additional avenues for future
-    research.
+    identification differ across time and particularly in times of crisis. Methods:
+    Utilizing traditional representative data from Eurobarometer surveys in a manner
+    that strips away confounding issues generally found in the extant literature,
+    we directly test whether individuals concerned about their personal economic situation,
+    or that of their country, are more likely to identify with far‐right ideological
+    beliefs during economic crises. Results: Ultimately, we find little evidence to
+    support the claim that the Great Recession of 2007–2009 and its aftermath shifted
+    the determinants of support for far‐right ideology, though prospective pocketbook
+    concerns do increase the likelihood of identifying with the far right. Conclusions:
+    We discuss the implications of these findings and offer additional avenues for
+    future research.'
   tags:
   - Public Opinion
   - Elections & Voting

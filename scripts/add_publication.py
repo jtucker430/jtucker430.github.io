@@ -41,6 +41,7 @@ HEADERS = {
 
 # All known topic tags used on the site
 KNOWN_TAGS = [
+    "AI",
     "Data Science Methodology",
     "Elections & Voting",
     "Elite & Mass Political Behavior",
@@ -117,24 +118,46 @@ def _extract_year(soup: BeautifulSoup, url: str) -> str:
     return ""
 
 
+def _extract_date(soup: BeautifulSoup) -> str:
+    """Full publication date (YYYY-MM-DD) from page metadata, or "" if not stated."""
+    for prop in ("citation_online_date", "citation_publication_date",
+                 "article:published_time", "DC.date"):
+        tag = soup.find("meta", property=prop) or soup.find("meta", attrs={"name": prop})
+        if tag and tag.get("content"):
+            parsed = _parse_iso_or_common(tag["content"].strip().replace("/", "-"))
+            if parsed:
+                return parsed
+    return ""
+
+
+def _clean_abstract(text: str) -> str:
+    """Drop a section heading the page ran into the text ("AbstractWe present…")
+    and non-breaking spaces."""
+    text = text.replace("\xa0", " ").replace("&nbsp;", " ")
+    # Only when a capital follows, so "Summary statistics show…" is left alone.
+    text = re.sub(r"^\s*(Abstract|Significance|Summary)\s*[:.]?\s*(?=[A-Z])", "", text)
+    text = re.sub(r"\s+([.,;:])", r"\1", text)  # gap left where a superscript was removed
+    return re.sub(r"[ \t]{2,}", " ", text).strip()
+
+
 def _extract_abstract(soup: BeautifulSoup) -> str:
     """Try to find an abstract on the page."""
     # citation_abstract meta (used by many journals and preprint servers)
     for name in ("citation_abstract", "DC.description", "description"):
         tag = soup.find("meta", attrs={"name": name})
         if tag and tag.get("content") and len(tag["content"]) > 80:
-            return tag["content"].strip()
+            return _clean_abstract(tag["content"])
     # OG description
     tag = soup.find("meta", property="og:description")
     if tag and tag.get("content") and len(tag["content"]) > 80:
-        return tag["content"].strip()
-    # Look for a div/section with 'abstract' in its id or class
-    for el in soup.find_all(id=re.compile(r"abstract", re.I)):
-        text = el.get_text(strip=True)
-        if len(text) > 80:
-            return text[:2000]
-    for el in soup.find_all(class_=re.compile(r"abstract", re.I)):
-        text = el.get_text(strip=True)
+        return _clean_abstract(tag["content"])
+    # Look for a div/section with 'abstract' in its id or class.
+    # Superscripts in an abstract are reference numbers ("public life1–10"); drop them.
+    for el in (soup.find_all(id=re.compile(r"abstract", re.I))
+               + soup.find_all(class_=re.compile(r"abstract", re.I))):
+        for sup in el.find_all("sup"):
+            sup.decompose()
+        text = _clean_abstract(el.get_text(" ", strip=True))
         if len(text) > 80:
             return text[:2000]
     return ""
@@ -205,6 +228,7 @@ def fetch_publication_metadata(url: str) -> dict:
         "title": title,
         "authors": _extract_authors(soup),
         "year": _extract_year(soup, url),
+        "date": _extract_date(soup),
         "venue": _extract_venue(soup),
         "abstract": _extract_abstract(soup),
         "doi": _extract_doi(soup, url),
@@ -280,6 +304,16 @@ def prompt_all_fields(prefill: dict) -> dict | None:
     except ValueError:
         year = 0
 
+    # Without a date an entry sorts below every dated entry of the same year,
+    # so a new paper would not show under "Recent Publications".
+    date_raw = Prompt.ask(
+        "Publication date YYYY-MM-DD (orders the paper within its year; Enter to skip)",
+        default=prefill.get("date", ""),
+    ).strip()
+    pub_date = date_raw if re.fullmatch(r"\d{4}-\d{2}-\d{2}", date_raw) else ""
+    if date_raw and not pub_date:
+        console.print("[yellow]Date not in YYYY-MM-DD form; left blank.[/yellow]")
+
     venue = Prompt.ask("Venue (journal, publisher, or archive)", default=prefill.get("venue", ""))
     vol_issue_pages = Prompt.ask("Volume / Issue / Pages (e.g. Vol. 12, No. 3, pp. 45–67)", default="")
     doi   = Prompt.ask("DOI (just the identifier, not the full URL)", default=prefill.get("doi", ""))
@@ -314,11 +348,15 @@ def prompt_all_fields(prefill: dict) -> dict | None:
     slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:50]
     pub_id = f"tucker-{year_for_id}-{slug}"
 
-    return {
+    entry = {
         "id": pub_id,
         "title": title,
         "authors": authors,
         "year": year,
+    }
+    if pub_date:
+        entry["date"] = pub_date
+    entry.update({
         "venue": venue,
         "volume_issue_pages": vol_issue_pages,
         "doi": doi,
@@ -327,7 +365,8 @@ def prompt_all_fields(prefill: dict) -> dict | None:
         "tags": tags,
         "awards": [],
         "links": links,
-    }
+    })
+    return entry
 
 
 # ---------------------------------------------------------------------------

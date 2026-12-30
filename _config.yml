@@ -82,6 +82,9 @@ exclude:
   - Rakefile
   - README
   - tmp
+  # Maintenance files: not part of the public site
+  - scripts
+  - CLAUDE.md
 
 # Collections
 collections:
