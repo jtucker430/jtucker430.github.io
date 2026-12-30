@@ -1,4 +1,4 @@
-- id: tucker-2026-political-unfriending-on-facebook-evidence-from-ov
+- id: malhotra-etal-2026-political-unfriending
   title: 'Political Unfriending on Facebook: Evidence from over 180 Million Users'
   authors: Malhotra, Neil, Jaime Settle, Magdalena Wojcieszak, Olivier Bergeron-Boutin,
     Fang Guo, et al., Natalie J. Stroud, and Joshua A. Tucker
@@ -25,18 +25,13 @@
   - partisanship
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Online Information Environment
-  - Partisanship
-  - Political Polarization
   awards: []
   links:
     published: https://www.journals.uchicago.edu/doi/10.1086/744929
     preprint: ''
     appendix: https://www.journals.uchicago.edu/doi/10.1086/744929#supplementary-materials
     replication: ''
-- id: tucker-2026-predictors-and-prevalence-of-support-for-white-nat
+- id: egan-etal-2026-white-nationalism-support
   title: Predictors and prevalence of support for white nationalism in the United
     States
   authors: Egan, Patrick J., Bisbee, James, Tucker, Joshua A.
@@ -73,15 +68,13 @@
   - methods
   region:
   - united-states
-  tags:
-  - Online Information Environment
   awards: []
   links:
     published: https://www.nature.com/articles/s41586-026-11018-0
     preprint: ''
     appendix: ''
     replication: https://doi.org/10.7910/DVN/J6G51T
-- id: tucker-2026-evaluating-echo-chambers-rabbit-holes-and-radicali
+- id: brown-etal-2026-echo-chambers-rabbit-holes
   title: Evaluating Echo Chambers, Rabbit Holes, and Radicalization Pathways on YouTube
   authors: Megan Brown, James Bisbee, Angela Lai, Richard Bonneau, Jonathan Nagler,
     Joshua A. Tucker
@@ -107,16 +100,13 @@
   - methods
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Political Polarization
   awards: []
   links:
     published: https://www.tandfonline.com/doi/full/10.1080/10584609.2026.2671765
     preprint: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4114905
     appendix: https://www.tandfonline.com/action/downloadSupplement?doi=10.1080%2F10584609.2026.2671765&file=upcp_a_2671765_sm2819.pdf
     replication: ''
-- id: tucker-2026-state-media-control-influences-large-language-mode
+- id: waight-etal-2026-state-media-llms
   title: State media control influences large language models
   authors: Waight, Hannah, Yang, Eddie, Yuan, Yin, Messing, Solomon, Roberts, Margaret
     E., Stewart, Brandon M., Tucker, Joshua A.
@@ -157,9 +147,6 @@
   region:
   - cross-national
   - asia
-  tags:
-  - AI
-  - Online Information Environment
   awards:
   - 2027 Robert M. Howard Award, Southern Political Science Association
   links:
@@ -167,7 +154,7 @@
     preprint: ''
     appendix: https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-10506-7/MediaObjects/41586_2026_10506_MOESM1_ESM.pdf
     replication: https://doi.org/10.7910/DVN/NECR2K
-- id: tucker-2026-the-partisan-effects-of-social-media-bans
+- id: ventura-etal-2026-social-media-bans
   title: The Partisan Effects of Social Media Bans
   authors: Tiago Ventura, Christopher Barrie, Margaret E. Roberts, Christopher Schwarz,
     Joshua A. Tucker
@@ -194,18 +181,13 @@
   - protest
   region:
   - latin-america
-  tags:
-  - Elite & Mass Political Behavior
-  - Online Information Environment
-  - Partisanship
-  - Political Polarization
   awards: []
   links:
     published: ''
     preprint: https://osf.io/preprints/socarxiv/4stfw_v1
     appendix: ''
     replication: ''
-- id: tucker-2026-how-deceptive-online-networks-reached-millions-in-
+- id: appel-etal-2026-deceptive-online-networks
   title: How deceptive online networks reached millions in the US 2020 elections
   authors: Appel, Ruth E., Kim, Young Mie, Pan, Jennifer, Xu, Yiqing, Nimmo, Ben,
     Thomas, Daniel Robert, Allcott, Hunt, Barberá, Pablo, Brown, Taylor, Crespo-Tenorio,
@@ -238,10 +220,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Foreign Influence Campaigns
-  - Online Information Environment
   awards: []
   links:
     published: https://www.nature.com/articles/s41562-026-02435-2
@@ -276,17 +254,13 @@
   also: []
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
-  - Elections & Voting
   awards: []
   links:
     published: https://www.science.org/doi/10.1126/sciadv.adz6502
     preprint: ''
     appendix: ''
     replication: ''
-- id: tucker-2025-it-works-when-it-works-measuring-the-direct-andind
+- id: sanderson-etal-2025-ai-labels
   title: 'It Works When It Works: Measuring the Direct and Indirect Effects of AI
     Labels on Political Images'
   authors: Sanderson, Zeve, Zhong, Wei, and Tucker, Joshua A.
@@ -312,8 +286,6 @@
   - news-veracity
   region:
   - none
-  tags:
-  - Online Information Environment
   awards: []
   links:
     published: ''
@@ -335,10 +307,6 @@
     algorithmic curation to foreign influence operations, offering both empirical
     findings and policy recommendations for strengthening democratic institutions
     in the digital age.
-  tags:
-  - Foreign Influence Campaigns
-  - Online Information Environment
-  - Political Polarization
   awards: []
   links:
     published: ''
@@ -360,9 +328,6 @@
     economic preferences, and social attitudes decades after the fall of the Berlin
     Wall. The book provides a systematic framework for understanding how historical
     legacies influence contemporary political behavior.
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   notes: 'Reviewed in: Foreign Affairs, Slavic Review, The Journal of Politics, Democratization,
     TRT World Research Centre, Democratization (Russian), J-STAGE (Japanese).'
@@ -387,9 +352,6 @@
     role in vote choice. Tucker demonstrates that voters respond to local economic
     conditions in systematic and predictable ways, contributing to our understanding
     of democratic accountability in new democracies.
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   notes: 'Reviewed in: Perspectives on Politics; Comparative Political Studies; The
     Journal of Politics; Foreign Affairs; Slavic Review; The Russia Review; Canadian
@@ -419,17 +381,13 @@
   - methods
   region:
   - cross-national
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Media Consumption
   awards: []
   links:
     published: ''
     preprint: ''
     appendix: ''
     replication: ''
-- id: tucker-2026-bottom-up-top-down-determinants-of-issue-attention
+- id: casas-etal-2026-bottom-up-top-down
   title: Bottom-Up? Top-Down? Determinants of Issue Attention in State Politics
   authors: Casas, Andreu, Stuhler, Oscar, Payson, Julia, Tucker, Joshua A., Bonneau,
     Richard, Nagler, Jonathan
@@ -457,9 +415,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Data Science Methodology
   awards: []
   links:
     published: https://www.journals.uchicago.edu/doi/10.1086/735873
@@ -485,9 +440,6 @@
   also: []
   region:
   - none
-  tags:
-  - Data Science Methodology
-  - Online Information Environment
   awards: []
   links:
     published: ''
@@ -513,8 +465,6 @@
   - polarization
   region:
   - none
-  tags:
-  - Media Consumption
   awards: []
   links:
     published: ''
@@ -552,12 +502,6 @@
   - news-veracity
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Media Consumption
-  - Online Information Environment
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/10659129251314052
@@ -584,9 +528,6 @@
   - polarization
   region:
   - latin-america
-  tags:
-  - Online Information Environment
-  - Elections & Voting
   awards:
   - 2024 Paul Lazarsfeld Best Paper Award, APSA Political Communication
   - 2024 Best Paper Award, APSA Information Technology and Politics
@@ -630,12 +571,6 @@
   - ai
   region:
   - post-communist
-  tags:
-  - Data Science Methodology
-  - Foreign Influence Campaigns
-  - Media Consumption
-  - Online Information Environment
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.1177/00491241251340080
@@ -669,17 +604,13 @@
   also: []
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/1532673X241295688
     preprint: ''
     appendix: ''
     replication: ''
-- id: luhiste-etal-2025-gender-fame
+- id: luhiste-etal-2026-gender-fame
   title: When Does Fame Not Matter? Examining Gender Differences in Politicians' Social
     Media Experiences
   authors: Lühiste, Maarja, Stiene Praet, Sebastian Adrian Popa, Yannis Theocharis,
@@ -711,9 +642,6 @@
   - methods
   region:
   - cross-national
-  tags:
-  - Data Science Methodology
-  - Elite & Mass Political Behavior
   awards: []
   links:
     published: https://doi.org/10.1017/S1743923X25100111
@@ -740,10 +668,6 @@
   - polarization
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
-  - Partisanship
   awards:
   - 2026 Miller Prize, Society for Political Methodology
   links:
@@ -771,9 +695,6 @@
   - elections
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Elections & Voting
   awards: []
   links:
     published: https://www.sciencedirect.com/science/article/pii/S0261379425000137
@@ -805,8 +726,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -848,8 +767,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Media Consumption
   awards: []
   links:
     published: https://doi.org/10.51685/jqd.2024.icwsm.2
@@ -891,9 +808,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Public Opinion
   awards: []
   links:
     published: https://doi.org/10.1093/pnasnexus/pgae396
@@ -935,9 +849,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
   awards: []
   links:
     published: https://doi.org/10.1038/s41586-023-06883-y
@@ -977,10 +888,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1073/pnas.2321584121
@@ -1016,12 +923,6 @@
   - polarization
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Media Consumption
-  - Online Information Environment
-  - Political Polarization
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1017/pan.2023.42
@@ -1063,12 +964,6 @@
   also: []
   region:
   - none
-  tags:
-  - Media Consumption
-  - Online Information Environment
-  - Political Polarization
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1038/s41586-023-06840-9
@@ -1101,9 +996,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/01461672221114222
@@ -1142,12 +1034,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
-  - Political Polarization
-  - Elections & Voting
-  - Partisanship
   awards:
   - 2024 Political Ties Award, APSA Political Networks
   links:
@@ -1186,12 +1072,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Public Opinion
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1126/science.abp9364
@@ -1234,11 +1114,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1038/s41586-023-06297-w
@@ -1274,12 +1149,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
-  - Political Polarization
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1126/science.add8424
@@ -1316,14 +1185,6 @@
   region:
   - united-states
   - post-communist
-  tags:
-  - Elite & Mass Political Behavior
-  - Foreign Influence Campaigns
-  - Online Information Environment
-  - Political Polarization
-  - Public Opinion
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1038/s41467-022-35576-9
@@ -1353,8 +1214,6 @@
   - methods
   region:
   - none
-  tags:
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1017/pan.2022.27
@@ -1388,8 +1247,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
   awards: []
   links:
     published: https://doi.org/10.1017/spq.2022.1
@@ -1424,11 +1281,6 @@
   - elites-online
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Media Consumption
-  - Online Information Environment
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1126/sciadv.abn9418
@@ -1452,8 +1304,6 @@
   also: []
   region:
   - none
-  tags:
-  - Data Science Methodology
   awards: []
   links:
     published: https://doi.org/10.48550/arXiv.2210.15172
@@ -1487,10 +1337,6 @@
   - polarization
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.54501/jots.v1i3.60
@@ -1517,9 +1363,6 @@
   also: []
   region:
   - western-europe
-  tags:
-  - Media Consumption
-  - Public Opinion
   awards: []
   links:
     published: https://doi.org/10.1017/XPS.2020.41
@@ -1554,9 +1397,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
   awards: []
   links:
     published: https://doi.org/10.1126/sciadv.abl3844
@@ -1586,11 +1426,6 @@
   - polarization
   region:
   - western-europe
-  tags:
-  - Online Information Environment
-  - Public Opinion
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1017/S0007123420000198
@@ -1617,8 +1452,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Media Consumption
   awards: []
   links:
     published: https://doi.org/10.36190/2022.68
@@ -1648,8 +1481,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Data Science Methodology
   awards: []
   links:
     published: ''
@@ -1678,8 +1509,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Political Polarization
   awards:
   - 2022 Best Article Award, APSA Information Technology and Politics
   links:
@@ -1689,7 +1518,8 @@
     replication: ''
 - id: yildirim-etal-2021-suspension-warnings
   title: 'Short of Suspension: How Suspension Warnings Can Reduce Hate Speech on Twitter'
-  authors: Yildrim, Mikdat, Jonathan Nagler, Richard Bonneau, and Joshua A. Tucker
+  authors: Yildirim, Mustafa Mikdat, Jonathan Nagler, Richard Bonneau, and Joshua
+    A. Tucker
   year: 2021
   venue: Perspectives on Politics
   volume_issue_pages: 1-13
@@ -1715,8 +1545,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Political Polarization
   awards: []
   links:
     published: https://doi.org/10.1017/S1537592721002589
@@ -1743,9 +1571,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Data Science Methodology
-  - Online Information Environment
   awards: []
   links:
     published: ''
@@ -1777,10 +1602,6 @@
   also: []
   region:
   - latin-america
-  tags:
-  - Online Information Environment
-  - Public Opinion
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1017/XPS.2020.13
@@ -1811,9 +1632,6 @@
   - polarization
   region:
   - cross-national
-  tags:
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.51685/jqd.2021.017
@@ -1843,10 +1661,6 @@
   - polarization
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Online Information Environment
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.51685/jqd.2021.006
@@ -1875,8 +1689,6 @@
   - polarization
   region:
   - none
-  tags:
-  - Media Consumption
   awards: []
   links:
     published: https://doi.org/10.1145/3449085
@@ -1916,9 +1728,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1177/20531680211016968
@@ -1950,9 +1759,6 @@
   - polarization
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.37016/mr-2020-77
@@ -1980,10 +1786,6 @@
   - hate-speech-extremism
   region:
   - mena
-  tags:
-  - Political Polarization
-  - Partisanship
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1017/S0043887120000295
@@ -2007,9 +1809,6 @@
   - news-veracity
   region:
   - none
-  tags:
-  - Data Science Methodology
-  - Online Information Environment
   awards: []
   links:
     published: ''
@@ -2033,16 +1832,13 @@
   - communist-legacies
   region:
   - post-communist
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.1080/10758216.2020.1812404
     preprint: ''
     appendix: ''
     replication: ''
-- id: praet-etal-2021-facebook-page-likes
+- id: praet-etal-2022-facebook-page-likes
   title: What's Not to Like? Facebook Page Likes Reveal Limited Polarization in Lifestyle
     Preferences
   authors: Praet, Stiene, Andy Guess, Joshua A. Tucker, Richard Bonneau, and Jonathan
@@ -2062,8 +1858,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Political Polarization
   awards: []
   links:
     published: https://doi.org/10.1080/10584609.2021.1994066
@@ -2090,9 +1884,6 @@
   - polarization
   region:
   - none
-  tags:
-  - Media Consumption
-  - Online Information Environment
   awards: []
   links:
     published: https://doi.org/10.1111/sipr.12077
@@ -2122,10 +1913,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Data Science Methodology
-  - Political Polarization
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1561/100.00019045
@@ -2155,9 +1942,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Political Polarization
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1126/science.abe1715
@@ -2189,9 +1973,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.1177/0010414019879954
@@ -2219,11 +2000,6 @@
   - methods
   region:
   - cross-national
-  tags:
-  - Data Science Methodology
-  - Foreign Influence Campaigns
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1126/sciadv.abb5824
@@ -2255,10 +2031,6 @@
   also: []
   region:
   - western-europe
-  tags:
-  - Elite & Mass Political Behavior
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1111/pops.12651
@@ -2288,12 +2060,6 @@
   region:
   - united-states
   - post-communist
-  tags:
-  - Foreign Influence Campaigns
-  - Media Consumption
-  - Post-Communist Politics
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/1940161220912682
@@ -2321,11 +2087,6 @@
   - polarization
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Political Polarization
-  - Public Opinion
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1093/poq/nfaa008
@@ -2359,8 +2120,6 @@
   also: []
   region:
   - none
-  tags:
-  - Public Opinion
   awards:
   - Top 15 Public Relations Insight publications of 2020, Institute for Publication
     Relations
@@ -2391,9 +2150,6 @@
   - elections
   region:
   - united-states
-  tags:
-  - Elections & Voting
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1017/S1537592719002603
@@ -2427,11 +2183,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Data Science Methodology
-  - Elite & Mass Political Behavior
-  - Foreign Influence Campaigns
-  - Online Information Environment
   awards: []
   links:
     published: https://doi.org/10.1017/S0003055419000352
@@ -2459,8 +2210,6 @@
   - methods
   region:
   - western-europe
-  tags:
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1111/ajps.12436
@@ -2490,10 +2239,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/2158244019832705
@@ -2527,13 +2272,6 @@
   - methods
   region:
   - post-communist
-  tags:
-  - Data Science Methodology
-  - Elite & Mass Political Behavior
-  - Foreign Influence Campaigns
-  - Online Information Environment
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.1177/2158244019827715
@@ -2565,12 +2303,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Foreign Influence Campaigns
-  - Media Consumption
-  - Online Information Environment
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1126/sciadv.aau4586
@@ -2608,10 +2340,6 @@
   - hate-speech-extremism
   region:
   - western-europe
-  tags:
-  - Public Opinion
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1111/ssqu.12597
@@ -2637,10 +2365,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Data Science Methodology
-  - Online Information Environment
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1080/10584609.2018.1504840
@@ -2668,11 +2392,6 @@
   - elites-online
   region:
   - latin-america
-  tags:
-  - Elite & Mass Political Behavior
-  - Online Information Environment
-  - Politics of Authoritarianism
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1017/psrm.2018.3
@@ -2705,10 +2424,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Public Opinion
-  - Post-Communist Politics
-  - Elite & Mass Political Behavior
   awards: []
   links:
     published: https://doi.org/10.1080/1060586X.2019.1660491
@@ -2753,9 +2468,6 @@
   region:
   - post-communist
   - western-europe
-  tags:
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1111/pops.12480
@@ -2782,11 +2494,6 @@
   - methods
   region:
   - post-communist
-  tags:
-  - Foreign Influence Campaigns
-  - Online Information Environment
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.5129/001041518822704890
@@ -2817,8 +2524,6 @@
   also: []
   region:
   - none
-  tags:
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1017/psrm.2016.45
@@ -2846,10 +2551,6 @@
   also: []
   region:
   - cross-national
-  tags:
-  - Online Information Environment
-  - Post-Communist Politics
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1111/pops.12478
@@ -2877,9 +2578,6 @@
   - hate-speech-extremism
   region:
   - mena
-  tags:
-  - Foreign Influence Campaigns
-  - Online Information Environment
   awards: []
   links:
     published: https://doi.org/10.1075/jlp.17005.sie
@@ -2911,9 +2609,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Elite & Mass Political Behavior
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1111/pops.12415
@@ -2943,10 +2638,6 @@
   - news-veracity
   region:
   - none
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Partisanship
   awards: []
   links:
     published: ''
@@ -2974,10 +2665,6 @@
   also: []
   region:
   - none
-  tags:
-  - Data Science Methodology
-  - Online Information Environment
-  - Public Opinion
   awards: []
   links:
     published: https://www.oxfordhandbooks.com/view/10.1093/oxfordhb/9780190213299.001.0001/oxfordhb-9780190213299-e-3
@@ -3004,10 +2691,6 @@
   - methods
   region:
   - post-communist
-  tags:
-  - Data Science Methodology
-  - Foreign Influence Campaigns
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.1089/big.2017.0038
@@ -3034,10 +2717,6 @@
   - elites-online
   region:
   - none
-  tags:
-  - Online Information Environment
-  - Politics of Authoritarianism
-  - Partisanship
   awards: []
   links:
     published: https://muse.jhu.edu/article/671987
@@ -3068,10 +2747,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1073/pnas.1618923114
@@ -3097,10 +2772,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Online Information Environment
-  - Post-Communist Politics
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1017/slr.2017.16
@@ -3148,10 +2819,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://www.ceeol.com/search/article-detail?id=603013
@@ -3171,8 +2838,6 @@
   also: []
   region:
   - cross-national
-  tags:
-  - Elite & Mass Political Behavior
   awards: []
   links:
     published: https://doi.org/10.1017/psrm.2015.22
@@ -3200,10 +2865,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Foreign Influence Campaigns
-  - Post-Communist Politics
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1016/j.jce.2015.12.004
@@ -3235,9 +2896,6 @@
   - communist-legacies
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1017/S0007123414000088
@@ -3264,10 +2922,6 @@
   also: []
   region:
   - western-europe
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1177/2056305116664221
@@ -3295,11 +2949,6 @@
   region:
   - post-communist
   - mena
-  tags:
-  - Data Science Methodology
-  - Online Information Environment
-  - Post-Communist Politics
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1017/cbo9781316257340.009
@@ -3326,9 +2975,6 @@
   also: []
   region:
   - cross-national
-  tags:
-  - Online Information Environment
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1371/journal.pone.0143611
@@ -3355,9 +3001,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Political Polarization
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/0956797615594620
@@ -3378,9 +3021,6 @@
   - elections
   region:
   - none
-  tags:
-  - Elections & Voting
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1086/682569
@@ -3403,9 +3043,6 @@
   also: []
   region:
   - western-europe
-  tags:
-  - Elite & Mass Political Behavior
-  - Online Information Environment
   awards: []
   links:
     published: https://doi.org/10.1111/jcc4.12108
@@ -3427,8 +3064,6 @@
   - elections
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
   awards: []
   links:
     published: ''
@@ -3448,8 +3083,6 @@
   also: []
   region:
   - none
-  tags:
-  - Data Science Methodology
   awards: []
   links:
     published: ''
@@ -3470,8 +3103,6 @@
   also: []
   region:
   - none
-  tags:
-  - Online Information Environment
   awards: []
   links:
     published: ''
@@ -3503,10 +3134,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Elite & Mass Political Behavior
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1017/S0007123412000531
@@ -3528,9 +3155,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Political Polarization
-  - Public Opinion
   awards: []
   links:
     published: https://doi.org/10.1007/s11109-013-9222-8
@@ -3550,9 +3174,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -3594,11 +3215,6 @@
   region:
   - post-communist
   - western-europe
-  tags:
-  - Elite & Mass Political Behavior
-  - Post-Communist Politics
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/0010414012453452
@@ -3635,9 +3251,6 @@
   also: []
   region:
   - none
-  tags:
-  - Elections & Voting
-  - Protest
   awards: []
   links:
     published: https://doi.org/10.1111/ajps.12017
@@ -3659,8 +3272,6 @@
   region:
   - post-communist
   - western-europe
-  tags:
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -3682,9 +3293,6 @@
   also: []
   region:
   - western-europe
-  tags:
-  - Online Information Environment
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -3723,9 +3331,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.1177/0888325412465087
@@ -3746,8 +3351,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -3768,9 +3371,6 @@
   also: []
   region:
   - cross-national
-  tags:
-  - Elite & Mass Political Behavior
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.5129/001041512801283004
@@ -3790,9 +3390,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: ''
@@ -3813,10 +3410,6 @@
   - methods
   region:
   - cross-national
-  tags:
-  - Elite & Mass Political Behavior
-  - Public Opinion
-  - Partisanship
   awards: []
   links:
     published: ''
@@ -3836,9 +3429,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: ''
@@ -3858,8 +3448,6 @@
   also: []
   region:
   - none
-  tags:
-  - Elite & Mass Political Behavior
   awards: []
   links:
     published: ''
@@ -3893,18 +3481,13 @@
   - partisanship
   region:
   - post-communist
-  tags:
-  - Public Opinion
-  - Post-Communist Politics
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://www.ceeol.com/search/article-detail?id=45252
     preprint: ''
     appendix: ''
     replication: ''
-- id: markowski-tucker-2010-euroskepticism
+- id: markowski-tucker-2010-euroscepticism
   title: Euroscepticism and the Emergence of Political Parties in Poland
   authors: Markowski, Radoslaw and Joshua A. Tucker
   year: 2010
@@ -3931,11 +3514,6 @@
   - partisanship
   region:
   - post-communist
-  tags:
-  - Public Opinion
-  - Post-Communist Politics
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1177/1354068809345854
@@ -3956,9 +3534,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Public Opinion
-  - Post-Communist Politics
   awards: []
   links:
     published: https://doi.org/10.1017/S1755773909990282
@@ -3979,9 +3554,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -4001,9 +3573,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1017/S0022381609090409
@@ -4053,12 +3622,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Elite & Mass Political Behavior
-  - Politics of Authoritarianism
-  - Public Opinion
-  - Post-Communist Politics
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1111/j.1747-1346.2009.00201.x
@@ -4078,9 +3641,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.2747/1060-586X.24.3.263
@@ -4102,11 +3662,6 @@
   - elections
   region:
   - post-communist
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
-  - Elections & Voting
-  - Protest
   awards: []
   links:
     published: ''
@@ -4127,8 +3682,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1111/j.1468-2508.2007.00496.x
@@ -4149,9 +3702,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Public Opinion
-  - Post-Communist Politics
   awards: []
   links:
     published: ''
@@ -4172,9 +3722,6 @@
   - communist-legacies
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1016/j.electstud.2004.10.011
@@ -4197,10 +3744,6 @@
   region:
   - post-communist
   - latin-america
-  tags:
-  - Politics of Authoritarianism
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -4221,9 +3764,6 @@
   - methods
   region:
   - united-states
-  tags:
-  - Public Opinion
-  - Data Science Methodology
   awards: []
   links:
     published: ''
@@ -4244,9 +3784,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Public Opinion
-  - Post-Communist Politics
   awards: []
   links:
     published: ''
@@ -4267,9 +3804,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1146/annurev.polisci.5.100201.102917
@@ -4290,9 +3824,6 @@
   - elections
   region:
   - none
-  tags:
-  - Data Science Methodology
-  - Elections & Voting
   awards: []
   links:
     published: ''
@@ -4312,9 +3843,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Partisanship
   awards: []
   links:
     published: ''
@@ -4335,9 +3863,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Post-Communist Politics
-  - Elections & Voting
   awards: []
   links:
     published: https://doi.org/10.1080/1060586X.2001.10641506
@@ -4358,9 +3883,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Public Opinion
-  - Post-Communist Politics
   awards: []
   links:
     published: ''
@@ -4392,9 +3914,6 @@
   also: []
   region:
   - none
-  tags:
-  - Data Science Methodology
-  - Politics of Authoritarianism
   awards: []
   links:
     published: ''
@@ -4427,11 +3946,6 @@
   - elections
   region:
   - united-states
-  tags:
-  - Media Consumption
-  - Public Opinion
-  - Elections & Voting
-  - Partisanship
   awards: []
   links:
     published: ''
@@ -4453,17 +3967,13 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Foreign Influence Campaigns
-  - Politics of Authoritarianism
-  - Post-Communist Politics
   awards: []
   links:
     published: https://www.ponarseurasia.org/wp-content/uploads/attachments/Pepm564_Stukal-Sanovich-Bonneau-Tucker_Jan2019_0.pdf
     preprint: ''
     appendix: ''
     replication: ''
-- id: erlich-etal-2025-language-misinformation
+- id: erlich-etal-2026-language-misinformation
   title: 'How Language Shapes Belief in Misinformation: A Study Among Multilinguals
     in Ukraine'
   authors: Erlich, Aaron, Kevin Aslett, Sarah Graham, and Joshua A. Tucker
@@ -4483,10 +3993,6 @@
   also: []
   region:
   - post-communist
-  tags:
-  - Online Information Environment
-  - Post-Communist Politics
-  - Public Opinion
   awards: []
   links:
     published: https://doi.org/10.1017/XPS.2025.10011
@@ -4512,10 +4018,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Media Consumption
-  - Public Opinion
   awards: []
   links:
     published: https://www.nber.org/papers/w33697
@@ -4546,10 +4048,6 @@
   - elections
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Elections & Voting
-  - Media Consumption
   awards: []
   links:
     published: https://www.nature.com/articles/s41562-025-02328-w
@@ -4577,10 +4075,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Media Consumption
-  - Public Opinion
   awards: []
   links:
     published: https://doi.org/10.1093/pnasnexus/pgae442
@@ -4608,17 +4102,13 @@
   - ai
   region:
   - none
-  tags:
-  - AI
-  - Data Science Methodology
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1109/BigData62323.2024.10825235
     preprint: https://arxiv.org/pdf/2310.12049
     appendix: ''
     replication: ''
-- id: aslett-etal-2023-discerning-veracity
+- id: aslett-etal-2024-discerning-veracity
   title: Testing the Effect of Information on Discerning the Veracity of News in Real
     Time
   authors: Aslett, Kevin, Zeve Sanderson, William Godel, Nathaniel Persily, Jonathan
@@ -4637,10 +4127,6 @@
   also: []
   region:
   - united-states
-  tags:
-  - Online Information Environment
-  - Media Consumption
-  - Public Opinion
   awards: []
   links:
     published: https://doi.org/10.1017/XPS.2023.20
@@ -4665,10 +4151,6 @@
   also: []
   region:
   - western-europe
-  tags:
-  - Online Information Environment
-  - Political Polarization
-  - Media Consumption
   awards: []
   links:
     published: https://doi.org/10.1177/20531680231205157
@@ -4695,10 +4177,6 @@
   - polarization
   region:
   - united-states
-  tags:
-  - Data Science Methodology
-  - Media Consumption
-  - Partisanship
   awards: []
   links:
     published: https://doi.org/10.1609/icwsm.v17i1.22127
@@ -4724,11 +4202,6 @@
   - influence-operations
   region:
   - none
-  tags:
-  - Data Science Methodology
-  - Online Information Environment
-  - Public Opinion
-  - Foreign Influence Campaigns
   awards: []
   links:
     published: https://doi.org/10.1007/978-3-031-16624-2_20
@@ -4755,11 +4228,6 @@
   - protest
   region:
   - post-communist
-  tags:
-  - Foreign Influence Campaigns
-  - Politics of Authoritarianism
-  - Post-Communist Politics
-  - Data Science Methodology
   awards: []
   links:
     published: https://doi.org/10.1017/S0003055421001507
