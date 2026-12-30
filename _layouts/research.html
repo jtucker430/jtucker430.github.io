@@ -2,56 +2,105 @@
 layout: single
 ---
 
-{% assign all_tags = "" | split: "" %}
-{% for pub in site.data.publications %}
-  {% for tag in pub.tags %}
-    {% unless all_tags contains tag %}
-      {% assign all_tags = all_tags | push: tag %}
-    {% endunless %}
-  {% endfor %}
-{% endfor %}
-{% assign all_tags = all_tags | sort %}
+{% comment %}
+  Research page. Areas, strands and regions come from _data/research_areas.yml;
+  papers from _data/publications.yml. A paper is listed under an area when the
+  area is its primary area (`area`) or one of its secondary areas (`also`).
+  Filtering, search and the address-bar state are in assets/js/research-filter.js.
+{% endcomment %}
+
+{% assign ra = site.data.research_areas %}
+{% assign papers = site.data.publications | where_exp: "p", "p.type != 'book'" %}
+{% assign type_ids = "journal_article,working_paper,under_review,book_chapter,other" | split: "," %}
+{% assign type_names = "Journal Article,Working Paper,Under Review,Book Chapter,Other" | split: "," %}
 
 <div class="research-page">
 
-  <!-- Filter Controls -->
-  <div class="filter-section">
-    <div class="filter-row">
-      <div class="type-filters">
-        <span class="filter-label">Type:</span>
-        <button class="type-btn active" data-type="all">All</button>
-        <button class="type-btn" data-type="journal_article"><span class="badge badge-journal">Journal Article</span></button>
-        <button class="type-btn" data-type="working_paper"><span class="badge badge-working">Working Paper</span></button>
-        <button class="type-btn" data-type="under_review"><span class="badge badge-review">Under Review</span></button>
-        <button class="type-btn" data-type="book_chapter"><span class="badge badge-chapter">Book Chapter</span></button>
-        <button class="type-btn" data-type="other"><span class="badge badge-other">Other</span></button>
-      </div>
+  <!-- Filter controls -->
+  <div class="filter-section" id="research-filters">
+
+    <div class="filter-search">
+      <label class="filter-label" for="pub-search">Search</label>
+      <input type="search" id="pub-search" class="pub-search" placeholder="Title, author, journal or year" autocomplete="off" spellcheck="false">
     </div>
-    <div class="filter-row">
-      <span class="filter-label">Topic:</span>
-      <div class="tag-filter-group">
-        <button class="tag-btn active" data-tag="all">All</button>
-        {% for tag in all_tags %}
-        <button class="tag-btn" data-tag="{{ tag | slugify }}">{{ tag }}</button>
+
+    <details class="filter-group" data-group="area" open>
+      <summary><span class="filter-label">Area</span><span class="filter-current" data-current="area">All areas</span></summary>
+      <div class="filter-body">
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn active" data-group="area" data-value="all" data-label="All areas" aria-pressed="true">All areas <span class="count">{{ papers | size }}</span></button>
+        </div>
+        <div class="strand-columns">
+        {% for s in ra.strands %}
+        {% assign strand_areas = ra.areas | where: "strand", s.id | sort: "order" %}
+        {% if strand_areas.size > 0 %}
+        <div class="strand-block">
+          <span class="strand-label">{{ s.name }}</span>
+          <div class="filter-buttons filter-buttons--stack">
+            {% for a in strand_areas %}
+            {% assign n_primary = papers | where: "area", a.id | size %}
+            {% assign n_also = papers | where_exp: "p", "p.also contains a.id" | size %}
+            <button type="button" class="filter-btn" data-group="area" data-value="{{ a.id }}" data-label="{{ a.name | escape }}" title="{{ a.description | escape }}" aria-pressed="false"><span class="name">{{ a.name }}</span> <span class="count">{{ n_primary | plus: n_also }}</span></button>
+            {% endfor %}
+          </div>
+        </div>
+        {% endif %}
         {% endfor %}
+        </div>
       </div>
-    </div>
-    <div class="filter-row">
-      <span id="pub-count" class="pub-count"></span>
-      <button id="clear-filters" class="clear-btn" style="display:none;">Clear filters</button>
+    </details>
+
+    <details class="filter-group" data-group="type" open>
+      <summary><span class="filter-label">Type</span><span class="filter-current" data-current="type">All types</span></summary>
+      <div class="filter-body">
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn active" data-group="type" data-value="all" data-label="All types" aria-pressed="true">All types <span class="count">{{ papers | size }}</span></button>
+          {% for t in type_ids %}
+          {% assign n_type = papers | where: "type", t | size %}
+          {% if n_type > 0 %}
+          <button type="button" class="filter-btn" data-group="type" data-value="{{ t }}" data-label="{{ type_names[forloop.index0] }}" aria-pressed="false">{{ type_names[forloop.index0] }} <span class="count">{{ n_type }}</span></button>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </details>
+
+    <details class="filter-group" data-group="region" open>
+      <summary><span class="filter-label">Region</span><span class="filter-current" data-current="region">All regions</span></summary>
+      <div class="filter-body">
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn active" data-group="region" data-value="all" data-label="All regions" aria-pressed="true">All regions <span class="count">{{ papers | size }}</span></button>
+          {% for r in ra.regions %}
+          {% assign n_region = papers | where_exp: "p", "p.region contains r.id" | size %}
+          {% if n_region > 0 %}
+          <button type="button" class="filter-btn" data-group="region" data-value="{{ r.id }}" data-label="{{ r.name | escape }}" aria-pressed="false">{{ r.name }} <span class="count">{{ n_region }}</span></button>
+          {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </details>
+
+    <div class="filter-status">
+      <span id="pub-count" class="pub-count" aria-live="polite">{{ papers | size }} publications</span>
+      <button type="button" id="clear-filters" class="clear-btn" hidden>Clear filters</button>
     </div>
   </div>
 
-  <!-- Publications List -->
+  <p id="no-results" class="no-results" hidden>No publications match these filters.</p>
+
+  <!-- Publications list -->
   <div class="publications-list" id="publications-list">
     {% include sorted_publications.html %}
     {% for pub in sorted_pubs %}
       {% unless pub.type == "book" %}
-      <div class="pub-entry"
+      {% assign primary = ra.areas | where: "id", pub.area | first %}
+      {% if pub.year_display %}{% assign year_text = pub.year_display %}{% elsif pub.year < 9990 %}{% assign year_text = pub.year %}{% else %}{% assign year_text = "" %}{% endif %}
+      <div class="pub-entry" id="{{ pub.id }}" tabindex="-1"
            data-type="{{ pub.type }}"
-           data-tags="{% for tag in pub.tags %}{{ tag | slugify }} {% endfor %}"
-           data-title="{{ pub.title | downcase }}"
-           data-authors="{{ pub.authors | downcase }}">
+           data-area="{{ pub.area }}"
+           data-also="{{ pub.also | join: ' ' }}"
+           data-region="{{ pub.region | join: ' ' }}"
+           data-search="{{ pub.title | escape }} {{ pub.authors | escape }} {{ pub.venue | escape }} {{ year_text }}">
 
         <div class="pub-header">
           <div class="pub-type-badge">
@@ -71,9 +120,9 @@ layout: single
 
         <div class="pub-title">
           {% if pub.links.published and pub.links.published != "" %}
-            <a href="{{ pub.links.published }}" target="_blank">{{ pub.title }}</a>
+            <a href="{{ pub.links.published }}" target="_blank" rel="noopener">{{ pub.title }}</a>
           {% elsif pub.links.preprint and pub.links.preprint != "" %}
-            <a href="{{ pub.links.preprint }}" target="_blank">{{ pub.title }}</a>
+            <a href="{{ pub.links.preprint }}" target="_blank" rel="noopener">{{ pub.title }}</a>
           {% else %}
             {{ pub.title }}
           {% endif %}
@@ -83,8 +132,7 @@ layout: single
           {{ pub.authors }}
           {% if pub.venue %} · <em>{{ pub.venue }}</em>{% endif %}
           {% if pub.volume_issue_pages and pub.volume_issue_pages != "" %} · {{ pub.volume_issue_pages }}{% endif %}
-          {% if pub.year_display %} · {{ pub.year_display }}
-          {% elsif pub.year < 9999 %} · {{ pub.year }}{% endif %}
+          {% if year_text != "" %} · {{ year_text }}{% endif %}
         </div>
 
         {% if pub.awards and pub.awards.size > 0 %}
@@ -97,7 +145,7 @@ layout: single
 
         {% if pub.abstract and pub.abstract != "" %}
         <div class="pub-abstract-toggle">
-          <button class="abstract-btn" onclick="toggleAbstract(this)">Abstract ▼</button>
+          <button type="button" class="abstract-btn" aria-expanded="false">Abstract ▼</button>
           <div class="pub-abstract" style="display:none;">
             <p>{{ pub.abstract }}</p>
           </div>
@@ -106,22 +154,37 @@ layout: single
 
         <div class="pub-links">
           {% if pub.links.preprint and pub.links.preprint != "" %}
-            <a href="{{ pub.links.preprint }}" class="pub-link" target="_blank">Pre-print</a>
+            <a href="{{ pub.links.preprint }}" class="pub-link" target="_blank" rel="noopener">Pre-print</a>
           {% endif %}
           {% if pub.links.published and pub.links.published != "" %}
-            <a href="{{ pub.links.published }}" class="pub-link" target="_blank">Published version</a>
+            <a href="{{ pub.links.published }}" class="pub-link" target="_blank" rel="noopener">Published version</a>
           {% endif %}
           {% if pub.links.appendix and pub.links.appendix != "" %}
-            <a href="{{ pub.links.appendix }}" class="pub-link" target="_blank">Appendix</a>
+            <a href="{{ pub.links.appendix }}" class="pub-link" target="_blank" rel="noopener">Appendix</a>
           {% endif %}
           {% if pub.links.replication and pub.links.replication != "" %}
-            <a href="{{ pub.links.replication }}" class="pub-link" target="_blank">Replication data</a>
+            <a href="{{ pub.links.replication }}" class="pub-link" target="_blank" rel="noopener">Replication data</a>
           {% endif %}
+          <a href="{{ '/research/' | relative_url }}?open={{ pub.id }}" class="pub-permalink" data-open="{{ pub.id }}" title="Link to this entry on the Research page">Link to this entry</a>
         </div>
 
         <div class="pub-tags">
-          {% for tag in pub.tags %}
-          <span class="pub-tag" data-tag="{{ tag | slugify }}">{{ tag }}</span>
+          {% if primary %}
+          <button type="button" class="pub-tag pub-area is-primary" data-group="area" data-value="{{ primary.id }}" title="Primary area. Show all papers in this area">{{ primary.name }}</button>
+          {% endif %}
+          {% for also_id in pub.also %}
+          {% assign secondary = ra.areas | where: "id", also_id | first %}
+          {% if secondary %}
+          <button type="button" class="pub-tag pub-area" data-group="area" data-value="{{ secondary.id }}" title="Also in this area. Show all papers in this area">{{ secondary.name }}</button>
+          {% endif %}
+          {% endfor %}
+          {% for region_id in pub.region %}
+          {% unless region_id == "none" %}
+          {% assign reg = ra.regions | where: "id", region_id | first %}
+          {% if reg %}
+          <button type="button" class="pub-tag pub-region" data-group="region" data-value="{{ reg.id }}" title="Show all papers on this region"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ reg.name }}</button>
+          {% endif %}
+          {% endunless %}
           {% endfor %}
         </div>
 
@@ -132,4 +195,4 @@ layout: single
 
 </div>
 
-<script src="/assets/js/research-filter.js"></script>
+<script src="{{ '/assets/js/research-filter.js' | relative_url }}"></script>

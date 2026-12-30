@@ -313,18 +313,6 @@ a.site-title {
   margin-bottom: 1.5rem;
 }
 
-.filter-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem;
-  margin-bottom: 0.7rem;
-}
-
-.filter-row:last-child {
-  margin-bottom: 0;
-}
-
 .filter-label {
   font-size: 0.82rem;
   font-family: "Helvetica Neue", Arial, sans-serif;
@@ -332,18 +320,132 @@ a.site-title {
   color: var(--text-mid);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  margin-right: 0.3rem;
   white-space: nowrap;
 }
 
-.tag-filter-group {
+/* Search box */
+.filter-search {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+
+.filter-search .filter-label {
+  width: 4.2rem;
+  flex: none;
+}
+
+.pub-search {
+  flex: 1;
+  min-width: 0;
+  max-width: 28rem;
+  margin: 0;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: white;
+  box-shadow: none;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.pub-search:focus {
+  border-color: var(--slate);
+  outline: 2px solid rgba(74, 111, 165, 0.25);
+  outline-offset: 0;
+}
+
+/* One block each for Area, Type and Region. The blocks fold on a phone. */
+.filter-group {
+  border-top: 1px solid var(--border);
+  padding: 0.7rem 0 0.75rem;
+}
+
+.filter-group summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  cursor: pointer;
+  list-style: none;
+  outline-offset: 3px;
+}
+
+.filter-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.filter-group summary::after {
+  content: "\25BE";
+  margin-left: auto;
+  color: var(--text-light);
+  font-size: 0.8rem;
+}
+
+.filter-group[open] summary::after {
+  content: "\25B4";
+}
+
+.filter-current {
+  font-size: 0.82rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--slate);
+}
+
+.filter-group[open] .filter-current {
+  display: none;
+}
+
+.filter-body {
+  margin-top: 0.55rem;
+}
+
+.filter-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
 }
 
-.type-btn,
-.tag-btn {
+/* Areas: one block per strand, set in two columns */
+.strand-columns {
+  columns: 2;
+  column-gap: 1.1rem;
+  margin-top: 0.7rem;
+}
+
+.strand-block {
+  break-inside: avoid;
+  margin-bottom: 0.75rem;
+}
+
+.strand-label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.7rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-light);
+}
+
+.filter-buttons--stack {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+}
+
+.filter-buttons--stack .filter-btn {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  font-size: 0.74rem;
+}
+
+.filter-btn {
   background: white;
   border: 1px solid var(--border);
   color: var(--text-mid);
@@ -351,30 +453,45 @@ a.site-title {
   border-radius: 4px;
   font-size: 0.8rem;
   font-family: "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.35;
+  text-align: left;
   cursor: pointer;
   transition: all 0.15s;
 }
 
-.type-btn:hover,
-.tag-btn:hover {
+.filter-btn .count {
+  margin-left: 0.25rem;
+  color: var(--text-light);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.filter-btn:hover {
   border-color: var(--slate);
   color: var(--slate);
 }
 
-.type-btn.active,
-.tag-btn.active {
+.filter-btn.active {
   background: var(--navy);
   border-color: var(--navy);
   color: white;
 }
 
-.type-btn .badge,
-.type-btn.active .badge {
-  background: transparent !important;
-  border: none !important;
-  color: inherit !important;
-  padding: 0;
-  font-size: inherit;
+.filter-btn.active .count {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.filter-btn.is-empty {
+  opacity: 0.45;
+}
+
+.filter-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
 }
 
 .pub-count {
@@ -399,10 +516,48 @@ a.site-title {
   color: white;
 }
 
+.clear-btn[hidden],
+.no-results[hidden] {
+  display: none;
+}
+
+.no-results {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9rem;
+  color: var(--text-mid);
+}
+
 /* Publication entry */
 .pub-entry {
   padding: 1.1rem 0;
   border-bottom: 1px solid var(--border);
+  scroll-margin-top: 1rem;
+}
+
+.pub-entry:focus {
+  outline: none;
+}
+
+/* The paper a link or the research map pointed to */
+.pub-entry.is-open {
+  background: #fffaf0;
+  box-shadow: -0.9rem 0 0 #fffaf0, 0.9rem 0 0 #fffaf0, inset 0 0 0 0 transparent;
+  border-left: 0;
+  position: relative;
+}
+
+.pub-entry.is-open::before {
+  content: "";
+  position: absolute;
+  left: -0.9rem;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--accent);
+}
+
+.pub-entry.is-open:first-child {
+  padding-top: 1.1rem;
 }
 
 .pub-entry:first-child {
@@ -551,6 +706,18 @@ a.site-title {
   border-color: var(--slate);
 }
 
+.pub-permalink {
+  align-self: center;
+  margin-left: 0.2rem;
+  font-size: 0.76rem;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: var(--text-light);
+}
+
+.pub-permalink:hover {
+  color: var(--navy);
+}
+
 .pub-tags {
   margin-top: 0.5rem;
   display: flex;
@@ -572,6 +739,36 @@ a.site-title {
 }
 
 .pub-tag:hover {
+  background: var(--slate);
+  color: white;
+  border-color: var(--slate);
+}
+
+/* Area and region pills under each paper. The primary area is the darker one. */
+button.pub-tag {
+  line-height: 1.5;
+  text-align: left;
+}
+
+.pub-tag.is-primary {
+  background: #e8eef7;
+  border-color: #b9c9e2;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.pub-tag.pub-region {
+  background: white;
+}
+
+.pub-tag.pub-region i {
+  font-size: 0.62rem;
+  margin-right: 0.15rem;
+  opacity: 0.7;
+}
+
+.pub-tag.is-primary:hover,
+.pub-tag.pub-region:hover {
   background: var(--slate);
   color: white;
   border-color: var(--slate);
@@ -835,8 +1032,30 @@ a.site-title {
 /* ===== Responsive ===== */
 
 @media (max-width: 768px) {
-  .filter-row {
+  .filter-search {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
+    gap: 0.3rem;
+  }
+
+  .filter-search .filter-label {
+    width: auto;
+  }
+
+  .pub-search {
+    max-width: none;
+    font-size: 16px; /* smaller text makes iOS zoom the page on focus */
+  }
+
+  .strand-columns {
+    columns: 1;
+  }
+
+  .filter-buttons--stack .filter-btn {
+    font-size: 0.8rem;
+  }
+
+  .filter-btn {
+    padding: 0.4rem 0.7rem;
   }
 }
