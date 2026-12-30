@@ -20,6 +20,11 @@
     among individuals with strong political identities and high on-platform engagement.
     Finally, we offer a methodological contribution, showing that traditional survey-based
     measures of political unfriending correlate with actual on-platform behavior.'
+  area: polarization
+  also:
+  - partisanship
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Online Information Environment
@@ -63,6 +68,11 @@
     white nationalism is uncommon overall, but higher among young white men, disadvantaged
     and politically disaffected white people, conservatives, Republicans, and those
     with primarily online friendships.
+  area: hate-speech-extremism
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Online Information Environment
   awards: []
@@ -92,6 +102,11 @@
     we find that YouTube pushes all users, regardless of ideology, toward moderately
     conservative content and an increasingly narrow range of ideological content the
     longer they follow YouTube’s recommendations.
+  area: polarization
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Political Polarization
@@ -136,6 +151,12 @@
     and models queried in the languages of countries with lower media freedom show
     a stronger pro-regime valence than models queried in the languages of countries
     with higher media freedom.
+  area: ai
+  also:
+  - influence-operations
+  region:
+  - cross-national
+  - asia
   tags:
   - AI
   - Online Information Environment
@@ -168,6 +189,11 @@
     platform. We describe this dynamic as a ``sorting ratchet": the ban segmented
     the digital public sphere along partisan lines, with effects that persisted even
     after restrictions were lifted.'
+  area: polarization
+  also:
+  - protest
+  region:
+  - latin-america
   tags:
   - Elite & Mass Political Behavior
   - Online Information Environment
@@ -208,6 +234,10 @@
     that deceptive networks reached over 37 million Facebook and 3 million Instagram
     users during the 2020 US elections, with the majority of this exposure driven
     by 3 networks and amplified by ordinary users resharing the content.
+  area: influence-operations
+  also: []
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Foreign Influence Campaigns
@@ -239,6 +269,11 @@
     veracity, and engagement intention. We find that AI labels effectively communicate
     content provenance, significantly reducing perceived human involvement in image
     creation regardless of whether images were actually AI-generated.
+  area: ai
+  also:
+  - news-veracity
+  region:
+  - none
   tags:
   - Online Information Environment
   awards: []
@@ -341,6 +376,11 @@
     media usage for two weeks affects news knowledge, exposure to online hostility,
     intergroup attitudes, and well-being. Stage 1 peer review is complete; data collection
     is scheduled throughout 2026.
+  area: polarization
+  also:
+  - methods
+  region:
+  - cross-national
   tags:
   - Online Information Environment
   - Political Polarization
@@ -374,6 +414,11 @@
     despite growing nationalization concerns, we also find strong evidence of issue
     responsiveness by legislators to members of the public in their states and moderate
     responsiveness to regional media sources.
+  area: elites-online
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Data Science Methodology
@@ -398,6 +443,10 @@
     to assist with decisions about whether to collect and label only the textual content
     of social media data or their full multimodal content, illustrated with a tweet
     labeling experiment.
+  area: methods
+  also: []
+  region:
+  - none
   tags:
   - Data Science Methodology
   - Online Information Environment
@@ -421,6 +470,11 @@
     external researchers to test algorithmic impacts on partisan sentiment. Demonstrates
     that altering the visibility of polarizing content can affect how people perceive
     opposing political groups.
+  area: methods
+  also:
+  - polarization
+  region:
+  - none
   tags:
   - Media Consumption
   awards: []
@@ -455,6 +509,11 @@
     data. Latinos also turned to social media for news about COVID-19 more often than
     did whites. Finally, Latinos relying on Spanish-language social media usage for
     news predicts beliefs in election fraud in the 2020 U.S. Presidential election.
+  area: polarization
+  also:
+  - news-veracity
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Media Consumption
@@ -482,6 +541,11 @@
     2022 presidential election with 700+ WhatsApp users. Disabling multimedia downloads
     significantly reduced participants' recall of false rumors but produced no significant
     changes in belief accuracy, political polarization, or well-being.
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - latin-america
   tags:
   - Online Information Environment
   - Elections & Voting
@@ -523,6 +587,11 @@
     mainstream and fringe news websites. While we focus on news in this application,
     our approach can be applied more broadly to the study of propaganda, misinformation,
     diffusion of policy and cultural objects, among other topics.'
+  area: methods
+  also:
+  - ai
+  region:
+  - post-communist
   tags:
   - Data Science Methodology
   - Foreign Influence Campaigns
@@ -558,6 +627,10 @@
     novel survey questions and provide additional insights into the 2016 campaign
     that challenge one part of the conventional narrative about the presumed non-importance
     of operational ideology.'
+  area: elections
+  also: []
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Elections & Voting
@@ -594,6 +667,12 @@
     Most importantly, the incivility varies in quality and across contexts, with women,
     especially in more plurality contexts, receiving more identity-based attacks than
     other politicians.
+  area: elites-online
+  also:
+  - hate-speech-extremism
+  - methods
+  region:
+  - cross-national
   tags:
   - Data Science Methodology
   - Elite & Mass Political Behavior
@@ -618,6 +697,11 @@
     organizations, politicians, and citizens. Politicians sharing highly polarized
     content account for the most political news distribution, and electoral competitiveness
     inversely correlates with polarized sharing.
+  area: methods
+  also:
+  - polarization
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Online Information Environment
@@ -644,6 +728,11 @@
     incumbents in safe seats moved towards the extreme before their primaries and
     back towards the center for the general election, but only when threatened by
     a well-funded primary challenge.'
+  area: elites-online
+  also:
+  - elections
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Elections & Voting
@@ -672,6 +761,12 @@
     number of active users, while legitimate content spread through platform pages.
     Content moderation efforts before the election corresponded with dramatic drops
     in the spread and reach of misinformation.
+  area: news-veracity
+  also:
+  - polarization
+  - methods
+  region:
+  - united-states
   tags:
   - Elections & Voting
   awards: []
@@ -710,6 +805,11 @@
     suspicious people or activities received the highest average number of comments.
     Taken together, our study describes the ecosystem of and discussion on Nextdoor,
     as well as introduces data for quantitatively studying the platform.
+  area: polarization
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Media Consumption
   awards: []
@@ -748,6 +848,11 @@
     Our paper provides a more precise estimate of misinformation’s impact by focusing
     on the exposure of users likely to believe it, offering insights for effective
     mitigation strategies on social media.
+  area: news-veracity
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Public Opinion
@@ -787,6 +892,11 @@
     media literacy programmes to ground their recommendations in empirically tested
     strategies and for search engines to invest in solutions to the challenges identified
     here.
+  area: news-veracity
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Online Information Environment
@@ -825,6 +935,10 @@
     both Facebook and Instagram deactivation on affective and issue polarization,
     perceived legitimacy of the election, candidate favorability, and voter turnout
     were all precisely estimated and close to zero.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Political Polarization
@@ -859,6 +973,11 @@
     between video ideology and viewer engagement. Our approach gives video-level scores
     based only on supplied text metadata, is scalable, and can be easily adjusted
     to account for changes in the ideological landscape.
+  area: methods
+  also:
+  - polarization
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Media Consumption
@@ -902,6 +1021,10 @@
     science research for informing policy decisions. Furthermore, by implementing
     a standardized approach to evidence selection and synthesis, we amplify broader
     implications for advancing scientific evidence in policy formulation and prioritization.
+  area: profession
+  also: []
+  region:
+  - none
   tags:
   - Media Consumption
   - Online Information Environment
@@ -940,6 +1063,12 @@
     homogeneously conservative corner, which has no equivalent on the liberal side.
     Sources favored by conservative audiences were more prevalent on Facebook’s news
     ecosystem than those favored by liberals.
+  area: polarization
+  also:
+  - news-veracity
+  - methods
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Online Information Environment
@@ -980,6 +1109,10 @@
     in users’ on-platform experience, the chronological feed did not significantly
     alter levels of issue polarization, affective polarization, political knowledge,
     or other key attitudes during the 3-month study period.'
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Political Polarization
@@ -1024,6 +1157,10 @@
     results suggest that although exposure to content from like-minded sources on
     social media is common, reducing its prevalence during the 2020 US presidential
     election did not correspondingly reduce polarization in beliefs or attitudes.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Political Polarization
@@ -1060,6 +1197,10 @@
     sample, although there is some uncertainty about how this would generalize to
     all users. Contrary to expectations, the treatment does not significantly affect
     political polarization or any measure of individual-level political attitudes.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Online Information Environment
@@ -1097,6 +1238,11 @@
     the Russian foreign influence campaign and changes in attitudes, polarization,
     or voting behavior. The results have implications for understanding the limits
     of election interference campaigns on social media.'
+  area: influence-operations
+  also: []
+  region:
+  - united-states
+  - post-communist
   tags:
   - Elite & Mass Political Behavior
   - Foreign Influence Campaigns
@@ -1129,6 +1275,11 @@
     simulation methods, we show that the bias can be corrected by a small number of
     “bridging” observations across graders. We conclude by offering best practices
     for fair assessment in large survey courses.
+  area: profession
+  also:
+  - methods
+  region:
+  - none
   tags:
   - Elections & Voting
   awards: []
@@ -1159,6 +1310,11 @@
     present initial findings that validate the method and speak to debates in the
     literature. The paper concludes by discussing promising avenues for future state
     politics research using this new approach.
+  area: elites-online
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   awards: []
@@ -1190,6 +1346,11 @@
     information. Conservatives are twice as likely as liberals to share in-group versus
     out-group content. These patterns are robust, emerge across issues and political
     elites, and exist regardless of users’ ideological extremity.'
+  area: polarization
+  also:
+  - elites-online
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Media Consumption
@@ -1214,6 +1375,10 @@
     then applies a contrastive learning objective to draw same-class embeddings closer
     while separating different classes. Testing showed improvements in few-shot learning
     and social science text classification tasks.
+  area: methods
+  also: []
+  region:
+  - none
   tags:
   - Data Science Methodology
   awards: []
@@ -1244,6 +1409,11 @@
     system that provides users with the content they want, and a dangerous mechanism
     by which misinformation, disinformation, and conspiracies can find their way to
     those most likely to believe them.
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Online Information Environment
@@ -1270,6 +1440,10 @@
     became even more likely to select clickbait headlines when incentivized for factual
     accuracy. The model suggests that a politically relevant population subset prefers
     clickbait media because they trust it more.'
+  area: news-veracity
+  also: []
+  region:
+  - western-europe
   tags:
   - Media Consumption
   - Public Opinion
@@ -1303,6 +1477,10 @@
     of a substantively meaningful increase in news diet quality among the heaviest
     consumers of misinformation. We discuss the implications of our findings for scholars
     and practitioners.
+  area: news-veracity
+  also: []
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Online Information Environment
@@ -1330,6 +1508,11 @@
     the economy and immigration in directions favorable to those parties' positions,
     sometimes leaving voters with beliefs further from the truth than at the campaign's
     start.
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - western-europe
   tags:
   - Online Information Environment
   - Public Opinion
@@ -1356,6 +1539,11 @@
     sites were the main drivers of traffic. Visitors to TGP were more likely to be
     from areas that voted for Donald Trump in the 2020 election. Content about election
     fraud and the Capitol riot generated the highest engagement.
+  area: news-veracity
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Media Consumption
   awards: []
@@ -1383,6 +1571,10 @@
     with clinically diagnosed new COVID-19 cases, with the trends appearing 4-10 days
     earlier in wastewater than in clinical data. Demonstrates that wastewater monitoring
     can identify disease transmission trends ahead of clinical reporting.
+  area: profession
+  also: []
+  region:
+  - united-states
   tags:
   - Data Science Methodology
   awards: []
@@ -1409,6 +1601,10 @@
     a study on US users: Deactivation led to a decrease in news knowledge and suggestive
     improvements in subjective wellbeing. Our findings bring nuance to popular beliefs,
     frequently dichotomous and simplistic, of social media’s impact on societal dynamics.'
+  area: polarization
+  also: []
+  region:
+  - post-communist
   tags:
   - Political Polarization
   awards:
@@ -1441,6 +1637,11 @@
     findings, we consider the policy implications of platforms adopting a more aggressive
     approach to warning users that their accounts may be suspended as a tool for reducing
     hateful speech online.
+  area: hate-speech-extremism
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Political Polarization
   awards: []
@@ -1464,6 +1665,11 @@
     through both crowd evaluations and professional fact-checkers, generating 12,883
     assessments. Crowdsourced systems perform better when limited to politically knowledgeable
     respondents rather than representative samples.
+  area: news-veracity
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Data Science Methodology
   - Online Information Environment
@@ -1494,6 +1700,10 @@
     does, and does so to a similar degree as the mitigating role of permissible attitudes
     toward bribery. Moreover, those who stand to gain from these side benefits are
     less likely to sanction corruption.'
+  area: elections
+  also: []
+  region:
+  - latin-america
   tags:
   - Online Information Environment
   - Public Opinion
@@ -1523,6 +1733,11 @@
     the 2016 U.S. Presidential election, we show that external events of great significance
     can disrupt traditional social media activity patterns, and that this disruption
     can be significant.
+  area: methods
+  also:
+  - polarization
+  region:
+  - cross-national
   tags:
   - Elections & Voting
   - Partisanship
@@ -1550,6 +1765,11 @@
     users and conservatives shared more fake news, with credible news sources receiving
     substantially more engagement -- shared 5.5 times and viewed 7.5 times more frequently
     than low-credibility sources.
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Online Information Environment
@@ -1577,6 +1797,11 @@
     that conspiracy-labeled and AIN videos experienced a significant decreasing trend
     in sharing on both platforms, yet conspiracy-channel sharing in Reddit showed
     a significant increase, suggesting mixed cross-platform effects.'
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - none
   tags:
   - Media Consumption
   awards: []
@@ -1613,6 +1838,11 @@
     not be used to recruit subjects when researchers suspect treatment effect heterogeneity
     in age or digital literacy, as we argue should be the case for research on digital
     media effects.
+  area: news-veracity
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Elections & Voting
@@ -1642,6 +1872,11 @@
     been labeled by Twitter or received no intervention at all. Taken together, our
     results emphasize the importance of considering content moderation at the ecosystem
     level.
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Elections & Voting
@@ -1667,6 +1902,11 @@
     is linked to less expression of intolerance over time. The research presents evidence
     that social norms in online networks may shape individuals' propensity to publicly
     express intolerant attitudes.
+  area: polarization
+  also:
+  - hate-speech-extremism
+  region:
+  - mena
   tags:
   - Political Polarization
   - Partisanship
@@ -1689,6 +1929,11 @@
   type: journal_article
   abstract: Documents methodology for an automatic framework to continuously monitor
     information spread across multiple social media platforms.
+  area: methods
+  also:
+  - news-veracity
+  region:
+  - none
   tags:
   - Data Science Methodology
   - Online Information Environment
@@ -1710,6 +1955,11 @@
   doi: 10.1080/10758216.2020.1812404
   type: journal_article
   abstract: ''
+  area: profession
+  also:
+  - communist-legacies
+  region:
+  - post-communist
   tags:
   - Politics of Authoritarianism
   - Post-Communist Politics
@@ -1735,6 +1985,10 @@
     topics, but remained minimal in domains like sports, food, and music. Non-political
     lifestyle activities continue to offer cross-cutting spaces where Americans share
     common interests across partisan lines.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Political Polarization
   awards: []
@@ -1758,6 +2012,11 @@
     framework examining social, political, and cognitive psychology factors underlying
     misinformation dissemination. They emphasize that exposure, belief, and sharing
     represent distinct processes, and outline strategies for mitigation.
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - none
   tags:
   - Media Consumption
   - Online Information Environment
@@ -1785,6 +2044,11 @@
     increase in hate speech or white nationalist language either over the course of
     the campaign or in the six months following Trump's election. While specific campaign
     events caused temporary spikes in hateful language, these bursts quickly dissipated.
+  area: hate-speech-extremism
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Data Science Methodology
   - Political Polarization
@@ -1814,6 +2078,10 @@
     aversion, and moralization. The work examines causes and democratic consequences
     of this sectarianism, ultimately proposing interventions to reduce its harmful
     effects.'
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Political Polarization
   - Partisanship
@@ -1844,6 +2112,10 @@
     greater state penetration of society is associated with a strong socialization
     effect and religious attendance—and in particular attending Catholic religious
     services—is associated with weaker socialization effects.
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Politics of Authoritarianism
   - Post-Communist Politics
@@ -1869,6 +2141,11 @@
     production of influence campaign content leaves a distinctive signal in user-generated
     content, with Russia proving most sophisticated and difficult to track, while
     Venezuela was easiest to identify.
+  area: influence-operations
+  also:
+  - methods
+  region:
+  - cross-national
   tags:
   - Data Science Methodology
   - Foreign Influence Campaigns
@@ -1901,6 +2178,10 @@
     in all the three experimental issues, and for voters of all the major Italian
     parties—both old and new, governmental and opposition, ideologically clear or
     ambiguous.'
+  area: partisanship
+  also: []
+  region:
+  - western-europe
   tags:
   - Elite & Mass Political Behavior
   - Elections & Voting
@@ -1929,6 +2210,11 @@
     sides of the ideological spectrum, 'conservative' trolls were more active than
     'liberal' ones. The IRA also shared content across social media platforms, particularly
     YouTube -- the second-most linked destination among IRA tweets.
+  area: influence-operations
+  also: []
+  region:
+  - united-states
+  - post-communist
   tags:
   - Foreign Influence Campaigns
   - Media Consumption
@@ -1957,6 +2243,11 @@
     people and non-Democrats have a higher ''preference for clickbait,'' but reading
     clickbait headlines does not drive affective polarization, information retention,
     or trust in media.'
+  area: news-veracity
+  also:
+  - polarization
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Political Polarization
@@ -1991,6 +2282,10 @@
     and public health experts. The paper examines research on threat navigation, social
     influences, science communication, moral decision-making, leadership, and stress
     management.
+  area: profession
+  also: []
+  region:
+  - none
   tags:
   - Public Opinion
   awards:
@@ -2018,6 +2313,11 @@
     from celebrities sometimes generated more engagement than typical lifestyle tweets,
     suggesting the cost of political speech on Twitter for celebrities is relatively
     low.
+  area: elites-online
+  also:
+  - elections
+  region:
+  - united-states
   tags:
   - Elections & Voting
   - Protest
@@ -2049,6 +2349,11 @@
     follow, than to lead, discussion of public issues, results that hold even after
     controlling for the agenda-setting effects of the media. We also find, however,
     that legislators are more responsive to their supporters than to the general public.
+  area: elites-online
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Data Science Methodology
   - Elite & Mass Political Behavior
@@ -2076,6 +2381,11 @@
     are significantly more connected to one another via direct, indirect, triadic,
     and reciprocated ties than comparable nonprotesters, providing empirical support
     for social theories linking network position to protest participation.
+  area: protest
+  also:
+  - methods
+  region:
+  - western-europe
   tags:
   - Protest
   awards: []
@@ -2103,6 +2413,10 @@
     with conservatives more likely to follow media and political accounts classified
     as left-leaning than the reverse. Overall we find no evidence for a strict characterization
     of echo chambers.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Political Polarization
@@ -2135,6 +2449,11 @@
     the use of our method by applying it to bots operating in Russian political Twitter
     from 2015 to 2017 and show that both pro- and anti-Kremlin bots had a substantial
     presence on Twitter.
+  area: influence-operations
+  also:
+  - methods
+  region:
+  - post-communist
   tags:
   - Data Science Methodology
   - Elite & Mass Political Behavior
@@ -2169,6 +2488,10 @@
     persists after controlling for partisanship and ideology: On average, users over
     65 shared nearly seven times as many articles from fake news domains as the youngest
     age group.'
+  area: news-veracity
+  also: []
+  region:
+  - united-states
   tags:
   - Foreign Influence Campaigns
   - Media Consumption
@@ -2206,6 +2529,12 @@
     concerns do increase the likelihood of identifying with the far right. Conclusions:
     We discuss the implications of these findings and offer additional avenues for
     future research.'
+  area: elections
+  also:
+  - partisanship
+  - hate-speech-extremism
+  region:
+  - western-europe
   tags:
   - Public Opinion
   - Elections & Voting
@@ -2231,6 +2560,10 @@
     content was politics-related, then compare self-reported survey responses against
     actual posting behavior. We discover that aggregate survey measures generally
     align with observed activity, though individual responses show significant inconsistencies.
+  area: methods
+  also: []
+  region:
+  - united-states
   tags:
   - Data Science Methodology
   - Online Information Environment
@@ -2256,6 +2589,12 @@
     modeling and hashtag analysis. We argue the regime's optimal response to existential
     threats involved promoting multiple competing narratives addressing unrelated
     issues rather than directly countering opposition claims.
+  area: influence-operations
+  also:
+  - protest
+  - elites-online
+  region:
+  - latin-america
   tags:
   - Elite & Mass Political Behavior
   - Online Information Environment
@@ -2300,6 +2639,11 @@
     they form in the ordinary course of life, perhaps because such thinking generates
     fresh doubts or focuses attention on facets of partisan choice that matter less
     in typical processes of preference formation.
+  area: partisanship
+  also: []
+  region:
+  - post-communist
+  - western-europe
   tags:
   - Elections & Voting
   - Partisanship
@@ -2324,6 +2668,11 @@
     and online engagement tactics. We document Russia's Internet policy evolution
     since 2000 and develop methods for detecting political bots on Twitter, analyzing
     over 14 million Russian-language tweets from approximately 1.3 million accounts.
+  area: influence-operations
+  also:
+  - methods
+  region:
+  - post-communist
   tags:
   - Foreign Influence Campaigns
   - Online Information Environment
@@ -2355,6 +2704,10 @@
     their interrelations. By linking politician, voter, and entrant behavior, we provide
     an explanation for why simply trying to change expectations among one set of actors
     is likely insufficient for eliminating corruption traps.
+  area: elections
+  also: []
+  region:
+  - none
   tags:
   - Elections & Voting
   awards: []
@@ -2380,6 +2733,10 @@
     vital to the coordination of protest activities; (2) these platforms facilitate
     the exchange of emotional and motivational content; and (3) online network structures
     shape who and how many people are exposed to information and organizational efforts.'
+  area: protest
+  also: []
+  region:
+  - cross-national
   tags:
   - Online Information Environment
   - Post-Communist Politics
@@ -2406,6 +2763,11 @@
     tweets. We find that while ISIS maintained linguistically diverse narratives,
     touting battlefield victories and depicting utopian life in the Caliphate, pro-ISIS
     content was substantially less prevalent than counter-messaging.
+  area: influence-operations
+  also:
+  - hate-speech-extremism
+  region:
+  - mena
   tags:
   - Foreign Influence Campaigns
   - Online Information Environment
@@ -2435,6 +2797,11 @@
     conformity, and national security (as well as self-direction), whereas Democratic
     and liberal legislators stressed values of benevolence, universalism, hedonism,
     and social/economic security (as well as achievement).
+  area: elites-online
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Elite & Mass Political Behavior
   - Partisanship
@@ -2462,6 +2829,11 @@
     into six sections examining online political conversations, exposure consequences,
     disinformation producers, spreading strategies, content polarization effects,
     and impacts on American democracy.
+  area: polarization
+  also:
+  - news-veracity
+  region:
+  - none
   tags:
   - Online Information Environment
   - Political Polarization
@@ -2489,6 +2861,10 @@
     The chapter outlines some of the strategies for overcoming these challenges and
     proceeds by highlighting some of the novel uses for social media that have fewer
     direct analogs in traditional survey work.'
+  area: methods
+  also: []
+  region:
+  - none
   tags:
   - Data Science Methodology
   - Online Information Environment
@@ -2514,6 +2890,11 @@
     We discover that bots produced over 50% of tweets about Russian politics during
     this period, and were primarily used for sharing news headlines and promoting
     media outlets, suggesting their main purpose was manipulating search rankings.
+  area: influence-operations
+  also:
+  - methods
+  region:
+  - post-communist
   tags:
   - Data Science Methodology
   - Foreign Influence Campaigns
@@ -2538,6 +2919,12 @@
     media gives voice to people excluded from political discussion by traditional
     media; (2) social media platforms function as neutral tools rather than inherently
     democratic or authoritarian systems, capable of serving liberal or illiberal purposes.'
+  area: influence-operations
+  also:
+  - polarization
+  - elites-online
+  region:
+  - none
   tags:
   - Online Information Environment
   - Politics of Authoritarianism
@@ -2568,6 +2955,10 @@
     a factor of 20% for each additional word. Furthermore, we found that moral contagion
     was bounded by group membership; moral-emotional language increased diffusion
     more strongly within liberal and conservative networks, and less between them.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Political Polarization
@@ -2593,6 +2984,10 @@
     developments than most that had preceded it. The protests eventually became the
     largest since Ukrainian independence, ultimately leading to government resignation,
     presidential exile, and the Crimean conflict.
+  area: protest
+  also: []
+  region:
+  - post-communist
   tags:
   - Online Information Environment
   - Post-Communist Politics
@@ -2612,6 +3007,10 @@
   doi: 10.1017/psrm.2015.22
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - cross-national
   tags:
   - Elite & Mass Political Behavior
   awards: []
@@ -2637,6 +3036,10 @@
     that major political events triggered language preference reversals. Notably,
     both Ukrainian and Russian speakers increased their Russian-language usage after
     Crimea's annexation.
+  area: protest
+  also: []
+  region:
+  - post-communist
   tags:
   - Foreign Influence Campaigns
   - Post-Communist Politics
@@ -2667,6 +3070,11 @@
     party shifts media coverage of corruption and activates sociotropic corruption
     voting. Previous studies may have underestimated the prevalence of corruption
     voting by not accounting for both channels.
+  area: elections
+  also:
+  - communist-legacies
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Elections & Voting
@@ -2692,6 +3100,10 @@
     'echo chambers.' We examine Twitter users during the 2013 German and Italian elections,
     finding that exposure to different political viewpoints depends on offline conversation
     patterns and habits of social media political engagement.
+  area: polarization
+  also: []
+  region:
+  - western-europe
   tags:
   - Online Information Environment
   - Political Polarization
@@ -2717,6 +3129,12 @@
     protests and 2013-14 Ukrainian EuroMaidan protests, the authors analyze a wealth
     of evidence suggesting a potentially important role for social media in affecting
     protest behavior and development in both Turkey and Ukraine.
+  area: protest
+  also:
+  - methods
+  region:
+  - post-communist
+  - mena
   tags:
   - Data Science Methodology
   - Online Information Environment
@@ -2744,6 +3162,10 @@
     in clicking a forwarding button. We find that peripheral participants are critical
     in increasing the reach of protest messages and generating online content at levels
     that are comparable to core participants.
+  area: protest
+  also: []
+  region:
+  - cross-national
   tags:
   - Online Information Environment
   - Protest
@@ -2769,6 +3191,10 @@
     found that information exchange was primarily ideological for political topics
     but not for other current events, concluding that previous research may have overestimated
     how much echo chambers affect social media usage.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Political Polarization
   - Partisanship
@@ -2787,6 +3213,11 @@
   doi: 10.1086/682569
   type: journal_article
   abstract: ''
+  area: protest
+  also:
+  - elections
+  region:
+  - none
   tags:
   - Elections & Voting
   - Protest
@@ -2808,6 +3239,10 @@
   doi: 10.1111/jcc4.12108
   type: journal_article
   abstract: ''
+  area: polarization
+  also: []
+  region:
+  - western-europe
   tags:
   - Elite & Mass Political Behavior
   - Online Information Environment
@@ -2827,6 +3262,11 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also:
+  - elections
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   awards: []
@@ -2844,6 +3284,10 @@
   doi: ''
   type: other
   abstract: ''
+  area: methods
+  also: []
+  region:
+  - none
   tags:
   - Data Science Methodology
   awards: []
@@ -2862,6 +3306,10 @@
   doi: ''
   type: other
   abstract: ''
+  area: profession
+  also: []
+  region:
+  - none
   tags:
   - Online Information Environment
   awards: []
@@ -2891,6 +3339,10 @@
     volatility. As a robustness test of this latter result, the authors demonstrate
     that systematic explanations for party-switching volatility in Western Europe
     can indeed be found.'
+  area: elections
+  also: []
+  region:
+  - post-communist
   tags:
   - Elite & Mass Political Behavior
   - Post-Communist Politics
@@ -2911,6 +3363,11 @@
   doi: 10.1007/s11109-013-9222-8
   type: journal_article
   abstract: ''
+  area: partisanship
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Political Polarization
   - Public Opinion
@@ -2929,6 +3386,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Elections & Voting
@@ -2968,6 +3429,11 @@
     into account. Underscoring the importance of voter (un)certainty, ideologically
     coherent opposition parties have the greatest capacity to shape the policy views
     of followers.'
+  area: partisanship
+  also: []
+  region:
+  - post-communist
+  - western-europe
   tags:
   - Elite & Mass Political Behavior
   - Post-Communist Politics
@@ -3005,6 +3471,10 @@
     and it explores the relevance of allowing the citizen/principal to face uncertainty
     about the underlying distribution from which possible government/agent types are
     drawn.'
+  area: protest
+  also: []
+  region:
+  - none
   tags:
   - Elections & Voting
   - Protest
@@ -3024,6 +3494,11 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - post-communist
+  - western-europe
   tags:
   - Elections & Voting
   awards: []
@@ -3043,6 +3518,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: polarization
+  also: []
+  region:
+  - western-europe
   tags:
   - Online Information Environment
   - Elections & Voting
@@ -3080,6 +3559,10 @@
     impact on participation. Taken together, we leave behind a potentially optimistic
     picture about civic society in post-communist countries, as the evidence we present
     suggests eventual convergence toward norms in other non post-communist countries.'
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Politics of Authoritarianism
   - Post-Communist Politics
@@ -3099,6 +3582,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - united-states
   tags:
   - Elections & Voting
   awards: []
@@ -3117,6 +3604,10 @@
   doi: 10.5129/001041512801283004
   type: journal_article
   abstract: ''
+  area: partisanship
+  also: []
+  region:
+  - cross-national
   tags:
   - Elite & Mass Political Behavior
   - Partisanship
@@ -3135,6 +3626,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Politics of Authoritarianism
   - Post-Communist Politics
@@ -3153,6 +3648,11 @@
   doi: ''
   type: book_chapter
   abstract: ''
+  area: partisanship
+  also:
+  - methods
+  region:
+  - cross-national
   tags:
   - Elite & Mass Political Behavior
   - Public Opinion
@@ -3172,6 +3672,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Politics of Authoritarianism
   - Post-Communist Politics
@@ -3190,6 +3694,10 @@
   doi: ''
   type: book_chapter
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - none
   tags:
   - Elite & Mass Political Behavior
   awards: []
@@ -3220,6 +3728,11 @@
     referendum on Polish EU membership approached, voters for Poland’s Eurosceptic
     parties in 2001 already possessed healthy degrees of Euroscepticism, especially
     when compared to supporters of other parties and even to non-voters.'
+  area: elections
+  also:
+  - partisanship
+  region:
+  - post-communist
   tags:
   - Public Opinion
   - Post-Communist Politics
@@ -3241,6 +3754,10 @@
   doi: 10.1017/S1755773909990282
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Public Opinion
   - Post-Communist Politics
@@ -3260,6 +3777,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Elections & Voting
@@ -3278,6 +3799,10 @@
   doi: 10.1017/S0022381609090409
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Elections & Voting
@@ -3326,6 +3851,10 @@
     más ampliamente en los efectos de las pautas partidistas en el comportamiento
     político, así como para los académicos que buscan precisar las características
     de los regímenes “autoritarios competitivos.”
+  area: partisanship
+  also: []
+  region:
+  - post-communist
   tags:
   - Elite & Mass Political Behavior
   - Politics of Authoritarianism
@@ -3347,6 +3876,10 @@
   doi: 10.2747/1060-586X.24.3.263
   type: journal_article
   abstract: ''
+  area: partisanship
+  also: []
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Partisanship
@@ -3366,6 +3899,11 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: protest
+  also:
+  - elections
+  region:
+  - post-communist
   tags:
   - Politics of Authoritarianism
   - Post-Communist Politics
@@ -3387,6 +3925,10 @@
   doi: 10.1111/j.1468-2508.2007.00496.x
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - post-communist
   tags:
   - Elections & Voting
   awards: []
@@ -3405,6 +3947,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Public Opinion
   - Post-Communist Politics
@@ -3423,6 +3969,11 @@
   doi: 10.1016/j.electstud.2004.10.011
   type: journal_article
   abstract: ''
+  area: elections
+  also:
+  - communist-legacies
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Elections & Voting
@@ -3442,6 +3993,12 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: elections
+  also:
+  - communist-legacies
+  region:
+  - post-communist
+  - latin-america
   tags:
   - Politics of Authoritarianism
   - Post-Communist Politics
@@ -3461,6 +4018,11 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: profession
+  also:
+  - methods
+  region:
+  - united-states
   tags:
   - Public Opinion
   - Data Science Methodology
@@ -3480,6 +4042,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Public Opinion
   - Post-Communist Politics
@@ -3499,6 +4065,10 @@
   doi: 10.1146/annurev.polisci.5.100201.102917
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Elections & Voting
@@ -3517,6 +4087,11 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: methods
+  also:
+  - elections
+  region:
+  - none
   tags:
   - Data Science Methodology
   - Elections & Voting
@@ -3535,6 +4110,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: partisanship
+  also: []
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Partisanship
@@ -3554,6 +4133,10 @@
   doi: 10.1080/1060586X.2001.10641506
   type: journal_article
   abstract: ''
+  area: elections
+  also: []
+  region:
+  - post-communist
   tags:
   - Post-Communist Politics
   - Elections & Voting
@@ -3573,6 +4156,10 @@
   doi: ''
   type: journal_article
   abstract: ''
+  area: communist-legacies
+  also: []
+  region:
+  - post-communist
   tags:
   - Public Opinion
   - Post-Communist Politics
@@ -3603,6 +4190,10 @@
     the Transformer, require fewer computing resources and less training data to perform
     on par with -- or outperform -- several political science text classification
     methods.
+  area: methods
+  also: []
+  region:
+  - none
   tags:
   - Data Science Methodology
   - Politics of Authoritarianism
@@ -3633,6 +4224,11 @@
     that exposure to ideologically framed information and arguments changes voters'
     own positions, but has a limited impact on perceptions of where the candidates
     stand on the issues.
+  area: polarization
+  also:
+  - elections
+  region:
+  - united-states
   tags:
   - Media Consumption
   - Public Opinion
@@ -3655,6 +4251,10 @@
   abstract: How do regimes respond to online opposition and shape the online conversation?
     Our research, using a collection of tweets about Russian politics from bots, finds
     overall that bots are usually used as amplifiers for political messages.
+  area: influence-operations
+  also: []
+  region:
+  - post-communist
   tags:
   - Foreign Influence Campaigns
   - Politics of Authoritarianism
@@ -3681,6 +4281,10 @@
     while Russian-preferring respondents showed opposite patterns. Language preference
     affected belief in both true and false stories equally, yielding null effects
     on overall discernment.
+  area: news-veracity
+  also: []
+  region:
+  - post-communist
   tags:
   - Online Information Environment
   - Post-Communist Politics
@@ -3706,6 +4310,10 @@
     depression, and anxiety. Instagram deactivation showed similar but smaller gains
     (0.041 SD). Effects varied by demographics, with Facebook benefits concentrated
     among those 35+, while Instagram benefits concentrated among women under 25.
+  area: polarization
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Media Consumption
@@ -3735,6 +4343,11 @@
     knowledge, polarization, perceived legitimacy of the election, political participation
     (including campaign contributions), candidate favourability and turnout. This
     was true overall and for both Democrats and Republicans separately.
+  area: polarization
+  also:
+  - elections
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Elections & Voting
@@ -3762,6 +4375,10 @@
     Latinos face heightened misinformation vulnerability due to greater reliance on
     social media, weaker Spanish-language fact-checking algorithms, and less platform
     enforcement against Spanish-language falsehoods.
+  area: news-veracity
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Media Consumption
@@ -3788,6 +4405,11 @@
     achieves stronger performance than unsupervised methods like Wordfish, with results
     comparable to supervised fine-tuned models while requiring minimal hand-labeled
     data.
+  area: methods
+  also:
+  - ai
+  region:
+  - none
   tags:
   - AI
   - Data Science Methodology
@@ -3813,6 +4435,10 @@
     Access to the full article relative to solely the headline/lede and access to
     source information improves an individual's ability to correctly discern the veracity
     of news. Encouraging online searches increased belief in both true and false content.
+  area: news-veracity
+  also: []
+  region:
+  - united-states
   tags:
   - Online Information Environment
   - Media Consumption
@@ -3837,6 +4463,10 @@
     main effect found in Bosnia and Herzegovina, they identified a significant interaction
     pattern. The study also confirmed that Facebook deactivation leads to a reduction
     in anxiety levels and provided suggestive evidence of reduced news knowledge.
+  area: polarization
+  also: []
+  region:
+  - western-europe
   tags:
   - Online Information Environment
   - Political Polarization
@@ -3862,6 +4492,11 @@
     is introduced. Using Facebook engagement data, validated approach against prior
     work, achieving correlations exceeding 0.87. Viewing audiences tend toward more
     moderate positions than sharing audiences.
+  area: methods
+  also:
+  - polarization
+  region:
+  - united-states
   tags:
   - Data Science Methodology
   - Media Consumption
@@ -3885,6 +4520,12 @@
     in the digital era. Reviews research methodologies and tools across four domains:
     measuring public opinion online, combating online hate speech, addressing misinformation,
     and countering foreign influence operations.'
+  area: methods
+  also:
+  - news-veracity
+  - influence-operations
+  region:
+  - none
   tags:
   - Data Science Methodology
   - Online Information Environment
@@ -3911,6 +4552,11 @@
     pro-government bots (2015-2018), found that online opposition activities produce
     stronger reactions from bots than offline protests. Bots amplify messaging through
     increased posting and retweeting during opposition mobilization.
+  area: influence-operations
+  also:
+  - protest
+  region:
+  - post-communist
   tags:
   - Foreign Influence Campaigns
   - Politics of Authoritarianism

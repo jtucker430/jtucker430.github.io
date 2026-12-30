@@ -1,0 +1,105 @@
+# Research areas, strands and regions.
+#
+# Single source for the area and region vocabulary. Each non-book entry in
+# publications.yml has:
+#   area:   one id from `areas` (the paper's primary area)
+#   also:   zero, one or two more ids from `areas` (secondary areas)
+#   region: one or two ids from `regions`
+#
+# The ids appear in links to a filtered Research page, so do not change an id
+# once it is live. Names and descriptions can change freely.
+#
+# Approved by Josh on 2026-12-30. Colors are not set yet; they are chosen when
+# the research map is built.
+
+strands:
+  - id: social-media
+    name: "Social media and politics"
+  - id: methods
+    name: "Methods"
+  - id: ai
+    name: "AI"
+  - id: comparative
+    name: "Comparative political behavior"
+  - id: other
+    name: "Other"
+
+areas:
+  - id: polarization
+    name: "Polarization, echo chambers and platform effects"
+    strand: social-media
+    order: 1
+    description: "How social media shapes what people see, whom they connect with and how divided they are: echo chambers, feed algorithms, deactivation experiments."
+  - id: news-veracity
+    name: "Veracity of news, (mis)information, and knowledge"
+    strand: social-media
+    order: 2
+    description: "Who sees, believes and shares true and false news, what people learn from it, and what reduces misinformation: fact-checks, labels, search, digital literacy."
+  - id: influence-operations
+    name: "Influence operations and authoritarian information control"
+    strand: social-media
+    order: 3
+    description: "Bots, trolls and state propaganda: how governments and other organized actors manipulate online information at home and abroad."
+  - id: elites-online
+    name: "Political elites and agenda-setting online"
+    strand: social-media
+    order: 4
+    description: "What politicians and other public figures say online, who sets the agenda, and how the public responds to them."
+  - id: hate-speech-extremism
+    name: "Hate speech and extremism"
+    strand: social-media
+    order: 5
+    description: "Hateful and extremist speech and attitudes: how to measure them, who holds or spreads them, and what reduces them."
+  - id: methods
+    name: "Computational methods and measurement"
+    strand: methods
+    order: 6
+    description: "Tools for social science: text classification, ideology scores, survey validation, data infrastructure."
+  - id: ai
+    name: "AI and politics"
+    strand: ai
+    order: 7
+    description: "How politics shapes AI systems, how AI shapes political information, and how language models can be used in research."
+  - id: protest
+    name: "Protest and collective action"
+    strand: comparative
+    order: 8
+    description: "Why and how people protest, from formal models to social networks and social media."
+  - id: elections
+    name: "Elections, economic voting and corruption"
+    strand: comparative
+    order: 9
+    description: "How voters respond to the economy and to corruption, and how elections and party systems work, especially in new democracies."
+  - id: partisanship
+    name: "Partisanship and party cues"
+    strand: comparative
+    order: 10
+    description: "How people come to identify with parties and how parties shape their supporters' opinions."
+  - id: communist-legacies
+    name: "Communist legacies and political attitudes"
+    strand: comparative
+    order: 11
+    description: "How the communist past and the transition shaped attitudes and behavior in post-communist countries."
+  - id: profession
+    name: "Social science, policy and the profession"
+    strand: other
+    order: 12
+    description: "Social science applied to policy and practice: pandemic response, public engagement, teaching."
+
+regions:
+  - id: united-states
+    name: "United States"
+  - id: post-communist
+    name: "Russia and post-communist Europe"
+  - id: western-europe
+    name: "Western and Southern Europe"
+  - id: latin-america
+    name: "Latin America"
+  - id: mena
+    name: "Middle East and North Africa"
+  - id: asia
+    name: "Asia"
+  - id: cross-national
+    name: "Cross-national"
+  - id: none
+    name: "Not region-specific"
