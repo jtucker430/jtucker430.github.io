@@ -20,6 +20,8 @@ Output goes to `_site/` (git-ignored). Changes to `_config.yml` need a fresh bui
 - `_data/site_content.yml`: bio text, roles, awards, teaching, media mentions, books.
 - `_commentary/*.md`: one file per commentary piece.
 - `scripts/`: update scripts (`add_publication.py`, `add_from_url.py`, scanners). Excluded from the published site in `_config.yml`.
+- `_review/`: working files for Josh to review (for example the research-area workbook). Git-ignored, so it never reaches GitHub or the live site.
+- `assets/Tucker_CV.pdf`: the CV. The home, CV and contact pages link to this one file; to update the CV, replace it.
 
 ## Rules for the data files
 
@@ -43,4 +45,6 @@ Output goes to `_site/` (git-ignored). Changes to `_config.yml` need a fresh bui
 | 2026-12-29 | A newly added paper carried another paper's DOI and had no `date`. It linked to the wrong article and sorted below older papers, so it never reached the home page | After adding a paper, check the DOI's Crossref title against the entry and give the entry a `date` |
 | 2026-12-29 | `scripts/` was not in the `_config.yml` exclude list, so the update scripts were published on the live site | Any new top-level file or folder that is not site content goes in `exclude:` |
 | 2026-12-29 | Screenshots taken right after page load came out blank | The theme fades pages in. Wait about 1 second after load before a screenshot |
+| 2026-12-29 | Five papers were listed under working-paper titles ("Follow the Leader", "The Dynamics of Dissent", ...) and had no link; one also had the wrong volume and pages | Take the title, volume and pages from Crossref when adding a paper. When a new CV arrives, compare its titles with `publications.yml` and settle each difference against Crossref (the CV was wrong as often as the site) |
+| 2026-12-29 | Text pulled from the CV PDF with `pdfplumber` lost the spaces between words, so a title comparison reported dozens of false mismatches | Compare titles with every non-alphanumeric character removed, spaces included |
 | 2026-12-29 | Shell commands that name `scripts/add_publication.py` were refused by the privacy hook (the script sends a contact address in its request header) | Read and edit that script with the file tools, test new logic in a standalone copy, and ask Josh to run the script itself |

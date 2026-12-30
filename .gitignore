@@ -4,3 +4,6 @@ _site/
 .jekyll-metadata
 vendor/
 .DS_Store
+
+# Working files for review; never published
+_review/

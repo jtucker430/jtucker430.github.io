@@ -572,9 +572,10 @@
     Media Experiences
   authors: Lühiste, Maarja, Stiene Praet, Sebastian Adrian Popa, Yannis Theocharis,
     Pablo Barberá, Zoltán Fazekas, and Joshua A. Tucker
-  year: 2025
+  year: 2026
+  date: '2026-03-01'
   venue: Politics & Gender
-  volume_issue_pages: 1-28
+  volume_issue_pages: '22(1): 111-138'
   doi: 10.1017/S1743923X25100111
   type: journal_article
   abstract: Past research alerts to the increasingly unpleasant climate surrounding
@@ -2602,20 +2603,19 @@
     appendix: ''
     replication: ''
 - id: kselman-etal-2016-crowded-space
-  title: 'Crowded Space, Fertile Ground: A Model of Party Entry with Macro- and Micro-Level
-    Evidence'
+  title: 'Crowded Space, Fertile Ground: Party Entry and the Effective Number of Parties'
   authors: Kselman, Daniel, Eleanor Powell, and Joshua A. Tucker
   year: 2016
   venue: Political Science Research and Methods
-  volume_issue_pages: '4(1): 53-75'
-  doi: ''
+  volume_issue_pages: '4(2): 317-342'
+  doi: 10.1017/psrm.2015.22
   type: journal_article
   abstract: ''
   tags:
   - Elite & Mass Political Behavior
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1017/psrm.2015.22
     preprint: ''
     appendix: ''
     replication: ''
@@ -2901,12 +2901,13 @@
     appendix: ''
     replication: ''
 - id: brader-etal-2014-cross-pressure
-  title: 'Cross Pressure Scores: A New Measure for an Old Concept'
+  title: 'Cross Pressure Scores: An Individual-Level Measure of Cumulative Partisan
+    Pressures Arising from Social Group Memberships'
   authors: Brader, Ted, Joshua A. Tucker, and Andrew Therriault
   year: 2014
   venue: Political Behavior
   volume_issue_pages: '36(1): 23-51'
-  doi: ''
+  doi: 10.1007/s11109-013-9222-8
   type: journal_article
   abstract: ''
   tags:
@@ -2914,7 +2915,7 @@
   - Public Opinion
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1007/s11109-013-9222-8
     preprint: ''
     appendix: ''
     replication: ''
@@ -3106,13 +3107,13 @@
     appendix: ''
     replication: ''
 - id: brader-tucker-2012-follow-leader
-  title: 'Follow the Leader: Party Cues, Policy Opinion, and the Power of Partisanship
-    in Three Multiparty Systems'
+  title: 'Following the Party''s Lead: Party Cues, Policy Opinion, and the Power of
+    Partisanship in Three Multiparty Systems'
   authors: Brader, Ted and Joshua A. Tucker
   year: 2012
   venue: Comparative Politics
   volume_issue_pages: '44(4): 403-420'
-  doi: ''
+  doi: 10.5129/001041512801283004
   type: journal_article
   abstract: ''
   tags:
@@ -3120,7 +3121,7 @@
   - Partisanship
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.5129/001041512801283004
     preprint: ''
     appendix: ''
     replication: ''
@@ -3230,13 +3231,13 @@
     appendix: ''
     replication: ''
 - id: herzog-tucker-2010-dynamics-dissent
-  title: 'The Dynamics of Dissent: The Winners-Losers Gap in Attitudes Towards EU
-    Membership in Post-Communist Countries'
+  title: 'The Dynamics of Support: The Winners-Losers Gap in Attitudes Toward EU Membership
+    in Post-Communist Countries'
   authors: Herzog, Alexander and Joshua A. Tucker
   year: 2010
   venue: European Political Science Review
   volume_issue_pages: '2(2): 235-267'
-  doi: ''
+  doi: 10.1017/S1755773909990282
   type: journal_article
   abstract: ''
   tags:
@@ -3244,7 +3245,7 @@
   - Post-Communist Politics
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1017/S1755773909990282
     preprint: ''
     appendix: ''
     replication: ''
@@ -3413,13 +3414,12 @@
     appendix: ''
     replication: ''
 - id: markowski-tucker-2005-pocketbooks
-  title: 'Pocketbooks, Politics, and Parties: A Macro and Micro Analysis of the June
-    2003 Polish Referendum on EU Membership'
+  title: 'Pocketbooks, Politics, and Parties: The 2003 Polish Referendum on EU Membership'
   authors: Markowski, Radoslaw and Joshua A. Tucker
   year: 2005
   venue: Electoral Studies
   volume_issue_pages: '24(3): 409-433'
-  doi: ''
+  doi: 10.1016/j.electstud.2004.10.011
   type: journal_article
   abstract: ''
   tags:
@@ -3427,7 +3427,7 @@
   - Elections & Voting
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1016/j.electstud.2004.10.011
     preprint: ''
     appendix: ''
     replication: ''
@@ -3668,9 +3668,9 @@
   title: 'How Language Shapes Belief in Misinformation: A Study Among Multilinguals
     in Ukraine'
   authors: Erlich, Aaron, Kevin Aslett, Sarah Graham, and Joshua A. Tucker
-  year: 2025
+  year: 2026
   venue: Journal of Experimental Political Science
-  volume_issue_pages: 1-15
+  volume_issue_pages: '13(1): 76-90'
   doi: 10.1017/XPS.2025.10011
   type: journal_article
   abstract: Investigates whether bilinguals in multilingual contexts evaluate misinformation
