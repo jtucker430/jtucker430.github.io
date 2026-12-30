@@ -1723,9 +1723,9 @@
     Preferences
   authors: Praet, Stiene, Andy Guess, Joshua A. Tucker, Richard Bonneau, and Jonathan
     Nagler
-  year: 2021
+  year: 2022
   venue: Political Communication
-  volume_issue_pages: '3(39): 311-338'
+  volume_issue_pages: '39(3): 311-338'
   doi: 10.1080/10584609.2021.1994066
   type: journal_article
   abstract: Examined whether political polarization extends to lifestyle preferences
@@ -3198,7 +3198,7 @@
     appendix: ''
     replication: ''
 - id: markowski-tucker-2010-euroskepticism
-  title: Euroskepticism and the Emergence of Political Parties in Poland
+  title: Euroscepticism and the Emergence of Political Parties in Poland
   authors: Markowski, Radoslaw and Joshua A. Tucker
   year: 2010
   venue: Party Politics
@@ -3545,7 +3545,7 @@
     replication: ''
 - id: tucker-2001-economic-conditions
   title: Economic Conditions and the Vote for Incumbent Parties in Russia, Poland,
-    Hungary, Slovakia, and the Czech Republic from 1990-1996
+    Hungary, Slovakia, and the Czech Republic from 1990 to 1996
   authors: Tucker, Joshua A.
   year: 2001
   venue: Post-Soviet Affairs
