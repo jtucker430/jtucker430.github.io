@@ -23,6 +23,8 @@ from rich.prompt import Prompt, Confirm
 
 sys.path.insert(0, os.path.dirname(__file__))
 from config import PUBLICATIONS_YAML, SITE_CONTENT_YAML, COMMENTARY_DIR, REPO_ROOT
+from areas import make_pub_id, prompt_areas
+from check_data import check as check_data
 
 console = Console()
 
@@ -57,10 +59,24 @@ def normalize_title(title: str) -> str:
 
 def append_publication(entry: dict) -> None:
     """Append a publication dict to publications.yml."""
-    # Strip internal-only keys
-    clean = {k: v for k, v in entry.items() if not k.startswith("_")}
     with open(PUBLICATIONS_YAML, "r") as f:
         existing = yaml.safe_load(f) or []
+    # Strip internal-only keys and the retired "tags" field; put the research
+    # area, secondary areas and region where the other entries have them.
+    placement = {k: entry[k] for k in ("area", "also", "region") if k in entry}
+    clean = {}
+    for k, v in entry.items():
+        if k.startswith("_") or k in ("tags", "area", "also", "region"):
+            continue
+        if k == "awards":
+            clean.update(placement)
+        clean[k] = v
+    for k, v in placement.items():
+        clean.setdefault(k, v)
+    # The id is used in links to the entry: make it clean and unique.
+    clean["id"] = make_pub_id(clean.get("authors", ""), clean.get("year"), clean.get("title", ""),
+                              [p.get("id") for p in existing])
+    clean = {"id": clean.pop("id"), **clean}
     existing.insert(0, clean)
     with open(PUBLICATIONS_YAML, "w") as f:
         yaml.dump(existing, f, allow_unicode=True, default_flow_style=False, sort_keys=False)
@@ -150,6 +166,10 @@ def review_proposals(proposals_by_type: dict, dry_run: bool = False) -> tuple[li
             action = Prompt.ask("Action", choices=["y", "n", "s"], default="n")
 
             if action == "y":
+                # A paper needs a research area and a region to be listed on
+                # the Research page; the deploy check refuses one without them.
+                if content_type == "publications" and not dry_run:
+                    entry.update(prompt_areas(console))
                 approved.append((content_type, entry))
                 console.print("[green]  ✓ Approved[/green]")
             elif action == "s":
@@ -277,6 +297,14 @@ def main():
     changed = apply_approved(approved, dry_run=dry_run)
 
     if not dry_run and changed:
+        # The deploy runs the same check and stops if it fails, so say so now.
+        problems = check_data(REPO_ROOT)
+        if problems:
+            console.print("[red]The data check found problems. Fix them in _data/publications.yml before pushing:[/red]")
+            for line in problems:
+                console.print(f"  - {line}")
+            console.print("[yellow]Changes saved locally, not pushed.[/yellow]")
+            return
         if Confirm.ask(f"\nCommit and push {len(approved)} item(s) to GitHub?"):
             git_commit_and_push(len(approved))
         else:

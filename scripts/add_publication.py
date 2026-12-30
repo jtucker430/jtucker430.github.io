@@ -3,8 +3,9 @@ add_publication.py - Add a new publication to the website.
 
 Optionally fetches a URL (journal page, arXiv, SSRN, OSF, etc.) to pre-fill
 metadata, then prompts for all publication-specific fields: authors, type,
-venue, year, tags, links, abstract, and DOI. Writes the entry to
-_data/publications.yml and optionally pushes to GitHub.
+venue, year, research area and region, links, abstract, and DOI. Writes the
+entry to _data/publications.yml, checks the data file, and optionally pushes
+to GitHub.
 
 Usage:
     python3 scripts/add_publication.py <URL>   # pre-fill from URL
@@ -33,28 +34,16 @@ warnings.filterwarnings("ignore")
 
 sys.path.insert(0, os.path.dirname(__file__))
 from config import PUBLICATIONS_YAML, REPO_ROOT
+from areas import area_names, make_pub_id, prompt_areas
+from check_data import check as check_data
 
 console = Console()
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (academic website updater; contact: joshua.tucker@nyu.edu)"
 }
 
-# All known topic tags used on the site
-KNOWN_TAGS = [
-    "AI",
-    "Data Science Methodology",
-    "Elections & Voting",
-    "Elite & Mass Political Behavior",
-    "Foreign Influence Campaigns",
-    "Media Consumption",
-    "Online Information Environment",
-    "Partisanship",
-    "Political Polarization",
-    "Politics of Authoritarianism",
-    "Post-Communist Politics",
-    "Protest",
-    "Public Opinion",
-]
+# Research areas and regions are not listed here: the menus are read from
+# _data/research_areas.yml (see areas.py).
 
 PUB_TYPES = [
     "journal_article",
@@ -240,29 +229,6 @@ def fetch_publication_metadata(url: str) -> dict:
 # Interactive prompts
 # ---------------------------------------------------------------------------
 
-def prompt_tags() -> list:
-    """Show numbered tag list and let user pick any combination."""
-    console.print("\n[bold]Select topic tags[/bold] (comma-separated numbers, or press Enter to skip):")
-    for i, tag in enumerate(KNOWN_TAGS, 1):
-        console.print(f"  {i:2d}) {tag}")
-    console.print("   0) Add a new tag not in the list")
-
-    raw = Prompt.ask("Tags", default="")
-    if not raw.strip():
-        return []
-
-    chosen = []
-    for part in raw.split(","):
-        part = part.strip()
-        if part == "0":
-            new_tag = Prompt.ask("New tag name")
-            if new_tag.strip():
-                chosen.append(new_tag.strip())
-        elif part.isdigit() and 1 <= int(part) <= len(KNOWN_TAGS):
-            chosen.append(KNOWN_TAGS[int(part) - 1])
-    return chosen
-
-
 def prompt_links(prefill_url: str = "") -> dict:
     """Ask for each link field."""
     console.print("\n[bold]Links[/bold] (press Enter to leave blank):")
@@ -333,8 +299,8 @@ def prompt_all_fields(prefill: dict) -> dict | None:
     else:
         abstract = Prompt.ask("Abstract (paste or leave blank)", default="")
 
-    # Tags
-    tags = prompt_tags()
+    # Research area and region. Books are listed on the Books page and have none.
+    placement = prompt_areas(console) if pub_type != "book" else {}
 
     # Links
     links = prompt_links(prefill_url=prefill.get("url", ""))
@@ -343,10 +309,10 @@ def prompt_all_fields(prefill: dict) -> dict | None:
         console.print("[red]Title is required.[/red]")
         return None
 
-    # Build ID
-    year_for_id = str(year) if year else "0"
-    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:50]
-    pub_id = f"tucker-{year_for_id}-{slug}"
+    # Build the id (it is used in links to the entry, so it must be unique)
+    with open(PUBLICATIONS_YAML, "r") as f:
+        existing_ids = [p.get("id") for p in (yaml.safe_load(f) or [])]
+    pub_id = make_pub_id(authors, year, title, existing_ids)
 
     entry = {
         "id": pub_id,
@@ -362,7 +328,9 @@ def prompt_all_fields(prefill: dict) -> dict | None:
         "doi": doi,
         "type": pub_type,
         "abstract": abstract,
-        "tags": tags,
+    })
+    entry.update(placement)   # area, also, region
+    entry.update({
         "awards": [],
         "links": links,
     })
@@ -423,7 +391,7 @@ def main():
         f"[bold]Year:[/bold]    {entry['year']}\n"
         f"[bold]Venue:[/bold]   {entry['venue']}\n"
         f"[bold]Type:[/bold]    {entry['type']}\n"
-        f"[bold]Tags:[/bold]    {', '.join(entry['tags']) or '(none)'}\n"
+        f"[bold]Area:[/bold]    {area_names(entry) if entry.get('area') else '(none: book)'}\n"
         f"[bold]Published:[/bold] {entry['links']['published'] or '(none)'}\n"
         f"[bold]Preprint:[/bold]  {entry['links']['preprint'] or '(none)'}",
         title="Entry Preview",
@@ -435,6 +403,15 @@ def main():
         return
 
     append_publication(entry)
+
+    # The deploy runs the same check and stops if it fails, so say so now.
+    problems = check_data(REPO_ROOT)
+    if problems:
+        console.print("[red]The data check found problems. Fix them in _data/publications.yml before pushing:[/red]")
+        for line in problems:
+            console.print(f"  - {line}")
+        console.print("[yellow]Saved locally, not pushed.[/yellow]")
+        return
 
     if Confirm.ask("Commit and push to GitHub?"):
         git_commit_and_push(entry["title"])
