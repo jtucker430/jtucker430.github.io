@@ -9,20 +9,29 @@
 # The ids appear in links to a filtered Research page, so do not change an id
 # once it is live. Names and descriptions can change freely.
 #
-# Approved by Josh on 2026-12-30. Colors are not set yet; they are chosen when
-# the research map is built.
+# Approved by Josh on 2026-12-30.
+#
+# Strand colors are used by the research map. The four hues are from a
+# checked palette and pass its colorblind-separation test as a set on a white
+# background; "Other" is a neutral gray. Do not change one color on its own:
+# test the set again.
 
 strands:
   - id: social-media
     name: "Social media and politics"
+    color: "#257de0"
   - id: methods
     name: "Methods"
+    color: "#00b894"
   - id: ai
     name: "AI"
+    color: "#f2a600"
   - id: comparative
     name: "Comparative political behavior"
+    color: "#ec4647"
   - id: other
     name: "Other"
+    color: "#8c8c8c"
 
 areas:
   - id: polarization

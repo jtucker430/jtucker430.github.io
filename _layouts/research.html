@@ -16,6 +16,26 @@ layout: single
 
 <div class="research-page">
 
+  <!-- Research map. Drawn by assets/js/research-map.js; hidden when scripts are off. -->
+  <details class="research-map" id="research-map-card" open hidden>
+    <summary><span class="filter-label">Research map</span></summary>
+    <div class="map-head">
+      <p class="map-intro">Each dot is a paper, shown in its main area. Select a dot to open the paper, or an area name to filter the list below.</p>
+      <div class="map-toggle" role="group" aria-label="Map view">
+        <button type="button" class="active" data-view="areas" aria-pressed="true">By area</button>
+        <button type="button" data-view="time" aria-pressed="false">Over time</button>
+      </div>
+    </div>
+    <div id="research-map" class="map-body"></div>
+    <div class="map-foot">
+      <span class="map-key" data-key="published">Published</span>
+      <span class="map-key" data-key="working">Working paper</span>
+      <span class="map-key" data-key="award">Award-winning</span>
+      <span class="map-credit">Map idea: <a href="https://yiqingxu.org/" target="_blank" rel="noopener">Yiqing Xu</a></span>
+    </div>
+  </details>
+  <script type="application/json" id="research-areas-data">{{ ra | jsonify }}</script>
+
   <!-- Filter controls -->
   <div class="filter-section" id="research-filters">
 
@@ -100,6 +120,12 @@ layout: single
            data-area="{{ pub.area }}"
            data-also="{{ pub.also | join: ' ' }}"
            data-region="{{ pub.region | join: ' ' }}"
+           data-year="{{ pub.year }}"
+           data-year-text="{{ year_text }}"
+           data-paper-title="{{ pub.title | escape }}"
+           data-authors="{{ pub.authors | escape }}"
+           data-venue="{{ pub.venue | escape }}"
+           data-paper-url="{% if pub.links.published and pub.links.published != "" %}{{ pub.links.published | escape }}{% elsif pub.links.preprint and pub.links.preprint != "" %}{{ pub.links.preprint | escape }}{% endif %}"
            data-search="{{ pub.title | escape }} {{ pub.authors | escape }} {{ pub.venue | escape }} {{ year_text }}">
 
         <div class="pub-header">
@@ -165,7 +191,6 @@ layout: single
           {% if pub.links.replication and pub.links.replication != "" %}
             <a href="{{ pub.links.replication }}" class="pub-link" target="_blank" rel="noopener">Replication data</a>
           {% endif %}
-          <a href="{{ '/research/' | relative_url }}?open={{ pub.id }}" class="pub-permalink" data-open="{{ pub.id }}" title="Link to this entry on the Research page">Link to this entry</a>
         </div>
 
         <div class="pub-tags">
@@ -195,4 +220,6 @@ layout: single
 
 </div>
 
-<script src="{{ '/assets/js/research-filter.js' | relative_url }}"></script>
+{% comment %} ?v= changes with every build, so a browser never pairs a new page with an old copy of a script. {% endcomment %}
+<script src="{{ '/assets/js/research-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/research-filter.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

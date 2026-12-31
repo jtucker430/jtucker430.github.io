@@ -56,6 +56,11 @@ def check(repo: str) -> list[str]:
         for item in ra.get(group, []):
             if not item.get("name"):
                 problems.append(f"research_areas.yml: {group[:-1]} '{item.get('id')}' has no name")
+    # The research map draws each strand in its color.
+    for st in ra.get("strands", []):
+        color = st.get("color")
+        if not isinstance(color, str) or not re.match(r"^#[0-9a-fA-F]{6}$", color):
+            problems.append(f"research_areas.yml: strand '{st.get('id')}' needs a color such as \"#257de0\" (found {color!r})")
 
     areas, regions = set(area_ids), set(region_ids)
 

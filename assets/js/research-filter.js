@@ -135,6 +135,21 @@
     if (noResults) { noResults.hidden = visible !== 0; }
     if (searchBox && searchBox.value !== state.q) { searchBox.value = state.q; }
     writeUrl();
+
+    // For the research map: the filters in force and the papers on screen.
+    try {
+      document.dispatchEvent(new CustomEvent("research:change", {
+        detail: { state: publicState(), visible: visibleIds() }
+      }));
+    } catch (e) { /* very old browsers: the map just does not follow the filters */ }
+  }
+
+  function publicState() {
+    return { area: state.area, type: state.type, region: state.region, q: state.q, open: state.open };
+  }
+
+  function visibleIds() {
+    return entries.filter(function (e) { return matches(e, state); }).map(function (e) { return e.id; });
   }
 
   function setFilter(group, value) {
@@ -225,12 +240,6 @@
     var abs = ev.target.closest(".abstract-btn");
     if (abs) {
       setAbstract(abs.closest(".pub-entry"), abs.getAttribute("aria-expanded") !== "true");
-      return;
-    }
-    var link = ev.target.closest(".pub-permalink");
-    if (link && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey) {
-      ev.preventDefault();
-      openPaper(link.getAttribute("data-open"), true);
     }
   });
 
@@ -266,9 +275,8 @@
     search: setQuery,
     clear: clearAll,
     open: openPaper,
-    state: function () {
-      return { area: state.area, type: state.type, region: state.region, q: state.q, open: state.open };
-    }
+    state: publicState,
+    visible: visibleIds
   };
 
   // Kept for any old markup that still calls it.

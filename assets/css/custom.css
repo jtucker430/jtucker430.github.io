@@ -527,6 +527,339 @@ a.site-title {
   color: var(--text-mid);
 }
 
+/* ===== Research map ===== */
+
+.research-map {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.9rem 1rem 0.8rem;
+  margin-bottom: 1.2rem;
+  background: white;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+.research-map[hidden] {
+  display: none;
+}
+
+.research-map > summary {
+  display: flex;
+  align-items: baseline;
+  cursor: pointer;
+  list-style: none;
+  outline-offset: 3px;
+}
+
+.research-map > summary::-webkit-details-marker {
+  display: none;
+}
+
+.research-map > summary::after {
+  content: "\25BE";
+  margin-left: auto;
+  color: var(--text-light);
+  font-size: 0.8rem;
+}
+
+.research-map[open] > summary::after {
+  content: "\25B4";
+}
+
+.map-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.45rem 0 0.9rem;
+}
+
+.map-intro {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-light);
+}
+
+.map-toggle {
+  display: flex;
+  flex: none;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.map-toggle button {
+  background: white;
+  border: 0;
+  margin: 0;
+  padding: 0.25rem 0.7rem;
+  font-size: 0.74rem;
+  font-family: inherit;
+  color: var(--text-mid);
+  cursor: pointer;
+}
+
+.map-toggle button + button {
+  border-left: 1px solid var(--border);
+}
+
+.map-toggle button.active {
+  background: var(--navy);
+  color: white;
+}
+
+.map-body {
+  position: relative;
+}
+
+.map-view[hidden] {
+  display: none;
+}
+
+.map-svg {
+  display: block;
+  overflow: visible;
+}
+
+/* A strand: its name, then its areas */
+.map-strand-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-size: 11px;
+  line-height: 1.3;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+  color: var(--text-mid);
+}
+
+.map-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex: none;
+}
+
+/* By area */
+.map-view-areas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 14px 16px;
+}
+
+.map-strand-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 6px;
+}
+
+.map-area {
+  width: 90px;
+}
+
+.map-bubble {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-area-label {
+  display: block;
+  width: 100%;
+  margin: 3px 0 0;
+  padding: 2px 1px;
+  background: none;
+  border: 0;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 11.5px;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.map-area-count {
+  color: var(--text-light);
+  font-variant-numeric: tabular-nums;
+}
+
+.map-area-label:hover .map-area-name {
+  text-decoration: underline;
+}
+
+.map-area-label.is-active {
+  background: var(--navy);
+  color: white;
+}
+
+.map-area-label.is-active .map-area-count {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.map-area.is-active .map-wash {
+  fill-opacity: 0.2;
+}
+
+/* Over time */
+.map-view-time .map-strand {
+  margin-bottom: 10px;
+}
+
+.map-view-time .map-strand-name {
+  margin-bottom: 0;
+}
+
+.map-time-row {
+  display: flex;
+  align-items: flex-end;
+}
+
+.map-time-row .map-area-label,
+.map-axis-spacer {
+  flex: none;
+  width: 200px;
+  margin: 0;
+  padding-right: 10px;
+  font-size: 12px;
+  text-align: right;
+}
+
+.map-axis-text {
+  font-size: 10px;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  fill: var(--text-light);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dots */
+.map-dot {
+  cursor: pointer;
+  outline: none;
+}
+
+.map-dot .map-dot-mark {
+  transition: opacity 0.15s;
+}
+
+.map-dot.is-dim {
+  opacity: 0.16;
+}
+
+.map-dot:hover .map-dot-mark,
+.map-dot:focus .map-dot-mark,
+.map-dot.is-open .map-dot-mark {
+  stroke: #191919;
+  stroke-width: 2;
+}
+
+.map-dot:hover,
+.map-dot:focus {
+  opacity: 1;
+}
+
+/* Card shown on a dot */
+.map-tip {
+  position: absolute;
+  z-index: 5;
+  width: 250px;
+  max-width: 100%;
+  padding: 8px 10px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: 0 4px 14px rgba(26, 42, 74, 0.16);
+  pointer-events: none;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--text-mid);
+}
+
+.map-tip[hidden] {
+  display: none;
+}
+
+.map-tip-title {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--navy);
+}
+
+.map-tip-line,
+.map-tip-hint {
+  display: block;
+}
+
+.map-tip-venue {
+  font-style: italic;
+}
+
+.map-tip-note {
+  color: var(--text-dark);
+}
+
+.map-tip-hint {
+  margin-top: 0.3rem;
+  color: var(--text-light);
+}
+
+/* Legend and credit */
+.map-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 1rem;
+  margin-top: 0.8rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.68rem;
+  color: var(--text-light);
+}
+
+.map-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.map-credit {
+  margin-left: auto;
+}
+
+@media (max-width: 768px) {
+  .map-head {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .map-view-areas {
+    gap: 14px 12px;
+  }
+
+  .map-time-row {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 0.4rem;
+  }
+
+  .map-time-row .map-area-label,
+  .map-axis-spacer {
+    width: auto;
+    text-align: left;
+    padding: 0.1rem 0;
+  }
+
+  .map-credit {
+    margin-left: 0;
+  }
+}
+
 /* Publication entry */
 .pub-entry {
   padding: 1.1rem 0;
@@ -704,18 +1037,6 @@ a.site-title {
   background: var(--slate);
   color: white !important;
   border-color: var(--slate);
-}
-
-.pub-permalink {
-  align-self: center;
-  margin-left: 0.2rem;
-  font-size: 0.76rem;
-  font-family: "Helvetica Neue", Arial, sans-serif;
-  color: var(--text-light);
-}
-
-.pub-permalink:hover {
-  color: var(--navy);
 }
 
 .pub-tags {
