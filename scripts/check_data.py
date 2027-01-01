@@ -1,5 +1,6 @@
 """
-check_data.py - Check _data/publications.yml and _data/research_areas.yml.
+check_data.py - Check _data/publications.yml, _data/research_areas.yml and
+_data/paper_links.yml.
 
 Run before every build. The deploy workflow runs it too: if a check fails the
 site is not rebuilt and the version already online stays up.
@@ -56,6 +57,16 @@ def check(repo: str) -> list[str]:
         for item in ra.get(group, []):
             if not item.get("name"):
                 problems.append(f"research_areas.yml: {group[:-1]} '{item.get('id')}' has no name")
+    # The research map: an optional short name and starting point per area.
+    for a in ra.get("areas", []):
+        if "short" in a and (not isinstance(a["short"], str) or not a["short"].strip()):
+            problems.append(f"research_areas.yml: area '{a.get('id')}' has an empty short name (remove the line or give a name)")
+        if "map" in a:
+            m = a["map"]
+            ok = (isinstance(m, list) and len(m) == 2
+                  and all(isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v <= 100 for v in m))
+            if not ok:
+                problems.append(f"research_areas.yml: area '{a.get('id')}' map must be two numbers from 0 to 100, such as [52, 49] (found {m!r})")
     # The research map draws each strand in its color.
     for st in ra.get("strands", []):
         color = st.get("color")
@@ -133,6 +144,41 @@ def check(repo: str) -> list[str]:
     for url, owners in links.items():
         if len(set(owners)) > 1:
             problems.append(f"link {url} is on more than one entry: {', '.join(sorted(set(owners)))}")
+
+    # ---- paper_links.yml (optional): links between papers on the research map ----
+    links_path = os.path.join(repo, "_data", "paper_links.yml")
+    if os.path.exists(links_path):
+        with open(links_path, encoding="utf-8") as f:
+            plinks = yaml.safe_load(f)
+        if plinks is None:
+            plinks = []
+        if not isinstance(plinks, list):
+            problems.append("paper_links.yml: must be a list of links (use [] for none)")
+            plinks = []
+        paper_ids = {p.get("id") for p in pubs if p.get("type") != "book"}
+        seen: set[frozenset] = set()
+        for n, link in enumerate(plinks, start=1):
+            where = f"paper_links.yml: link {n}"
+            if not isinstance(link, dict):
+                problems.append(f"{where} must have a, b and why")
+                continue
+            a, b, why = link.get("a"), link.get("b"), link.get("why")
+            for side, pid in (("a", a), ("b", b)):
+                if pid not in paper_ids:
+                    problems.append(f"{where}: {side} is {pid!r}, which is not the id of a paper in publications.yml")
+            if a is not None and a == b:
+                problems.append(f"{where}: links {a!r} to itself")
+            elif a in paper_ids and b in paper_ids:
+                pair = frozenset((a, b))
+                if pair in seen:
+                    problems.append(f"{where}: {a} and {b} are already linked by an earlier entry")
+                seen.add(pair)
+            if not isinstance(why, str) or not why.strip():
+                problems.append(f"{where}: needs a 'why' phrase")
+            elif len(why) > 90:
+                problems.append(f"{where}: 'why' is {len(why)} characters; keep it to 90 or fewer")
+            if "strong" in link and not isinstance(link["strong"], bool):
+                problems.append(f"{where}: 'strong' must be true or false")
 
     return problems
 

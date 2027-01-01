@@ -1,0 +1,14 @@
+# Links between papers, shown on the research map (home page).
+#
+# Each entry joins two papers and says in a few words what joins them:
+#
+#   - a: <paper id from publications.yml>
+#     b: <paper id from publications.yml>
+#     why: "short phrase, about a dozen words at most"
+#     strong: false     # optional; true draws a heavier line
+#
+# Pointing at either paper on the map draws a line to the other and lists the
+# phrase in its card. Every link here was reviewed by Josh: do not add one
+# without asking him. scripts/check_data.py checks the ids.
+
+[]

@@ -11,10 +11,20 @@
 #
 # Approved by Josh on 2026-12-30.
 #
-# Strand colors are used by the research map. The four hues are from a
-# checked palette and pass its colorblind-separation test as a set on a white
-# background; "Other" is a neutral gray. Do not change one color on its own:
-# test the set again.
+# The research map (home page) also reads, for each area:
+#   short: a shorter name, used on the map only (optional; the name is used
+#          when there is none)
+#   map:   [x, y], where the area's circle starts on the wide map, as
+#          percentages of the picture's width and height (optional). The map
+#          moves circles apart when they would overlap, so these are starting
+#          points, not exact places. An area with no `map` is placed
+#          automatically.
+#
+# Strand colors are used by the research map. The five pass a
+# colorblind-separation test as a set on a white background (every pair,
+# checked 2027-01-01). Four are from a checked palette; the purple for
+# "Other" was chosen darker than that palette's violet, which was too close
+# to the blue. Do not change one color on its own: test the set again.
 
 strands:
   - id: social-media
@@ -31,66 +41,90 @@ strands:
     color: "#ec4647"
   - id: other
     name: "Other"
-    color: "#8c8c8c"
+    color: "#7c34a7"
 
 areas:
   - id: polarization
     name: "Polarization, echo chambers and platform effects"
+    short: "Polarization and platform effects"
+    map: [13, 25]
     strand: social-media
     order: 1
     description: "How social media shapes what people see, whom they connect with and how divided they are: echo chambers, feed algorithms, deactivation experiments."
   - id: news-veracity
     name: "Veracity of news, (mis)information, and knowledge"
+    short: "News veracity and (mis)information"
+    map: [16, 71]
     strand: social-media
     order: 2
     description: "Who sees, believes and shares true and false news, what people learn from it, and what reduces misinformation: fact-checks, labels, search, digital literacy."
   - id: influence-operations
     name: "Influence operations and authoritarian information control"
+    short: "Influence ops and authoritarian info control"
+    map: [38, 86]
     strand: social-media
     order: 3
     description: "Bots, trolls and state propaganda: how governments and other organized actors manipulate online information at home and abroad."
   - id: elites-online
     name: "Political elites and agenda-setting online"
+    short: "Elites online"
+    map: [35, 13]
     strand: social-media
     order: 4
     description: "What politicians and other public figures say online, who sets the agenda, and how the public responds to them."
   - id: hate-speech-extremism
     name: "Hate speech and extremism"
+    short: "Hate speech and extremism"
+    map: [26, 47]
     strand: social-media
     order: 5
     description: "Hateful and extremist speech and attitudes: how to measure them, who holds or spreads them, and what reduces them."
   - id: methods
     name: "Computational methods and measurement"
+    short: "Computational methods"
+    map: [52, 49]
     strand: methods
     order: 6
     description: "Tools for social science: text classification, ideology scores, survey validation, data infrastructure."
   - id: ai
     name: "AI and politics"
+    short: "AI and politics"
+    map: [58, 8]
     strand: ai
     order: 7
     description: "How politics shapes AI systems, how AI shapes political information, and how language models can be used in research."
   - id: protest
     name: "Protest and collective action"
+    short: "Protest"
+    map: [60, 85]
     strand: comparative
     order: 8
     description: "Why and how people protest, from formal models to social networks and social media."
   - id: elections
     name: "Elections, economic voting and corruption"
+    short: "Elections and voting"
+    map: [74, 29]
     strand: comparative
     order: 9
     description: "How voters respond to the economy and to corruption, and how elections and party systems work, especially in new democracies."
   - id: partisanship
     name: "Partisanship and party cues"
+    short: "Partisanship"
+    map: [91, 68]
     strand: comparative
     order: 10
     description: "How people come to identify with parties and how parties shape their supporters' opinions."
   - id: communist-legacies
     name: "Communist legacies and political attitudes"
+    short: "Communist legacies"
+    map: [92, 20]
     strand: comparative
     order: 11
     description: "How the communist past and the transition shaped attitudes and behavior in post-communist countries."
   - id: profession
     name: "Social science, policy and the profession"
+    short: "Other"
+    map: [75, 87]
     strand: other
     order: 12
     description: "Social science applied to policy and practice: pandemic response, public engagement, teaching."

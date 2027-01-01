@@ -21,14 +21,49 @@ layout: single
   {{ about.bio_full | markdownify }}
 </div>
 
-<div class="home-interests">
-  <h3>Research Interests</h3>
-  <div class="interest-tags">
-    {% for interest in about.research_interests %}
-    <span class="interest-tag">{{ interest }}</span>
-    {% endfor %}
+{% comment %}
+  Research map. Drawn by assets/js/research-map.js from the JSON block below.
+  Until the script runs, and when scripts are off, the section is a list of the
+  research areas, each a link to the Research page filtered to that area.
+{% endcomment %}
+{% assign ra = site.data.research_areas %}
+{% assign map_papers = site.data.publications | where_exp: "p", "p.type != 'book'" %}
+{% assign map_areas = ra.areas | sort: "order" %}
+{% assign n_map_areas = 0 %}
+{% for a in map_areas %}{% assign n_in = map_papers | where: "area", a.id | size %}{% if n_in > 0 %}{% assign n_map_areas = n_map_areas | plus: 1 %}{% endif %}{% endfor %}
+<section class="home-map" id="research-map">
+  <h3>Research <a href="/research/" class="see-all-link">All papers →</a></h3>
+  <div class="map-head" data-map-only hidden>
+    <p class="map-intro">{{ map_papers | size }} papers in {{ n_map_areas }} areas, one dot each. <span class="map-intro-point">Point at a dot to see the paper and what it connects to; select it to open the paper.</span><span class="map-intro-tap">Tap a dot to see the paper and what it connects to; tap it again to open the paper.</span> Select an area to list its papers.</p>
+    <div class="map-toggle" role="group" aria-label="Map view">
+      <button type="button" class="active" data-view="areas" aria-pressed="true">By area</button>
+      <button type="button" data-view="time" aria-pressed="false">Over time</button>
+    </div>
   </div>
-</div>
+  <div id="map-body" class="map-body">
+    <ul class="map-fallback">
+      {% for a in map_areas %}
+      <li><a class="interest-tag" href="{{ '/research/' | relative_url }}?area={{ a.id }}">{{ a.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="map-foot" data-map-only hidden>
+    <span class="map-legend">
+      {% for s in ra.strands %}
+      <span class="map-key"><span class="map-swatch" style="background: {{ s.color }}"></span>{{ s.name }}</span>
+      {% endfor %}
+    </span>
+    <span class="map-legend">
+      <span class="map-key" data-key="published">Published</span>
+      <span class="map-key" data-key="working">Working paper</span>
+      <span class="map-key" data-key="award">Award-winning</span>
+    </span>
+    <span class="map-credit">Map idea: <a href="https://yiqingxu.org/" target="_blank" rel="noopener">Yiqing Xu</a></span>
+  </div>
+  <script type="application/json" id="map-data">{"research":{{ '/research/' | relative_url | jsonify }},"strands":{{ ra.strands | jsonify }},"areas":{{ ra.areas | jsonify }},"links":{{ site.data.paper_links | jsonify }},"papers":[{% for pub in map_papers %}{% if pub.year_display %}{% assign yt = pub.year_display %}{% elsif pub.year < 9990 %}{% assign yt = pub.year %}{% else %}{% assign yt = "" %}{% endif %}{% assign url = "" %}{% if pub.links.published and pub.links.published != "" %}{% assign url = pub.links.published %}{% elsif pub.links.preprint and pub.links.preprint != "" %}{% assign url = pub.links.preprint %}{% endif %}{% assign has_award = false %}{% if pub.awards and pub.awards.size > 0 %}{% assign has_award = true %}{% endif %}{"id":{{ pub.id | jsonify }},"title":{{ pub.title | jsonify | replace: "</", "<\/" }},"authors":{{ pub.authors | jsonify | replace: "</", "<\/" }},"venue":{{ pub.venue | default: "" | jsonify | replace: "</", "<\/" }},"year":{{ pub.year }},"yearText":{{ yt | append: "" | jsonify }},"type":{{ pub.type | jsonify }},"area":{{ pub.area | jsonify }},"also":{{ pub.also | jsonify }},"url":{{ url | jsonify }},"award":{{ has_award }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
+  {% comment %} ?v= changes with every build, so a browser never pairs a new page with an old copy of the script. {% endcomment %}
+  <script src="{{ '/assets/js/research-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</section>
 
 {% if about.awards %}
 <div class="home-awards">
