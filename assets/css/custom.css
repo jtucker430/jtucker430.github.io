@@ -731,6 +731,10 @@ a.site-title {
 }
 
 /* Dots */
+.map-dot-book {
+  pointer-events: none;
+}
+
 .map-dot {
   cursor: pointer;
   outline: none;

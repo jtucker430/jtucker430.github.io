@@ -27,14 +27,17 @@ layout: single
   research areas, each a link to the Research page filtered to that area.
 {% endcomment %}
 {% assign ra = site.data.research_areas %}
-{% assign map_papers = site.data.publications | where_exp: "p", "p.type != 'book'" %}
+{% comment %} On the map: every paper, and each book that has an area. {% endcomment %}
+{% assign map_items = site.data.publications | where_exp: "p", "p.type != 'book' or p.area != nil" %}
+{% assign map_papers = map_items | where_exp: "p", "p.type != 'book'" %}
+{% assign n_map_books = map_items | size | minus: map_papers.size %}
 {% assign map_areas = ra.areas | sort: "order" %}
 {% assign n_map_areas = 0 %}
-{% for a in map_areas %}{% assign n_in = map_papers | where: "area", a.id | size %}{% if n_in > 0 %}{% assign n_map_areas = n_map_areas | plus: 1 %}{% endif %}{% endfor %}
+{% for a in map_areas %}{% assign n_in = map_items | where: "area", a.id | size %}{% if n_in > 0 %}{% assign n_map_areas = n_map_areas | plus: 1 %}{% endif %}{% endfor %}
 <section class="home-map" id="research-map">
   <h3>Research <a href="/research/" class="see-all-link">All papers →</a></h3>
   <div class="map-head" data-map-only hidden>
-    <p class="map-intro">{{ map_papers | size }} papers in {{ n_map_areas }} areas, one dot each. <span class="map-intro-point">Point at a dot to see the paper and what it connects to; select it to open the paper.</span><span class="map-intro-tap">Tap a dot to see the paper and what it connects to; tap it again to open the paper.</span> Select an area to list its papers.</p>
+    <p class="map-intro">{{ map_papers | size }} papers{% if n_map_books > 0 %} and {{ n_map_books }} {% if n_map_books == 1 %}book{% else %}books{% endif %}{% endif %} in {{ n_map_areas }} areas, one dot each. <span class="map-intro-point">Point at a dot to see the paper or book and what it connects to; select it to open it.</span><span class="map-intro-tap">Tap a dot to see the paper or book and what it connects to; tap it again to open it.</span> Select an area to list its papers.</p>
     <div class="map-toggle" role="group" aria-label="Map view">
       <button type="button" class="active" data-view="areas" aria-pressed="true">By area</button>
       <button type="button" data-view="time" aria-pressed="false">Over time</button>
@@ -56,11 +59,12 @@ layout: single
     <span class="map-legend">
       <span class="map-key" data-key="published">Published</span>
       <span class="map-key" data-key="working">Working paper</span>
+      <span class="map-key" data-key="book">Book</span>
       <span class="map-key" data-key="award">Award-winning</span>
     </span>
     <span class="map-credit">h/t for map idea: <a href="https://yiqingxu.org/" target="_blank" rel="noopener">Yiqing Xu</a></span>
   </div>
-  <script type="application/json" id="map-data">{"research":{{ '/research/' | relative_url | jsonify }},"strands":{{ ra.strands | jsonify }},"areas":{{ ra.areas | jsonify }},"links":{{ site.data.paper_links | jsonify }},"papers":[{% for pub in map_papers %}{% if pub.year_display %}{% assign yt = pub.year_display %}{% elsif pub.year < 9990 %}{% assign yt = pub.year %}{% else %}{% assign yt = "" %}{% endif %}{% assign url = "" %}{% if pub.links.published and pub.links.published != "" %}{% assign url = pub.links.published %}{% elsif pub.links.preprint and pub.links.preprint != "" %}{% assign url = pub.links.preprint %}{% endif %}{% assign has_award = false %}{% if pub.awards and pub.awards.size > 0 %}{% assign has_award = true %}{% endif %}{"id":{{ pub.id | jsonify }},"title":{{ pub.title | jsonify | replace: "</", "<\/" }},"authors":{{ pub.authors | jsonify | replace: "</", "<\/" }},"venue":{{ pub.venue | default: "" | jsonify | replace: "</", "<\/" }},"year":{{ pub.year }},"yearText":{{ yt | append: "" | jsonify }},"type":{{ pub.type | jsonify }},"area":{{ pub.area | jsonify }},"also":{{ pub.also | jsonify }},"url":{{ url | jsonify }},"award":{{ has_award }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
+  <script type="application/json" id="map-data">{"research":{{ '/research/' | relative_url | jsonify }},"books":{{ '/books/' | relative_url | jsonify }},"strands":{{ ra.strands | jsonify }},"areas":{{ ra.areas | jsonify }},"links":{{ site.data.paper_links | jsonify }},"papers":[{% for pub in map_items %}{% if pub.year_display %}{% assign yt = pub.year_display %}{% elsif pub.year < 9990 %}{% assign yt = pub.year %}{% else %}{% assign yt = "" %}{% endif %}{% assign url = "" %}{% if pub.links.published and pub.links.published != "" %}{% assign url = pub.links.published %}{% elsif pub.links.preprint and pub.links.preprint != "" %}{% assign url = pub.links.preprint %}{% endif %}{% if url == "" and pub.type == "book" %}{% assign bk = site.data.site_content.books | where: "id", pub.id | first %}{% if bk.open_access_url and bk.open_access_url != "" %}{% assign url = bk.open_access_url %}{% elsif bk.purchase_url and bk.purchase_url != "" %}{% assign url = bk.purchase_url %}{% endif %}{% endif %}{% assign has_award = false %}{% if pub.awards and pub.awards.size > 0 %}{% assign has_award = true %}{% endif %}{"id":{{ pub.id | jsonify }},"title":{{ pub.title | jsonify | replace: "</", "<\/" }},"authors":{{ pub.authors | jsonify | replace: "</", "<\/" }},"venue":{{ pub.venue | default: "" | jsonify | replace: "</", "<\/" }},"year":{{ pub.year }},"yearText":{{ yt | append: "" | jsonify }},"type":{{ pub.type | jsonify }},"area":{{ pub.area | jsonify }},"also":{{ pub.also | jsonify }},"url":{{ url | jsonify }},"award":{{ has_award }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}</script>
   {% comment %} ?v= changes with every build, so a browser never pairs a new page with an old copy of the script. {% endcomment %}
   <script src="{{ '/assets/js/research-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </section>

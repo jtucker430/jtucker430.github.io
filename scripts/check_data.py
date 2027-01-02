@@ -100,7 +100,10 @@ def check(repo: str) -> list[str]:
         if not isinstance(p.get("links", {}), dict):
             problems.append(f"{where} links must be a set of named links")
 
-        if p.get("type") == "book":
+        # A book is not on the Research page. It is on the research map when it
+        # has an area (with `also`, and no region).
+        is_book = p.get("type") == "book"
+        if is_book and "area" not in p and "also" not in p:
             continue
 
         # Every paper needs a place on the Research page.
@@ -119,7 +122,10 @@ def check(repo: str) -> list[str]:
             for a in also:
                 if a not in areas:
                     problems.append(f"{where} secondary area {a!r} is not an area id in research_areas.yml")
-        if not isinstance(region, list) or not 1 <= len(region) <= 2:
+        if is_book:
+            if "region" in p:
+                problems.append(f"{where} a book has no region (books are not on the Research page)")
+        elif not isinstance(region, list) or not 1 <= len(region) <= 2:
             problems.append(f"{where} 'region' must list one or two regions")
         else:
             if len(set(region)) != len(region):

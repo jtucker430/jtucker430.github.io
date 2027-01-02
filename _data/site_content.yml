@@ -881,6 +881,29 @@ media:
     date: '2016-11-06'
     url: ''
 books:
+- id: persily-2027-artificial-intelligence-politics-and-political
+  title: Artificial Intelligence, Politics, and Political Science
+  authors: Nathaniel Persily and Joshua A. Tucker, eds.
+  year: 2027
+  publisher: Cambridge University Press
+  description: 'Artificial intelligence represents perhaps the most consequential technological
+    shift for political science in a generation, with the potential to reshape most
+    domains of politics and political inquiry. Produced by the American Political
+    Science Association''s Presidential Task Force on AI, Politics, and Political
+    Science, this volume offers the first comprehensive, discipline-wide assessment
+    of AI''s effects. Drawing on contributions from over 60 leading scholars, it examines
+    how AI is transforming political campaigns, election administration, information
+    ecosystems, public opinion research, geopolitics and national security, policymaking,
+    political theory, economic inequality, racial and gender politics, and political
+    science pedagogy and methods. Each chapter delivers rigorous empirical assessment
+    alongside implications for researchers, practitioners, and policymakers. A central
+    argument runs throughout: AI''s political impact is shaped not by technological
+    capability alone but by the regulatory frameworks, institutional contexts, and
+    political choices governing its deployment. This title is also available as Open
+    Access on Cambridge Core.'
+  cover_image: ''
+  purchase_url: ''
+  open_access_url: https://www.cambridge.org/core/books/artificial-intelligence-politics-and-political-science/374EC2542DFC762DB83B1AFD781C7680
 - id: persily-tucker-2020-social-media-democracy
   title: 'Social Media and Democracy: The State of the Field, Prospects for Reform'
   authors: Nathaniel Persily and Joshua A. Tucker, eds.

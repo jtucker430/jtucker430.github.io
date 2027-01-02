@@ -9,6 +9,10 @@
  * from _data/research_areas.yml, _data/publications.yml and _data/paper_links.yml.
  * A paper added to publications.yml appears here with no other step.
  *
+ * A book with an area in publications.yml is on the map too: a dot with two
+ * white lines across it. It opens the book's page (its link in publications.yml,
+ * else the one on the Books page), or the Books page when there is none.
+ *
  * Pointing at a dot fades the rest of the map and keeps lit the papers linked to
  * it (paper_links.yml) and the areas it is cross-listed in. A dot is a link to
  * the paper itself (published version, else preprint), opened in a new tab; a
@@ -54,6 +58,7 @@
 
   var papers = D.papers.filter(function (p) { return areaById[p.area]; });
   if (!papers.length) { return; }
+  var nBooks = papers.filter(function (p) { return p.type === "book"; }).length;
   var paperById = {};
   papers.forEach(function (p) {
     paperById[p.id] = p;
@@ -289,22 +294,39 @@
   var L = null, svg = null, clip = null, view = "areas";
   var areaEls = {}, rowEls = {}, bandEls = [], alsoG = null;
 
-  // One paper. Filled: published. Open ring: working paper. Extra ring: award.
+  function isBook(p) { return p.type === "book"; }
+
+  // The two white lines across a book's dot.
+  function bookLines(parent, r, cx, cy) {
+    var off = r * 0.36, half = Math.sqrt(r * r - off * off) - 0.5, w = Math.max(1, r * 0.24).toFixed(2);
+    [-off, off].forEach(function (dy) {
+      s("line", { "class": "map-dot-book", x1: (cx - half).toFixed(2), x2: (cx + half).toFixed(2), y1: (cy + dy).toFixed(2), y2: (cy + dy).toFixed(2), stroke: "#ffffff", "stroke-width": w }, parent);
+    });
+  }
+
+  // One paper or book. Filled: published. Open ring: working paper. Extra ring:
+  // award. Two white lines across: book.
   function makeDot(p, r, parent) {
-    var color = colorOf(p.area);
+    var color = colorOf(p.area), book = isBook(p);
     var attrs = {
       "class": "map-dot",
-      href: p.url || (D.research + "?open=" + encodeURIComponent(p.id)),
+      href: p.url || (book ? D.books : D.research + "?open=" + encodeURIComponent(p.id)),
       "data-id": p.id,
       "data-area": p.area,
       tabindex: "-1",
       "aria-label": p.title + (p.venue ? ", " + p.venue : "") + (p.yearText ? ", " + p.yearText : "") +
-        (p.url ? ". Opens the paper in a new tab" : ". Opens this paper's entry on the Research page")
+        (book ? (p.url ? ". Book. Opens the book's page in a new tab" : ". Book. Opens the Books page")
+          : (p.url ? ". Opens the paper in a new tab" : ". Opens this paper's entry on the Research page"))
     };
     if (p.url) { attrs.target = "_blank"; attrs.rel = "noopener"; }
     var a = s("a", attrs, parent);
     s("circle", { r: r + 3.5, fill: "transparent", "class": "map-dot-hit" }, a);
-    if (p.award) {
+    if (book) {
+      if (p.award) { s("circle", { r: r + 1.2, fill: "#ffffff", stroke: INK, "stroke-width": 1.3, "class": "map-dot-award" }, a); }
+      var rb = p.award ? r - 1.4 : r;
+      s("circle", { r: rb, fill: color, stroke: "#ffffff", "stroke-width": p.award ? 0 : 1, "class": "map-dot-mark" }, a);
+      bookLines(a, rb, 0, 0);
+    } else if (p.award) {
       s("circle", { r: r + 1.2, fill: "#ffffff", stroke: INK, "stroke-width": 1.3, "class": "map-dot-award" }, a);
       s("circle", { r: r - 1.4, fill: color, "class": "map-dot-mark" }, a);
     } else if (p.type === "working_paper" || p.type === "under_review") {
@@ -319,8 +341,10 @@
 
   function areaHref(a) { return D.research + "?area=" + encodeURIComponent(a.id); }
 
-  function areaTitle(a, n) {
-    return a.name + ", " + n + (n === 1 ? " paper" : " papers") + ". Opens the Research page with this area's papers";
+  function areaTitle(a) {
+    var nb = byArea[a.id].filter(isBook).length, n = byArea[a.id].length - nb;
+    return a.name + ", " + n + (n === 1 ? " paper" : " papers") + (nb ? " and " + nb + (nb === 1 ? " book" : " books") : "") +
+      ". Opens the Research page with this area's papers";
   }
 
   function bandPath(A, B) {
@@ -343,7 +367,7 @@
     var Hmax = Math.max(L.H, L.Ht);
     svg = s("svg", {
       "class": "map-svg", width: W, height: Hmax, viewBox: "0 0 " + W + " " + Hmax,
-      role: "group", "aria-label": "Map of " + papers.length + " papers in " + shown.length + " research areas"
+      role: "group", "aria-label": "Map of " + (papers.length - nBooks) + " papers" + (nBooks ? " and " + nBooks + (nBooks === 1 ? " book" : " books") : "") + " in " + shown.length + " research areas"
     }, clip);
 
     // Bands between areas that share papers. Not on a phone: there the circles
@@ -378,7 +402,7 @@
     var areaG = s("g", { "class": "map-areas" }, svg);
     shown.forEach(function (a) {
       var A = L.areas[a.id];
-      var link = s("a", { "class": "map-area", href: areaHref(a), "data-area": a.id, "aria-label": areaTitle(a, A.n) }, areaG);
+      var link = s("a", { "class": "map-area", href: areaHref(a), "data-area": a.id, "aria-label": areaTitle(a) }, areaG);
       s("title", {}, link).textContent = a.name + (a.description ? ": " + a.description : "");
       s("circle", { "class": "map-wash", cx: A.x.toFixed(1), cy: A.y.toFixed(1), r: A.r.toFixed(1), fill: colorOf(a.id) }, link);
       var t = s("text", { "class": "map-area-label", x: A.x.toFixed(1), y: (A.y + A.r + 6 + L.fs).toFixed(1), "text-anchor": "middle", "font-size": L.fs }, link);
@@ -405,7 +429,7 @@
     L.rows.forEach(function (row) {
       var a = areaById[row.id], n = byArea[a.id].length;
       s("line", { "class": "map-baseline", x1: L.x0 - 4, x2: L.x1, y1: row.base - 0.5, y2: row.base - 0.5 }, axisG);
-      var link = s("a", { "class": "map-row", href: areaHref(a), "data-area": a.id, "aria-label": areaTitle(a, n) }, axisG);
+      var link = s("a", { "class": "map-row", href: areaHref(a), "data-area": a.id, "aria-label": areaTitle(a) }, axisG);
       s("title", {}, link).textContent = a.name + (a.description ? ": " + a.description : "");
       var t = L.tall
         ? s("text", { "class": "map-row-label", x: 2, y: row.top + 12, "text-anchor": "start" }, link)
@@ -517,7 +541,8 @@
     if (p.authors) { tip.appendChild(h("span", "map-tip-line", shortAuthors(p.authors))); }
     var where = [p.venue, p.yearText].filter(Boolean).join(" \u00B7 ");
     if (where) { tip.appendChild(h("span", "map-tip-line map-tip-venue", where)); }
-    var note = p.type === "working_paper" ? "Working paper" : (p.type === "under_review" ? "Under review" : "");
+    var book = isBook(p);
+    var note = book ? "Book" : (p.type === "working_paper" ? "Working paper" : (p.type === "under_review" ? "Under review" : ""));
     if (p.award) { note = (note ? note + " \u00B7 " : "") + "Award-winning"; }
     if (note) { tip.appendChild(h("span", "map-tip-line map-tip-note", note)); }
     if (p.also.length) {
@@ -536,12 +561,13 @@
       tip.appendChild(rel);
     }
     if (pinnedByTouch) {
-      var go = h("a", "map-tip-open", p.url ? "Open the paper" : "See its entry on the Research page");
+      var go = h("a", "map-tip-open", book ? (p.url ? "See the book" : "See it on the Books page") : (p.url ? "Open the paper" : "See its entry on the Research page"));
       go.href = p.el.getAttribute("href");
       if (p.url) { go.target = "_blank"; go.rel = "noopener"; }
       tip.appendChild(go);
     } else {
-      tip.appendChild(h("span", "map-tip-hint", p.url ? "Select to open the paper" : "No link to the paper yet. Select to see its entry on the Research page"));
+      tip.appendChild(h("span", "map-tip-hint", book ? (p.url ? "Select to see the book" : "Select to see it on the Books page")
+        : (p.url ? "Select to open the paper" : "No link to the paper yet. Select to see its entry on the Research page")));
     }
     tip.hidden = false;
 
@@ -768,7 +794,7 @@
 
   // ---- Start ----
 
-  // The legend's three marks are drawn here so that they match the dots exactly.
+  // The legend's marks are drawn here so that they match the dots exactly.
   Array.prototype.forEach.call(section.querySelectorAll(".map-key[data-key]"), function (k) {
     var g = s("svg", { width: 16, height: 16, viewBox: "0 0 16 16", "aria-hidden": "true" });
     var kind = k.getAttribute("data-key");
@@ -777,6 +803,9 @@
       s("circle", { cx: 8, cy: 8, r: 3.1, fill: NEUTRAL }, g);
     } else if (kind === "working") {
       s("circle", { cx: 8, cy: 8, r: 3.5, fill: "#ffffff", stroke: NEUTRAL, "stroke-width": 2 }, g);
+    } else if (kind === "book") {
+      s("circle", { cx: 8, cy: 8, r: 5.5, fill: NEUTRAL }, g);
+      bookLines(g, 5.5, 8, 8);
     } else {
       s("circle", { cx: 8, cy: 8, r: 4.5, fill: NEUTRAL }, g);
     }
