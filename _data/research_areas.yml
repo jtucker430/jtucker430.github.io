@@ -9,7 +9,8 @@
 # The ids appear in links to a filtered Research page, so do not change an id
 # once it is live. Names and descriptions can change freely.
 #
-# Approved by Josh on 2026-12-30.
+# Approved by Josh on 2026-12-30. "Public opinion" added on 2027-01-01 (his
+# placements; "Communist legacies" renamed the same day).
 #
 # The research map (home page) also reads, for each area:
 #   short: a shorter name, used on the map only (optional; the name is used
@@ -110,23 +111,30 @@ areas:
   - id: partisanship
     name: "Partisanship and party cues"
     short: "Partisanship"
-    map: [91, 68]
+    map: [90, 77]
     strand: comparative
     order: 10
     description: "How people come to identify with parties and how parties shape their supporters' opinions."
-  - id: communist-legacies
-    name: "Communist legacies and political attitudes"
-    short: "Communist legacies"
-    map: [92, 20]
+  - id: public-opinion
+    name: "Public opinion"
+    short: "Public opinion"
+    map: [91, 45]
     strand: comparative
     order: 11
+    description: "What citizens think about reform, the European Union and other countries, and what shapes those views: survey evidence, mostly from Russia and post-communist Europe."
+  - id: communist-legacies
+    name: "Communist legacies and post-communist attitudes"
+    short: "Communist legacies"
+    map: [92, 14]
+    strand: comparative
+    order: 12
     description: "How the communist past and the transition shaped attitudes and behavior in post-communist countries."
   - id: profession
     name: "Social science, policy and the profession"
     short: "Other"
     map: [75, 87]
     strand: other
-    order: 12
+    order: 13
     description: "Social science applied to policy and practice: pandemic response, public engagement, teaching."
 
 regions:

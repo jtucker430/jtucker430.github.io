@@ -66,6 +66,7 @@
   area: hate-speech-extremism
   also:
   - methods
+  - public-opinion
   region:
   - united-states
   awards: []
@@ -2028,7 +2029,8 @@
     parties—both old and new, governmental and opposition, ideologically clear or
     ambiguous.'
   area: partisanship
-  also: []
+  also:
+  - public-opinion
   region:
   - western-europe
   awards: []
@@ -2334,9 +2336,9 @@
     concerns do increase the likelihood of identifying with the far right. Conclusions:
     We discuss the implications of these findings and offer additional avenues for
     future research.'
-  area: elections
+  area: partisanship
   also:
-  - partisanship
+  - public-opinion
   - hate-speech-extremism
   region:
   - western-europe
@@ -2420,7 +2422,7 @@
     Cueing model, indicating that, in some cases, elite opinion reacts very differently
     to shocks such as the Crimea crisis due to “where they sit” rather than who they
     are as individuals.'
-  area: communist-legacies
+  area: public-opinion
   also: []
   region:
   - post-communist
@@ -2661,8 +2663,9 @@
     The chapter outlines some of the strategies for overcoming these challenges and
     proceeds by highlighting some of the novel uses for social media that have fewer
     direct analogs in traditional survey work.'
-  area: methods
-  also: []
+  area: public-opinion
+  also:
+  - methods
   region:
   - none
   awards: []
@@ -2815,8 +2818,9 @@
     more overall satisfaction with the political system, but not necessarily stronger
     feelings of partisanship or a greater likelihood of participating in the political
     system through voting.'
-  area: elections
-  also: []
+  area: public-opinion
+  also:
+  - communist-legacies
   region:
   - post-communist
   awards: []
@@ -3061,6 +3065,7 @@
   abstract: ''
   area: communist-legacies
   also:
+  - public-opinion
   - elections
   region:
   - post-communist
@@ -3171,7 +3176,8 @@
   type: journal_article
   abstract: ''
   area: communist-legacies
-  also: []
+  also:
+  - public-opinion
   region:
   - post-communist
   awards: []
@@ -3211,7 +3217,8 @@
     coherent opposition parties have the greatest capacity to shape the policy views
     of followers.'
   area: partisanship
-  also: []
+  also:
+  - public-opinion
   region:
   - post-communist
   - western-europe
@@ -3368,7 +3375,8 @@
   type: journal_article
   abstract: ''
   area: partisanship
-  also: []
+  also:
+  - public-opinion
   region:
   - cross-national
   awards: []
@@ -3407,6 +3415,7 @@
   abstract: ''
   area: partisanship
   also:
+  - public-opinion
   - methods
   region:
   - cross-national
@@ -3478,6 +3487,7 @@
     then success.
   area: elections
   also:
+  - public-opinion
   - partisanship
   region:
   - post-communist
@@ -3511,6 +3521,7 @@
     when compared to supporters of other parties and even to non-voters.'
   area: elections
   also:
+  - public-opinion
   - partisanship
   region:
   - post-communist
@@ -3530,8 +3541,9 @@
   doi: 10.1017/S1755773909990282
   type: journal_article
   abstract: ''
-  area: communist-legacies
-  also: []
+  area: public-opinion
+  also:
+  - communist-legacies
   region:
   - post-communist
   awards: []
@@ -3619,7 +3631,8 @@
     político, así como para los académicos que buscan precisar las características
     de los regímenes “autoritarios competitivos.”
   area: partisanship
-  also: []
+  also:
+  - public-opinion
   region:
   - post-communist
   awards: []
@@ -3698,8 +3711,9 @@
   doi: ''
   type: journal_article
   abstract: ''
-  area: communist-legacies
-  also: []
+  area: public-opinion
+  also:
+  - communist-legacies
   region:
   - post-communist
   awards: []
@@ -3719,6 +3733,7 @@
   abstract: ''
   area: elections
   also:
+  - public-opinion
   - communist-legacies
   region:
   - post-communist
@@ -3780,8 +3795,9 @@
   doi: ''
   type: journal_article
   abstract: ''
-  area: communist-legacies
-  also: []
+  area: public-opinion
+  also:
+  - communist-legacies
   region:
   - post-communist
   awards: []
@@ -3879,7 +3895,7 @@
   doi: ''
   type: journal_article
   abstract: ''
-  area: communist-legacies
+  area: profession
   also: []
   region:
   - post-communist
@@ -3944,6 +3960,7 @@
   area: polarization
   also:
   - elections
+  - public-opinion
   region:
   - united-states
   awards: []
