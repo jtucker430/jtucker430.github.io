@@ -78,13 +78,37 @@ layout: single
 {% endif %}
 
 <div class="home-recent-pubs">
-  <h3>Recent Publications <a href="/research/" class="see-all-link">See all →</a></h3>
+  <h3>Selected Recent Publications <a href="/research/" class="see-all-link">See all →</a></h3>
   <div class="pub-list-home">
     {% include sorted_publications.html %}
+    {% comment %}
+      Which papers are shown is set in _data/home_publications.yml: the newest
+      papers, `count` in all, newest first. Papers in `always_show` stay on the
+      list; papers in `never_show` are left off.
+    {% endcomment %}
+    {% assign hp = site.data.home_publications %}
+    {% assign hp_count = hp.count | default: 5 %}
+    {% assign hp_pinned = 0 %}
+    {% for pub in sorted_pubs %}
+      {% if pub.type != "book" and hp.always_show contains pub.id %}
+        {% assign hp_pinned = hp_pinned | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+    {% assign hp_free = hp_count | minus: hp_pinned %}
     {% assign count = 0 %}
     {% for pub in sorted_pubs %}
-      {% if count < 5 and pub.type != "book" %}
-        {% assign count = count | plus: 1 %}
+      {% assign hp_show = false %}
+      {% if pub.type != "book" %}
+        {% if hp.always_show contains pub.id %}
+          {% assign hp_show = true %}
+        {% elsif hp.never_show contains pub.id %}
+          {% assign hp_show = false %}
+        {% elsif count < hp_free %}
+          {% assign hp_show = true %}
+          {% assign count = count | plus: 1 %}
+        {% endif %}
+      {% endif %}
+      {% if hp_show %}
         <div class="pub-item-home">
           <div class="pub-title-home">
             {% if pub.links.published and pub.links.published != "" %}

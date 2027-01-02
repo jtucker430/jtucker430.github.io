@@ -1,0 +1,22 @@
+# The "Selected Recent Publications" list on the home page.
+#
+# With both lists empty, the home page shows the newest papers: `count` of them,
+# newest first, books left out. The list then keeps itself up to date when a
+# paper is added to publications.yml.
+#
+# To adjust which papers are shown:
+#   always_show: papers to keep on the list even when newer papers appear
+#   never_show:  papers to keep off the list
+# Each item is a paper's id (the `id:` line of its entry in publications.yml).
+# The list still has `count` papers in all and is still ordered newest first.
+#
+# Example:
+#   always_show:
+#     - waight-etal-2026-state-media-llms
+#   never_show:
+#     - chen-etal-nd-labeling-social-media
+#
+# After a change run:  python3 scripts/check_data.py
+count: 5
+always_show: []
+never_show: []

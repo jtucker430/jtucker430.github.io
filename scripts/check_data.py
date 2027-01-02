@@ -1,6 +1,6 @@
 """
-check_data.py - Check _data/publications.yml, _data/research_areas.yml and
-_data/paper_links.yml.
+check_data.py - Check _data/publications.yml, _data/research_areas.yml,
+_data/paper_links.yml and _data/home_publications.yml.
 
 Run before every build. The deploy workflow runs it too: if a check fails the
 site is not rebuilt and the version already online stays up.
@@ -179,6 +179,43 @@ def check(repo: str) -> list[str]:
                 problems.append(f"{where}: 'why' is {len(why)} characters; keep it to 90 or fewer")
             if "strong" in link and not isinstance(link["strong"], bool):
                 problems.append(f"{where}: 'strong' must be true or false")
+
+    # ---- home_publications.yml (the "Selected Recent Publications" list; optional) ----
+    home_path = os.path.join(repo, "_data", "home_publications.yml")
+    if os.path.exists(home_path):
+        with open(home_path, encoding="utf-8") as f:
+            home = yaml.safe_load(f)
+        if not isinstance(home, dict):
+            problems.append("home_publications.yml: must have count, always_show and never_show")
+            home = {}
+        for key in home:
+            if key not in ("count", "always_show", "never_show"):
+                problems.append(f"home_publications.yml: unknown setting {key!r} (use count, always_show, never_show)")
+        count = home.get("count", 5)
+        if not isinstance(count, int) or isinstance(count, bool) or not 1 <= count <= 20:
+            problems.append(f"home_publications.yml: count must be a whole number from 1 to 20 (found {count!r})")
+            count = 5
+        paper_ids = {p.get("id") for p in pubs if p.get("type") != "book"}
+        lists: dict[str, list] = {}
+        for key in ("always_show", "never_show"):
+            value = home.get(key)
+            if value is None:
+                value = []
+            if not isinstance(value, list):
+                problems.append(f"home_publications.yml: {key} must be a list of paper ids (use [] for none)")
+                value = []
+            lists[key] = value
+            for pid, n in Counter(str(v) for v in value).items():
+                if n > 1:
+                    problems.append(f"home_publications.yml: {key} lists '{pid}' {n} times")
+            for pid in value:
+                if pid not in paper_ids:
+                    problems.append(f"home_publications.yml: {key} has {pid!r}, which is not the id of a paper in publications.yml")
+        for pid in lists["always_show"]:
+            if pid in lists["never_show"]:
+                problems.append(f"home_publications.yml: '{pid}' is in both always_show and never_show")
+        if len(lists["always_show"]) > count:
+            problems.append(f"home_publications.yml: always_show has {len(lists['always_show'])} papers but count is {count}")
 
     return problems
 

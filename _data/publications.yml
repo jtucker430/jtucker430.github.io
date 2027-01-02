@@ -34,11 +34,11 @@
 - id: egan-etal-2026-white-nationalism-support
   title: Predictors and prevalence of support for white nationalism in the United
     States
-  authors: Egan, Patrick J., Bisbee, James, Tucker, Joshua A.
+  authors: Egan, Patrick J., James Bisbee, and Joshua A. Tucker
   year: 2026
   date: '2026-09-24'
   venue: Nature
-  volume_issue_pages: Vol. 657, pp.964-972
+  volume_issue_pages: '657(8133): 964-972'
   doi: 10.1038/s41586-026-11018-0
   type: journal_article
   abstract: White nationalism has become increasingly visible in American public life.
@@ -77,8 +77,8 @@
     replication: https://doi.org/10.7910/DVN/J6G51T
 - id: brown-etal-2026-echo-chambers-rabbit-holes
   title: Evaluating Echo Chambers, Rabbit Holes, and Radicalization Pathways on YouTube
-  authors: Megan Brown, James Bisbee, Angela Lai, Richard Bonneau, Jonathan Nagler,
-    Joshua A. Tucker
+  authors: Brown, Megan, James Bisbee, Angela Lai, Richard Bonneau, Jonathan Nagler,
+    and Joshua A. Tucker
   year: 2026
   date: '2026-06-10'
   venue: Political Communication
@@ -109,8 +109,8 @@
     replication: ''
 - id: waight-etal-2026-state-media-llms
   title: State media control influences large language models
-  authors: Waight, Hannah, Yang, Eddie, Yuan, Yin, Messing, Solomon, Roberts, Margaret
-    E., Stewart, Brandon M., Tucker, Joshua A.
+  authors: Waight, Hannah, Eddie Yang, Yin Yuan, Solomon Messing, Margaret E. Roberts,
+    Brandon M. Stewart, and Joshua A. Tucker
   year: 2026
   date: '2026-07-16'
   venue: Nature
@@ -157,8 +157,8 @@
     replication: https://doi.org/10.7910/DVN/NECR2K
 - id: ventura-etal-2026-social-media-bans
   title: The Partisan Effects of Social Media Bans
-  authors: Tiago Ventura, Christopher Barrie, Margaret E. Roberts, Christopher Schwarz,
-    Joshua A. Tucker
+  authors: Ventura, Tiago, Christopher Barrie, Margaret E. Roberts, Christopher Schwarz,
+    and Joshua A. Tucker
   year: 2026
   date: '2026-03-21'
   venue: SocArXiv
@@ -190,13 +190,13 @@
     replication: ''
 - id: appel-etal-2026-deceptive-online-networks
   title: How deceptive online networks reached millions in the US 2020 elections
-  authors: Appel, Ruth E., Kim, Young Mie, Pan, Jennifer, Xu, Yiqing, Nimmo, Ben,
-    Thomas, Daniel Robert, Allcott, Hunt, Barberá, Pablo, Brown, Taylor, Crespo-Tenorio,
-    Adriana, Dimmery, Drew, Freelon, Deen, Gentzkow, Matthew, González-Bailón, Sandra,
-    Guess, Andrew M., Iyengar, Shanto, Lazer, David, Malhotra, Neil, Moehler, Devra,
-    Nyhan, Brendan, Settle, Jaime, Thorson, Emily, Tromble, Rebekah, Velasco Rivera,
-    Carlos, Wilkins, Arjun, Wojcieszak, Magdalena, Xiong, Beixian, Kiewiet de Jonge,
-    Chad, Franco, Annie, Mason, Winter, Stroud, Natalie Jomini, Tucker, Joshua A.
+  authors: Appel, Ruth E., Young Mie Kim, Jennifer Pan, Yiqing Xu, Ben Nimmo, Daniel
+    Robert Thomas, Hunt Allcott, Pablo Barberá, Taylor Brown, Adriana Crespo-Tenorio,
+    Drew Dimmery, Deen Freelon, Matthew Gentzkow, Sandra González-Bailón, Andrew M.
+    Guess, Shanto Iyengar, David Lazer, Neil Malhotra, Devra Moehler, Brendan Nyhan,
+    Jaime Settle, Emily Thorson, Rebekah Tromble, Carlos Velasco Rivera, Arjun Wilkins,
+    Magdalena Wojcieszak, Beixian Xiong, Chad Kiewiet de Jonge, Annie Franco, Winter
+    Mason, Natalie Jomini Stroud, and Joshua A. Tucker
   year: 2026
   date: '2026-04-06'
   venue: Nature Human Behaviour
@@ -385,13 +385,13 @@
   awards: []
   links:
     published: ''
-    preprint: ''
+    preprint: https://doi.org/10.31234/osf.io/ujtxa_v2
     appendix: ''
     replication: ''
 - id: casas-etal-2026-bottom-up-top-down
   title: Bottom-Up? Top-Down? Determinants of Issue Attention in State Politics
-  authors: Casas, Andreu, Stuhler, Oscar, Payson, Julia, Tucker, Joshua A., Bonneau,
-    Richard, Nagler, Jonathan
+  authors: Casas, Andreu, Oscar Stuhler, Julia Payson, Joshua A. Tucker, Richard Bonneau,
+    and Jonathan Nagler
   year: 2026
   date: '2026-07-01'
   venue: The Journal of Politics
@@ -426,24 +426,32 @@
   title: 'Labeling Social Media Posts: Does Showing Coders Multimodal Content Produce
     Better Human Annotation, and a Better Machine Classifier?'
   authors: Chen, Haohan, James Bisbee, Joshua A. Tucker, and Jonathan Nagler
-  year: 9997
-  year_display: Forthcoming
+  year: 2026
+  date: '2026-07-01'
   venue: Political Science Research and Methods
-  volume_issue_pages: Conditionally accepted
-  doi: ''
+  volume_issue_pages: '14(3): 1019-1031'
+  doi: 10.1017/psrm.2025.10010
   type: journal_article
-  abstract: The increasing multimodality of social media data presents opportunities
-    and challenges. The authors develop five measures and an experimental framework
-    to assist with decisions about whether to collect and label only the textual content
-    of social media data or their full multimodal content, illustrated with a tweet
-    labeling experiment.
+  abstract: 'The increasing multimodality (e.g., images, videos, links) of social
+    media data presents opportunities and challenges. But text-as-data methods continue
+    to dominate as modes of classification, as multimodal social media data are costly
+    to collect and label. Researchers who face a budget constraint may need to make
+    informed decisions regarding whether to collect and label only the textual content
+    of social media data or their full multimodal content. In this article, we develop
+    five measures and an experimental framework to assist with these decisions. We
+    propose five performance metrics to measure the costs and benefits of multimodal
+    labeling: average time per post, average time per valid response, valid response
+    rate, intercoder agreement, and classifier’s predictive power. To estimate these
+    measures, we introduce an experimental framework to evaluate coders’ performance
+    under text-only and multimodal labeling conditions. We illustrate the method with
+    a tweet labeling experiment.'
   area: methods
   also: []
   region:
   - none
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1017/psrm.2025.10010
     preprint: ''
     appendix: ''
     replication: ''
@@ -453,7 +461,7 @@
   year: 2025
   venue: Science
   volume_issue_pages: '390(6776): 883-884'
-  doi: ''
+  doi: 10.1126/science.aec7388
   type: journal_article
   abstract: Discusses a methodological approach to studying social media's effects
     without platform collaboration. The authors highlight research that uses large
@@ -468,7 +476,7 @@
   - none
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1126/science.aec7388
     preprint: ''
     appendix: ''
     replication: ''
@@ -656,7 +664,7 @@
   year: 2025
   venue: Political Analysis
   volume_issue_pages: '33(2): 73-90'
-  doi: ''
+  doi: 10.1017/pan.2024.19
   type: journal_article
   abstract: Examines information sharing behavior of U.S. politicians and the mass
     public by mapping the ideological sharing space of political news on social media.
@@ -672,8 +680,8 @@
   awards:
   - 2026 Miller Prize, Society for Political Methodology
   links:
-    published: ''
-    preprint: ''
+    published: https://doi.org/10.1017/pan.2024.19
+    preprint: https://doi.org/10.31219/osf.io/ch8gj
     appendix: ''
     replication: ''
 - id: macdonald-etal-2025-moderate-domain-sharing
@@ -703,7 +711,7 @@
     appendix: ''
     replication: ''
 - id: gonzalez-bailon-etal-2024-diffusion-misinfo-facebook
-  title: The Diffusion and Reach of (Mis) Information on Facebook During the US 2020
+  title: The Diffusion and Reach of (Mis)Information on Facebook during the U.S. 2020
     Election
   authors: González-Bailón, Sandra, David Lazer, Pablo Barberá, William Godel, Hunt
     Allcott, Taylor Brown, Adriana Crespo-Tenorio, Deen Freelon, Matthew Gentzkow,
@@ -714,7 +722,7 @@
   year: 2024
   venue: Sociological Science
   volume_issue_pages: 11:1124-1146
-  doi: ''
+  doi: 10.15195/v11.a41
   type: journal_article
   abstract: Examined approximately 1 billion reshared posts on Facebook from July
     2020 to February 2021. Misinformation diffused more slowly, relying on a small
@@ -729,7 +737,7 @@
   - united-states
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.15195/v11.a41
     preprint: ''
     appendix: ''
     replication: ''
@@ -1471,7 +1479,7 @@
   year: 2022
   venue: Science of the Total Environment
   volume_issue_pages: 805:150121
-  doi: ''
+  doi: 10.1016/j.scitotenv.2021.150121
   type: journal_article
   abstract: Tracked SARS-CoV-2 viral concentrations in Massachusetts wastewater from
     January through May 2020. SARS-CoV-2 RNA concentrations in wastewater correlated
@@ -1484,7 +1492,7 @@
   - united-states
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1016/j.scitotenv.2021.150121
     preprint: ''
     appendix: ''
     replication: ''
@@ -1553,14 +1561,14 @@
     appendix: ''
     replication: ''
 - id: godel-etal-2021-crowdsourced-fact-checking
-  title: 'Moderating with the Mob: Evaluating the Efficacy of Real Time Crowdsourced
-    Fact Checking'
-  authors: Godel, William, Kevin Aslett, Zeve Sanderson, Nathaniel Persily, Jonathan
-    Nagler, Richard Bonneau, and Joshua A. Tucker
+  title: 'Moderating with the Mob: Evaluating the Efficacy of Real-Time Crowdsourced
+    Fact-Checking'
+  authors: Godel, William, Zeve Sanderson, Kevin Aslett, Jonathan Nagler, Richard
+    Bonneau, Nathaniel Persily, and Joshua A. Tucker
   year: 2021
   venue: Journal of Online Trust and Safety
   volume_issue_pages: 1(1)
-  doi: ''
+  doi: 10.54501/jots.v1i1.15
   type: journal_article
   abstract: Examined whether aggregating ordinary users' assessments can effectively
     combat misinformation. Evaluated 135 news articles within 72 hours of publication
@@ -1574,7 +1582,7 @@
   - united-states
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.54501/jots.v1i1.15
     preprint: ''
     appendix: ''
     replication: ''
@@ -1812,7 +1820,7 @@
   - none
   awards: []
   links:
-    published: ''
+    published: https://ceur-ws.org/Vol-2890/paper3.pdf
     preprint: ''
     appendix: ''
     replication: ''
@@ -1827,7 +1835,15 @@
   volume_issue_pages: '68(1): 1-16'
   doi: 10.1080/10758216.2020.1812404
   type: journal_article
-  abstract: ''
+  abstract: The sudden onset of COVID-19 has challenged many social scientists to
+    proceed without a robust theoretical and empirical foundation upon which to build.
+    Addressing this challenge, particularly as it pertains to Eurasia, our multinational
+    group of scholars draws on past and ongoing research to suggest a roadmap for
+    a new pandemic politics research subfield. Key research questions include not
+    only how states are responding to the new coronavirus, but also reciprocal interactions
+    between the pandemic and society, political economy, regime type, center-periphery
+    relations, and international security. The Foucauldian concept of “biopolitics”
+    holds out particular promise as a theoretical framework.
   area: profession
   also:
   - communist-legacies
@@ -2837,7 +2853,19 @@
   volume_issue_pages: '4(2): 317-342'
   doi: 10.1017/psrm.2015.22
   type: journal_article
-  abstract: ''
+  abstract: This paper develops a novel argument as to the conditions under which
+    new political parties will form in democratic states. Our approach hinges on the
+    manner in which politicians evaluate the policy implications of new party entry
+    alongside considerations of incumbency for its own sake. We demonstrate that if
+    candidates care sufficiently about policy outcomes, then the likelihood of party
+    entry should increase with the effective number of status quo parties in the party
+    system. This relationship weakens, and eventually disappears, as politicians’
+    emphasis on “office-seeking” motivations increases relative to their interest
+    in public policy. We test these predictions with both aggregate electoral data
+    in contemporary Europe and a data set on legislative volatility in Turkey, uncovering
+    support for the argument that party system fragmentation should positively affect
+    the likelihood of entry when policy-seeking motivations are relevant, but not
+    otherwise.
   area: elections
   also: []
   region:
@@ -3019,7 +3047,19 @@
   volume_issue_pages: '77(4): 1142-1156'
   doi: 10.1086/682569
   type: journal_article
-  abstract: ''
+  abstract: Canonical theories of elections assume that rules determining the winner
+    will be followed, which necessitates separate models for democratic and nondemocratic
+    elections. To overcome this bifurcation in the literature, we develop a model
+    where compliance is determined endogenously. Rather than serve as a binding contract,
+    elections are modeled solely as a public signal of the regime’s popularity. However,
+    citizens can protest against leaders who break electoral rules. Compliance is
+    possible when the election is informative enough that citizens can coordinate
+    on either massive protests or supporting the incumbent in the case of close results.
+    Leaders may also step down after performing poorly in a less informative election
+    independent of the rules, but unlike the case of rule-based alternation, this
+    often requires citizens to protest in equilibrium. An extension shows why reports
+    of electoral fraud are often central to post-election protests and thus why international
+    or domestic monitoring may be required for electoral rules to be enforceable.
   area: protest
   also:
   - elections
@@ -3042,7 +3082,17 @@
   volume_issue_pages: '20(2): 221-239'
   doi: 10.1111/jcc4.12108
   type: journal_article
-  abstract: ''
+  abstract: Scholars and commentators have debated whether lower-threshold forms of
+    political engagement on social media should be treated as being conducive to higher-threshold
+    modes of political participation or a diversion from them. Drawing on an original
+    survey of a representative sample of Italians who discussed the 2013 election
+    on Twitter, we demonstrate that the more respondents acquire political information
+    via social media and express themselves politically on these platforms, the more
+    they are likely to contact politicians via e-mail, campaign for parties and candidates
+    using social media, and attend offline events to which they were invited online.
+    These results suggest that lower-threshold forms of political engagement on social
+    media do not distract from higher-threshold activities, but are strongly associated
+    with them.
   area: polarization
   also: []
   region:
@@ -3058,11 +3108,28 @@
     Europe'
   authors: Tucker, Joshua A.
   year: 2015
-  venue: East European Politics and Society
+  venue: East European Politics and Societies
   volume_issue_pages: '29(2): 420-432'
-  doi: ''
+  doi: 10.1177/0888325414559051
   type: journal_article
-  abstract: ''
+  abstract: As the theoretical rationale (and funding opportunities!) for considering
+    Eastern Europe as a distinct region diminish as we move farther away from the
+    momentous events of 1989, the value of including East-Central European countries
+    in comparative studies has only increased. This article outlines how comparative
+    studies of political behavior involving East-Central European countries have evolved
+    in the author’s own research from comparative studies including Russia along with
+    four East European countries, to more broadly based comparative studies including
+    multiple East European countries and former Soviet Republics, to studies where
+    behavior is analyzed in both East European countries and more established democracies,
+    and finally to large cross-national studies focused on questions related to post-communist
+    politics (namely, the legacy of communism on post-communist attitudes and behavior)
+    but relying on the comparative analysis of survey data from countries around the
+    world. In a way, the research has come full circle, from studies of East European
+    political behavior to better understand East European political behavior, to studies
+    including East European countries to better understand general questions of political
+    behavior not specific to post-communist countries, to now the most extensive comparative
+    studies that are, however, designed once again to better understand East European
+    political attitudes and behavior.
   area: communist-legacies
   also:
   - public-opinion
@@ -3071,7 +3138,7 @@
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1177/0888325414559051
     preprint: ''
     appendix: ''
     replication: ''
@@ -3081,7 +3148,7 @@
   year: 2015
   venue: 'PS: Political Science & Politics'
   volume_issue_pages: '48(1): 84-88'
-  doi: ''
+  doi: 10.1017/s1049096514001796
   type: other
   abstract: ''
   area: methods
@@ -3090,18 +3157,18 @@
   - none
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1017/s1049096514001796
     preprint: ''
     appendix: ''
     replication: ''
 - id: tucker-etal-2015-apsa-amplifier
   title: 'APSA as Amplifier: How to Encourage and Promote Public Voices within Political
     Science'
-  authors: Tucker, Joshua A., Brendan Nyhan, and John Sides
+  authors: Nyhan, Brendan, John Sides, and Joshua A. Tucker
   year: 2015
   venue: 'PS: Political Science & Politics'
   volume_issue_pages: '48(S1): 90-93'
-  doi: ''
+  doi: 10.1017/s1049096515000487
   type: other
   abstract: ''
   area: profession
@@ -3110,7 +3177,7 @@
   - none
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1017/s1049096515000487
     preprint: ''
     appendix: ''
     replication: ''
@@ -3154,7 +3221,20 @@
   volume_issue_pages: '36(1): 23-51'
   doi: 10.1007/s11109-013-9222-8
   type: journal_article
-  abstract: ''
+  abstract: Early studies of voting behavior hypothesized that the degree to which
+    an individual was “cross-pressured” might affect how she participates in politics.
+    However, attention to this topic waned before returning in recent years, mainly
+    within the narrower confines of social networks analysis. In an effort to encourage
+    broader consideration of the role of cross-pressures in political behavior, we
+    present a new approach to estimating cross-pressures that (1) is individual-specific,
+    (2) reflects the cumulative cross-pressures faced by an individual from her many
+    intersecting social strata and group memberships, irrespective of the mechanism
+    by which those pressures are experienced, and (3) can be estimated using widely-available
+    data in party systems of any size, thus making it easier to study the effect of
+    cross-pressures cross-nationally and over time. We demonstrate that these estimates
+    are robust to many estimation choices, correspond well to existing measures of
+    cross-pressures, and are correlated with patterns of political engagement and
+    participation predicted by extant theories.
   area: partisanship
   also:
   - methods
@@ -3172,7 +3252,7 @@
   year: 2014
   venue: Electoral Studies
   volume_issue_pages: '33: 77-89'
-  doi: ''
+  doi: 10.1016/j.electstud.2013.06.008
   type: journal_article
   abstract: ''
   area: communist-legacies
@@ -3182,7 +3262,7 @@
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1016/j.electstud.2013.06.008
     preprint: ''
     appendix: ''
     replication: ''
@@ -3271,7 +3351,7 @@
   year: 2013
   venue: Electoral Studies
   volume_issue_pages: '32(3): 536-543'
-  doi: ''
+  doi: 10.1016/j.electstud.2013.05.007
   type: journal_article
   abstract: ''
   area: elections
@@ -3281,7 +3361,7 @@
   - western-europe
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1016/j.electstud.2013.05.007
     preprint: ''
     appendix: ''
     replication: ''
@@ -3293,16 +3373,35 @@
   year: 2013
   venue: Italian Political Science Review
   volume_issue_pages: '43(3): 381-410'
-  doi: ''
+  doi: 10.1426/75245
   type: journal_article
-  abstract: ''
+  abstract: Social media have become increasingly relevant in election campaigns,
+    as both politicians and citizens have integrated them into their communication
+    repertoires. However, little is known about which types of citizens employ these
+    tools to discuss politics and stay informed about current affairs and how they
+    integrate the contents and connections they encounter online with their offline
+    repertoires of political action. In order to address these questions, we devised
+    an innovative online survey involving a random sample representative of Italians
+    who communicated about the 2013 general election on Twitter. Our results show
+    that Twitter political users in Italy are disproportionately male, younger, better
+    educated, more interested in politics, and ideologically more left-wing than the
+    population as a whole. Moreover, there is a strong correlation between online
+    and offline political communication, and Twitter users often relay the political
+    contents they encounter on the web in their face-to-face conversations. Although
+    the political users of social media are not representative of the population,
+    their greater propensity to engage in political conversations both online and
+    offline make them important channels of personal communication and allow the contents
+    that circulate on the web to diffuse among populations that are much broader than
+    those that engage with social media. The electoral significance of these digital
+    platforms thus reaches well beyond the immediate audiences that are exposed to
+    political contents through them.
   area: polarization
   also: []
   region:
   - western-europe
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1426/75245
     preprint: ''
     appendix: ''
     replication: ''
@@ -3311,7 +3410,7 @@
     Countries
   authors: Pop-Eleches, Grigore and Joshua A. Tucker
   year: 2013
-  venue: East European Politics and Society
+  venue: East European Politics and Societies
   volume_issue_pages: '27(1): 45-68'
   doi: 10.1177/0888325412465087
   type: journal_article
@@ -3345,13 +3444,13 @@
     appendix: ''
     replication: ''
 - id: michelitch-etal-2012-prospective-voting
-  title: 'Looking to the Future: Prospective Economic Voting in the 2008 Presidential
+  title: 'Looking to the Future: Prospective Economic Voting in 2008 Presidential
     Elections'
   authors: Michelitch, Kristin, Marco Morales, Andrew Owen, and Joshua A. Tucker
   year: 2012
   venue: Electoral Studies
   volume_issue_pages: '31(4): 838-851'
-  doi: ''
+  doi: 10.1016/j.electstud.2012.04.002
   type: journal_article
   abstract: ''
   area: elections
@@ -3360,7 +3459,7 @@
   - united-states
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1016/j.electstud.2012.04.002
     preprint: ''
     appendix: ''
     replication: ''
@@ -3373,7 +3472,17 @@
   volume_issue_pages: '44(4): 403-420'
   doi: 10.5129/001041512801283004
   type: journal_article
-  abstract: ''
+  abstract: In the United States, considerable evidence documents the power of partisanship
+    to shape voter preferences. But does partisanship have similar powers beyond American
+    shores? Observational evidence leads some in this old debate to answer yes, but
+    others to contend partisanship merely restates party vote. Experimentation can
+    clarify what powers, if any, partisanship wields over voters in specific countries.
+    If effects differ across countries, then scholars can turn their attention to
+    explaining why. Survey experiments conducted in three countries where multiple
+    parties viably compete for legislative seats—Great Britain, Hungary, and Poland—demonstrate
+    that, when cues are available, party identifiers often follow their party's lead
+    when expressing policy preferences. However, the pattern of results suggests this
+    power may strengthen with party system crystallization.
   area: partisanship
   also:
   - public-opinion
@@ -3405,14 +3514,28 @@
     appendix: ''
     replication: ''
 - id: brader-tucker-2012-survey-experiments
-  title: 'Survey Experiments: Partisan Cues in Multiparty Systems'
+  title: 'Survey Experiments: Partisan Cues in Multi-party Systems'
   authors: Brader, Ted and Joshua A. Tucker
   year: 2012
   venue: 'Experimental Political Science: Principles and Practices (Palgrave-Macmillan)'
   volume_issue_pages: p. 112-139
-  doi: ''
+  doi: 10.1057/9781137016645_6
   type: book_chapter
-  abstract: ''
+  abstract: While the vast majority of the chapters in this volume focus on experiments
+    conducted in a laboratory setting, experiments have also long been prevalent in
+    the discipline in the context of survey research. While many of these earlier
+    experiments were designed with the idea of teasing out the nuances of survey research
+    itself, the survey-based experiment remains an excellent option for researchers
+    interested in exploring substantive questions of politics to this day (Gaines
+    et al., 2006). With that in mind, the purpose of this chapter is two-fold. We
+    begin by explaining the value of survey experiments as a research tool for political
+    scientists generally. We then spend the bulk of the chapter illustrating the types
+    of questions and challenges that can come up in survey experiments through the
+    rubric of one particular experiment we designed to explore the effects of partisan
+    cues in the multiparty systems of Poland, Hungary and Russia. We conclude the
+    chapter with a brief discussion of the use of deception in survey experiments,
+    including why it is often necessary and the extent to which it has different consequences
+    from the use of deception in lab-based experiments.
   area: partisanship
   also:
   - public-opinion
@@ -3421,7 +3544,7 @@
   - cross-national
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1057/9781137016645_6
     preprint: ''
     appendix: ''
     replication: ''
@@ -3431,16 +3554,24 @@
   year: 2011
   venue: Comparative Politics
   volume_issue_pages: '43(4): 379-408'
-  doi: ''
+  doi: 10.5129/001041511796301588
   type: journal_article
-  abstract: ''
+  abstract: Twenty years after the collapse of communism, a rough consensus in the
+    literature on postcommunist politics is that the past matters. Many questions
+    remain, however, about exactly how, when, and why the past matters, especially
+    in terms of political values and behavior. An original theoretical framework facilitates
+    the consideration of the effect of communist-era legacies on postcommunist political
+    values and behavior. The framework includes a set of mechanisms by which these
+    effects can be transmitted and a set of particular values and behaviors whose
+    legacy effects may be particularly important. Illustrating its utility, the framework
+    is applied to an examination of the issue of trust in political parties.
   area: communist-legacies
   also: []
   region:
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.5129/001041511796301588
     preprint: ''
     appendix: ''
     replication: ''
@@ -3448,9 +3579,9 @@
   title: A Model of Party Entry in Parliamentary Systems with Proportional Representation
   authors: Kselman, Daniel and Joshua A. Tucker
   year: 2011
-  venue: Political Economy of Democratic Institutions (Springer Press)
+  venue: Political Economy of Institutions, Democracy and Voting (Springer Press)
   volume_issue_pages: p. 373-388
-  doi: ''
+  doi: 10.1007/978-3-642-19519-8_14
   type: book_chapter
   abstract: ''
   area: elections
@@ -3459,7 +3590,7 @@
   - none
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1007/978-3-642-19519-8_14
     preprint: ''
     appendix: ''
     replication: ''
@@ -3540,7 +3671,21 @@
   volume_issue_pages: '2(2): 235-267'
   doi: 10.1017/S1755773909990282
   type: journal_article
-  abstract: ''
+  abstract: We examine the question of whether economic winners were more likely to
+    support European Union (EU) membership than economic losers in post-communist
+    countries. We include in our analysis every cross-national survey of post-communist
+    countries with both a measure of individual attitudes toward EU membership as
+    well as an appropriate measure of individual self-assessment of economic progress.
+    The resultant data set contains data from 67 different surveys over a 12-year
+    period (1991–2003) in all 10 post-communist countries that have joined the EU
+    to date. Using a variety of analytical techniques, ranging from simple cross-tables
+    and multivariate analysis of the individual surveys to multilevel models of a
+    fully pooled data set, we show that the pattern of economic winners being more
+    likely to support EU membership for their country is remarkably consistent across
+    both time and space. At the same time, the dynamic component of the analysis allows
+    us to show that the size of this gap varies over time, with winners being even
+    more likely to support EU membership than losers when EU membership is a more
+    realistic possibility.
   area: public-opinion
   also:
   - communist-legacies
@@ -3559,7 +3704,7 @@
   year: 2010
   venue: Electoral Studies
   volume_issue_pages: '29(1): 25-39'
-  doi: ''
+  doi: 10.1016/j.electstud.2009.10.003
   type: journal_article
   abstract: ''
   area: elections
@@ -3568,19 +3713,32 @@
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1016/j.electstud.2009.10.003
     preprint: ''
     appendix: ''
     replication: ''
 - id: pacek-etal-2009-voter-turnout
-  title: Disenchanted or Discerning? Voter Turnout in Post-Communist Countries
+  title: 'Disenchanted or Discerning: Voter Turnout in Post-Communist Countries'
   authors: Pacek, Alexander, Grigore Pop-Eleches, and Joshua A. Tucker
   year: 2009
   venue: The Journal of Politics
   volume_issue_pages: '71(2): 473-491'
   doi: 10.1017/S0022381609090409
   type: journal_article
-  abstract: ''
+  abstract: 'Voter turnout in post-communist countries has exhibited wildly fluctuating
+    patterns against a backdrop of economic and political volatility. In this article,
+    we consider three explanations for this variation: a “depressing disenchantment”
+    hypothesis that predicts voters are less likely to vote in elections when political
+    and economic conditions are worse; a “motivating disenchantment” hypothesis that
+    predicts voters are more likely to vote in elections when conditions are worse;
+    and a “stakes” based hypothesis that predicts voters are more likely to vote in
+    more important elections. Using an original aggregate-level cross-national time-series
+    data set of 137 presidential and parliamentary elections in 19 post-communist
+    countries, we find much stronger empirical support for the stakes-based approach
+    to explaining variation in voter turnout than we do for either of the disenchantment-based
+    approaches. Our findings offer a theoretically integrated picture of voter participation
+    in the post-communist world, and, more broadly, contribute new insights to the
+    general literature on turnout.'
   area: elections
   also: []
   region:
@@ -3649,7 +3807,17 @@
   volume_issue_pages: '24(3): 263-300'
   doi: 10.2747/1060-586X.24.3.263
   type: journal_article
-  abstract: ''
+  abstract: 'Newly competitive party systems provide an opportunity to observe individuals
+    as they first acquire partisan orientations. The development of partisanship shortly
+    after the advent of multiparty competition in Russia is investigated. Expectations
+    from existing scholarship are grouped into potential "pathways" to partisanship:
+    political motivation and ability, voting experience, exposure to politics, civic
+    motivations, group pressures, and immersion in social networks. The contributions
+    of these pathways to partisan stability, consistency, and self-identification
+    are assessed. This study examines the origins of party identification in democracies
+    and helps to clarify a discrepancy between theories of partisanship as a crutch
+    for the unaware and evidence that partisans are more sophisticated than their
+    fellow citizens.'
   area: partisanship
   also: []
   region:
@@ -3666,10 +3834,27 @@
   authors: Tucker, Joshua A.
   year: 2007
   venue: Perspectives on Politics
-  volume_issue_pages: '5(3): 537-553'
-  doi: ''
+  volume_issue_pages: '5(3): 535-551'
+  doi: 10.1017/s1537592707071538
   type: journal_article
-  abstract: ''
+  abstract: 'In countries where citizens have strong grievances against the regime,
+    attempts to address these grievances in the course of daily life are likely to
+    entail high costs coupled with very low chances of success in any meaningful sense;
+    consequently, most citizens will choose not to challenge the regime, thus reflecting
+    the now well-known collective action problem. When a regime commits electoral
+    fraud, however, an individual''s calculus regarding whether to participate in
+    a protest against the regime can be changed significantly. This argument yields
+    important implications for how we interpret the wave of “colored revolutions”
+    that swept through Serbia, Georgia, Ukraine, and Kyrgyzstan in the first half
+    of this decade. Applying the collective action framework to the colored revolutions
+    also yields a parsimonious contribution to the political science literature on
+    social protest: electoral fraud can be a remarkably useful tool for solving the
+    collective action problems faced by citizens in countries where governments are
+    not, to use Barry Weingast''s language, appropriately restrained by the populace.
+    While modest, such an observation actually can speak to a wide-ranging number
+    of questions in the literature, including why people choose to protest when they
+    do, how protests at one place and time can affect the likelihood for future protests,
+    and new aspects of the relationship between elections and protest.'
   area: protest
   also:
   - elections
@@ -3677,20 +3862,31 @@
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1017/s1537592707071538
     preprint: ''
     appendix: ''
     replication: ''
 - id: meirowitz-tucker-2007-run-boris-run
-  title: 'Run Boris Run: Strategic Voting and Information Transmission in Sequential
-    Elections'
+  title: 'Run Boris Run: Strategic Voting in Sequential Elections'
   authors: Meirowitz, Adam and Joshua A. Tucker
   year: 2007
   venue: The Journal of Politics
   volume_issue_pages: '69(1): 88-99'
   doi: 10.1111/j.1468-2508.2007.00496.x
   type: journal_article
-  abstract: ''
+  abstract: 'Following the 1995 Russian parliamentary election, it was suggested that
+    Russian voters may have used their votes to send a message to the then current
+    Russian president, Boris Yeltsin, who was scheduled to run for reelection six
+    months later. Building on this observation, we consider the incentives for information
+    transmission through strategic voting in systems with sequential elections. We
+    find that when an election for a sufficiently weak institution (e.g., a parliament)
+    precedes an election for a strong institution (e.g., a president), in any equilibrium
+    some voters vote against their preferred party in the first election to send a
+    message to candidates in the second election. Following a brief discussion of
+    the intuition underlying this argument, we present a model that allows us to isolate
+    institutional features that affect the prevalence of this type of strategic voting:
+    the relative importance of institutions to voters, the timing of sequential elections,
+    and the relative cost of responsiveness by candidates.'
   area: elections
   also: []
   region:
@@ -3708,9 +3904,18 @@
   year: 2006
   venue: Communist and Post-Communist Studies
   volume_issue_pages: '39(1): 73-99'
-  doi: ''
+  doi: 10.1016/j.postcomstud.2005.12.002
   type: journal_article
-  abstract: ''
+  abstract: As market reform has spread throughout the globe, both scholars and policy
+    makers have become increasingly interested in measuring public opinion towards
+    economic changes. However, recent research from American politics suggests that
+    special care must be paid to how surveys treat non-respondents to these types
+    of questions. We extend this line of inquiry to a well-known case of large-scale
+    economic reform, Russia in the mid-1990s. Our major finding is that Russians who
+    fail to answer survey questions tend to be consistently less “liberal” than their
+    counterparts who are able to answer such questions. This finding has implications
+    both for our understanding of Russian public opinion in the 1990s, as well as
+    for measuring attitudes towards economic reform more generally.
   area: public-opinion
   also:
   - communist-legacies
@@ -3718,7 +3923,7 @@
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1016/j.postcomstud.2005.12.002
     preprint: ''
     appendix: ''
     replication: ''
@@ -3749,10 +3954,20 @@
   authors: Seligson, Amber and Joshua A. Tucker
   year: 2005
   venue: 'Demokratizatsiya: The Journal of Post-Soviet Democratization'
-  volume_issue_pages: '13(1): 11-42'
-  doi: ''
+  volume_issue_pages: '13(1): 11-44'
+  doi: 10.3200/demo.13.1.11-44
   type: journal_article
-  abstract: ''
+  abstract: 'What could be motivating voters in transition countries to vote for leaders
+    who have proven themselves to be skilled at violating human rights, repressing
+    civil liberties, and ruling without democratic institutions? We test hypotheses
+    related to this question by using a least-similar-systems design in which we search
+    for common predictors of vote choice in presidential elections from two countries
+    that differ in their past and present political and economic situations: Bolivia
+    and Russia. We find consistent patterns in these two very different countries,
+    which leads to the conclusion that voters for ex-authoritarian candidates or parties
+    are not merely motivated by considerations that typically shape vote choice in
+    long-standing democracies, but are also distinguished by a preference for non-democratic
+    political systems.'
   area: elections
   also:
   - communist-legacies
@@ -3761,17 +3976,17 @@
   - latin-america
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.3200/demo.13.1.11-44
     preprint: ''
     appendix: ''
     replication: ''
 - id: meirowitz-tucker-2004-terrorist-markets
-  title: Learning from Terrorist Markets
+  title: Learning from Terrorism Markets
   authors: Meirowitz, Adam and Joshua A. Tucker
   year: 2004
   venue: Perspectives on Politics
   volume_issue_pages: '2(2): 331-336'
-  doi: ''
+  doi: 10.1017/s1537592704040204
   type: journal_article
   abstract: ''
   area: profession
@@ -3781,18 +3996,18 @@
   - united-states
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1017/s1537592704040204
     preprint: ''
     appendix: ''
     replication: ''
 - id: pacek-etal-2002-transitional-winners
   title: 'Transitional Winners and Losers: Attitudes Toward EU Membership in Post-Communist
     Countries'
-  authors: Pacek, Alexander, Adam Berinsky, and Joshua A. Tucker
+  authors: Tucker, Joshua A., Alexander Pacek, and Adam Berinsky
   year: 2002
   venue: American Journal of Political Science
   volume_issue_pages: '46(3): 557-571'
-  doi: ''
+  doi: 10.2307/3088399
   type: journal_article
   abstract: ''
   area: public-opinion
@@ -3802,7 +4017,7 @@
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.2307/3088399
     preprint: ''
     appendix: ''
     replication: ''
@@ -3815,7 +4030,18 @@
   volume_issue_pages: '5: 271-304'
   doi: 10.1146/annurev.polisci.5.100201.102917
   type: journal_article
-  abstract: ''
+  abstract: This review assesses the state of the newly emerging field of the study
+    of post-communist elections and voting by building and analyzing a database of
+    101 articles on the topic that have appeared in 16 leading academic journals (8
+    general political science journals and 8 post-communist area studies journals)
+    between 1990 and 2000. The database is then used to make inferences concerning
+    both what is being studied by scholars and how it is being studied. The review
+    systematically assesses which countries have been analyzed, the types of elections
+    examined, the prevalence of comparative analysis, the division between quantitative
+    and qualitative research, and the types of data used in quantitative studies.
+    It then turns to substantive questions, examining both how scholars have explained
+    post-communist election results and voting decisions, and what they have used
+    these elections to explain.
   area: elections
   also: []
   region:
@@ -3828,13 +4054,23 @@
     replication: ''
 - id: tomz-etal-2002-regression-multiparty
   title: An Easy and Accurate Regression Model for Multiparty Electoral Data
-  authors: Tomz, Michael, Jason Wittenberg, and Joshua A. Tucker
+  authors: Tomz, Michael, Joshua A. Tucker, and Jason Wittenberg
   year: 2002
   venue: Political Analysis
   volume_issue_pages: '10(1): 66-83'
-  doi: ''
+  doi: 10.1093/pan/10.1.66
   type: journal_article
-  abstract: ''
+  abstract: Katz and King have previously proposed a statistical model for multiparty
+    election data. They argue that ordinary least-squares (OLS) regression is inappropriate
+    when the dependent variable measures the share of the vote going to each party,
+    and they recommend a superior technique. Regrettably, the Katz-King model requires
+    a high level of statistical expertise and is computationally demanding for more
+    than three political parties. We offer a sophisticated yet convenient alternative
+    that involves seemingly unrelated regression (SUR). SUR is nearly as easy to use
+    as OLS yet performs as well as the Katz-King model in predicting the distribution
+    of votes and the composition of parliament. Moreover, it scales easily to an arbitrarily
+    large number of parties. The model has been incorporated into Clarify, a statistical
+    suite that is available free on the Internet.
   area: methods
   also:
   - elections
@@ -3842,26 +4078,38 @@
   - none
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1093/pan/10.1.66
     preprint: ''
     appendix: ''
     replication: ''
 - id: brader-tucker-2001-mass-partisanship
-  title: The Emergence of Mass Partisanship in Russia from 1993-6
+  title: The Emergence of Mass Partisanship in Russia, 1993-1996
   authors: Brader, Ted and Joshua A. Tucker
   year: 2001
   venue: American Journal of Political Science
   volume_issue_pages: '45(1): 69-83'
-  doi: ''
+  doi: 10.2307/2669360
   type: journal_article
-  abstract: ''
+  abstract: 'Previous studies of Russia search for party identification in an all-or-nothing
+    fashion. We adopt an alternative approach to studying the emergence of mass partisanship
+    in new democracies. In accordance with established theories, we argue that partisanship
+    develops over time and that evidence of partisanship in its early stages may be
+    found in basic behavioral and attitudinal indicators. We stipulate three expectations
+    for the emergence of partisanship: (1) attachment grows with the cumulative effect
+    of political experience; (2) as attachment grows, other views acquire greater
+    partisan consistency; and (3) attachments have a rational basis. Guided by these
+    expectations, we use panel survey data from Russia''s early elections to distinguish
+    nascent partisans. Comparison of the behavior of partisans identified by our approach
+    to the behavior of partisans identified using self-reported party identification
+    measures raises doubts about how well self-identification measures capture partisanship
+    in this context.'
   area: partisanship
   also: []
   region:
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.2307/2669360
     preprint: ''
     appendix: ''
     replication: ''
@@ -3874,7 +4122,16 @@
   volume_issue_pages: '17(4): 309-331'
   doi: 10.1080/1060586X.2001.10641506
   type: journal_article
-  abstract: ''
+  abstract: An American political scientist employs regional electoral, economic,
+    and demographic data across several transition countries—Hungary, Slovakia, Poland,
+    Czech Republic, and Russia—to examine the effects of economic conditions on the
+    electoral fortunes of thirty-two incumbent political parties in ten parliamentary
+    elections. “Primary Incumbents” and “Other Incumbents” are distinguished in order
+    to analyze how the “Degree of Incumbency” affects the relationship between economic
+    conditions and election results for these two different types of incumbents in
+    post-communist countries. The article points to new questions and methods for
+    examining multiparty elections as well as for the relationship between economic
+    conditions and voting outcomes.
   area: elections
   also: []
   region:
@@ -3892,7 +4149,7 @@
   year: 1995
   venue: 'Paradigms: The Kent Journal of International Relations'
   volume_issue_pages: '9(1): 37-61'
-  doi: ''
+  doi: 10.1080/13600829508443077
   type: journal_article
   abstract: ''
   area: profession
@@ -3901,7 +4158,7 @@
   - post-communist
   awards: []
   links:
-    published: ''
+    published: https://doi.org/10.1080/13600829508443077
     preprint: ''
     appendix: ''
     replication: ''
